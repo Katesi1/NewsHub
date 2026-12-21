@@ -11,6 +11,9 @@ on:
     - cron: "0 11 * * *" # 18:00 Vietnam
 permissions:
   contents: write
+concurrency:
+  group: update-news-main
+  cancel-in-progress: false
 jobs:
   fetch:
     runs-on: ubuntu-latest
@@ -27,4 +30,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add docs/data/news.json
           git diff --cached --quiet || git commit -m "chore: refresh news archive"
+          git pull --rebase origin main
           git push
