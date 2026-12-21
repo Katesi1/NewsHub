@@ -231,3 +231,9 @@ footer{padding-top:30px;padding-bottom:30px}
  .article-footnote{margin:0 18px}.article-tags{padding:16px 18px 22px}
  .detail-bottom{align-items:flex-start;flex-direction:column}.detail-footer{padding:22px 18px}
 }
+
+
+/* Keep priority flags clear of the published date */
+.news-card .card-top{flex-wrap:wrap;row-gap:7px}
+.news-card .corner-flags{position:static;order:3;flex:0 0 100%;justify-content:flex-end;margin-top:1px}
+.news-card .corner-flag{border-radius:0 0 5px 5px}
