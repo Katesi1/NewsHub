@@ -53,6 +53,15 @@ def classify(title,desc,fallback):
     t=(title+" "+desc).lower()
     if any(w in t for w in LAW):return "law"
     return fallback
+def image_url(item):
+    # Prefer publisher-provided RSS media/enclosure images; keep original attribution.
+    for node in item.findall(".//{*}content")+item.findall(".//{*}thumbnail")+item.findall(".//{*}enclosure"):
+        url=node.attrib.get("url") or node.attrib.get("href")
+        kind=node.attrib.get("type","")
+        if url and url.startswith("https://") and (not kind or kind.startswith("image/")):
+            return url
+    return None
+
 def fetch(feed):
     source,url,fallback=feed
     req=urllib.request.Request(url,headers=HEADERS)
@@ -72,7 +81,7 @@ def fetch(feed):
             cat=classify(title,desc,fallback); text=(title+" "+desc).lower()
             tags=[tag for tag,words in TAG_RULES if any(w in text for w in words)]
             if cat=="law" and "ChinhSachMoi" not in tags:tags.append("ChinhSachMoi")
-            found.append({"id":link,"title":title[:300],"summary":desc[:900],"link":link,"source":source,"publishedAt":parse_date(pub),"category":cat,"tags":tags[:8]})
+            found.append({"id":link,"title":title[:300],"summary":desc[:1800],"link":link,"source":source,"publishedAt":parse_date(pub),"category":cat,"tags":tags[:8],"image":image_url(item)})
     return found
 def main():
     now=datetime.now(timezone.utc); items=[]; failed=[]
@@ -88,7 +97,10 @@ def main():
     merged={}
     for item in old+items:
         key=item.get("link") or item.get("id")
-        if key:merged[key]=item
+        if key:
+            previous=merged.get(key,{})
+            if not item.get("image") and previous.get("image"):item["image"]=previous["image"]
+            merged[key]=item
     retained=[]
     for item in merged.values():
         # Keep entries with missing/unparseable dates too; archive removal is manual.
