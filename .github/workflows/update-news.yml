@@ -1,10 +1,14 @@
 name: Update daily news
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - "scripts/fetch_news.py"
+      - ".github/workflows/update-news.yml"
   schedule:
-    - cron: "30 22 * * *" # 05:30 Vietnam time
-    - cron: "30 4 * * *"  # 11:30 Vietnam time
-    - cron: "30 10 * * *" # 17:30 Vietnam time
+    - cron: "0 23 * * *" # 06:00 Vietnam
+    - cron: "0 5 * * *"  # 12:00 Vietnam
+    - cron: "0 11 * * *" # 18:00 Vietnam
 permissions:
   contents: write
 jobs:
@@ -15,12 +19,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Fetch RSS feeds
+      - name: Fetch and archive RSS headlines
         run: python scripts/fetch_news.py
       - name: Commit updated news index
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add docs/data/news.json
-          git diff --cached --quiet || git commit -m "chore: update daily news feed"
+          git diff --cached --quiet || git commit -m "chore: refresh news archive"
           git push
