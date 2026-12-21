@@ -1,50 +1,29 @@
 <!doctype html>
-<html lang="vi">
-<head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#102b55">
-  <meta name="description" content="Mỗi Ngày Một Điều Hay — tin tức quan trọng, chính sách mới và kiến thức hữu ích cho cộng đồng Việt Nam.">
-  <title>Mỗi Ngày Một Điều Hay | NewsHub</title>
-  <link rel="stylesheet" href="./styles.css">
-</head>
-<body>
-<header class="topbar">
-  <a class="brand" href="./"><span class="brand-mark">MD</span><span><b>Mỗi Ngày Một Điều Hay</b><small>Tin hay · Kiến thức mới · Góc nhìn thú vị</small></span></a>
-  <div class="top-actions"><span class="live-dot">CẬP NHẬT TỰ ĐỘNG</span><button id="refreshBtn" class="btn btn-light">↻ Làm mới</button></div>
-</header>
-<section class="hero">
-  <div class="hero-copy"><span class="eyebrow">BẢN TIN DÀNH CHO CỘNG ĐỒNG</span><h1>Hiểu đúng tin tức.<br><em>Chủ động cuộc sống.</em></h1><p>Chọn lọc thông tin thiết thực, ưu tiên pháp luật và chính sách Việt Nam — có nguồn để kiểm chứng, có nội dung để chia sẻ.</p></div>
-  <div class="hero-note"><strong>Đọc có chọn lọc</strong><span>Không chạy theo tin giật gân. Không biến dự thảo thành luật đã có hiệu lực.</span></div>
-</section>
+<html lang="vi"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#102b55"><meta name="description" content="Mỗi Ngày Một Điều Hay — tin tức quan trọng, chính sách mới và kiến thức hữu ích cho cộng đồng Việt Nam.">
+<title>Mỗi Ngày Một Điều Hay | NewsHub</title><link rel="stylesheet" href="./styles.css">
+</head><body>
+<header class="topbar"><a class="brand" href="./"><span class="brand-mark">MD</span><span><b>Mỗi Ngày Một Điều Hay</b><small>Tin hay · Kiến thức mới · Góc nhìn thú vị</small></span></a><div class="top-actions"><span class="live-dot">BẢN TIN CỘNG ĐỒNG</span><button id="refreshBtn" class="btn btn-light">↻ Làm mới</button><button id="newDraftBtn" class="btn btn-primary">＋ Viết bài</button></div></header>
+<section class="hero"><div class="hero-copy"><span class="eyebrow">THÔNG TIN THIẾT THỰC MỖI NGÀY</span><h1>Hiểu đúng tin tức.<br><em>Chủ động cuộc sống.</em></h1><p>Chọn lọc thông tin thiết thực, ưu tiên pháp luật và chính sách Việt Nam — có nguồn để kiểm chứng, có nội dung để chia sẻ.</p></div><div class="hero-note"><strong>Đọc có chọn lọc</strong><span>Không chạy theo tin giật gân. Không biến dự thảo thành luật đã có hiệu lực.</span></div></section>
 <main class="container">
-  <section class="stats" id="stats"><div><b id="totalCount">—</b><span>Tin đang hiển thị</span></div><div><b id="lawCount">—</b><span>Tin pháp luật / chính sách</span></div><div><b id="updatedAt">Đang tải</b><span>Lần cập nhật dữ liệu</span></div></section>
-  <section class="toolbar">
-    <div><span class="section-kicker">BẢN TIN MỚI</span><h2>Thông tin đáng chú ý</h2></div>
-    <label class="search"><span>⌕</span><input id="searchInput" type="search" placeholder="Tìm tiêu đề, từ khóa, tag..."></label>
-  </section>
-  <nav class="filters" id="filters" aria-label="Lọc chủ đề">
-    <button class="filter active" data-category="all">Tất cả</button>
-    <button class="filter" data-category="law">⚖ Pháp luật – Chính sách</button>
-    <button class="filter" data-category="society">Đời sống – Xã hội</button>
-    <button class="filter" data-category="economy">Kinh tế</button>
-    <button class="filter" data-category="technology">Công nghệ – AI</button>
-    <button class="filter" data-category="world">Thế giới</button>
-  </nav>
-  <div class="priority-banner"><span>⚖</span><div><b>Ưu tiên thông tin chính sách</b><small>Văn bản pháp luật, ngày ban hành, ngày có hiệu lực và đối tượng áp dụng cần được kiểm tra từ nguồn chính thức.</small></div></div>
-  <div id="newsGrid" class="news-grid"><div class="loading">Đang tải bản tin...</div></div>
-  <div id="emptyState" class="empty" hidden><b>Chưa tìm thấy tin phù hợp</b><span>Thử đổi từ khóa hoặc chọn chủ đề khác.</span></div>
-  <section class="source-panel"><div><span class="section-kicker">NGUỒN THAM KHẢO</span><h2>Ưu tiên nguồn có trách nhiệm</h2><p>Danh sách tin được lấy từ RSS. Với văn bản pháp luật, hãy mở nguồn gốc và đối chiếu văn bản trước khi chia sẻ.</p></div><div class="source-links"><a href="https://congbao.chinhphu.vn/" target="_blank" rel="noopener">Công báo Chính phủ ↗</a><a href="https://baochinhphu.vn/" target="_blank" rel="noopener">Báo Điện tử Chính phủ ↗</a><a href="https://moj.gov.vn/" target="_blank" rel="noopener">Bộ Tư pháp ↗</a><a href="https://vanban.chinhphu.vn/" target="_blank" rel="noopener">Cổng văn bản Chính phủ ↗</a></div></section>
+<section class="stats"><div><b id="totalCount">—</b><span>Tin đang hiển thị</span></div><div><b id="lawCount">—</b><span>Tin pháp luật / chính sách</span></div><div><b id="updatedAt">Đang tải</b><span>Lần cập nhật dữ liệu</span></div></section>
+<section class="toolbar"><div><span class="section-kicker">BẢN TIN MỚI</span><h2>Thông tin đáng chú ý</h2></div><label class="search"><span>⌕</span><input id="searchInput" type="search" placeholder="Tìm tiêu đề, từ khóa, tag..."></label></section>
+<nav class="filters" id="filters"><button class="filter active" data-category="all">Tất cả</button><button class="filter" data-category="law">⚖ Pháp luật – Chính sách</button><button class="filter" data-category="society">Đời sống – Xã hội</button><button class="filter" data-category="economy">Kinh tế</button><button class="filter" data-category="technology">Công nghệ – AI</button><button class="filter" data-category="world">Thế giới</button></nav>
+<div class="priority-banner"><span>⚖</span><div><b>Ưu tiên thông tin chính sách</b><small>Kiểm tra văn bản gốc, số hiệu, ngày ban hành, ngày hiệu lực và đối tượng áp dụng trước khi chia sẻ.</small></div></div>
+<section class="workspace-bar"><div><b>Góc biên tập của bạn</b><span id="draftCount">0 bản nháp được lưu trên thiết bị này</span></div><button id="showDraftsBtn" class="btn btn-light">▤ Bản nháp đã lưu</button></section>
+<div id="newsGrid" class="news-grid"><div class="loading">Đang tải bản tin...</div></div><div id="emptyState" class="empty" hidden><b>Chưa tìm thấy tin phù hợp</b><span>Thử đổi từ khóa hoặc chọn chủ đề khác.</span></div>
+<section class="source-panel"><div><span class="section-kicker">NGUỒN THAM KHẢO</span><h2>Ưu tiên nguồn có trách nhiệm</h2><p>RSS giúp phát hiện tin; với pháp luật, hãy mở văn bản gốc để kiểm chứng hiệu lực và phạm vi áp dụng.</p></div><div class="source-links"><a href="https://congbao.chinhphu.vn/" target="_blank" rel="noopener">Công báo Chính phủ ↗</a><a href="https://baochinhphu.vn/" target="_blank" rel="noopener">Báo Điện tử Chính phủ ↗</a><a href="https://moj.gov.vn/" target="_blank" rel="noopener">Bộ Tư pháp ↗</a><a href="https://vanban.chinhphu.vn/" target="_blank" rel="noopener">Cổng văn bản Chính phủ ↗</a></div></section>
 </main>
-<footer><b>Mỗi Ngày Một Điều Hay</b><span>Chia sẻ thông tin có chọn lọc, tôn trọng nguồn và bản quyền.</span><small>NewsHub · Bản tin tự động từ nguồn RSS công khai.</small></footer>
-<template id="newsTemplate">
-<article class="news-card">
-  <div class="card-top"><span class="category-label"></span><span class="published"></span></div>
-  <h3 class="news-title"></h3><p class="summary"></p>
-  <div class="tags"></div>
-  <div class="card-meta"><span class="source-name"></span><a class="source-link" target="_blank" rel="noopener">Đọc nguồn ↗</a></div>
-  <div class="card-actions"><button class="btn btn-primary copy-post">▣ Sao chép bài đăng</button><button class="btn btn-light copy-summary">Sao chép tóm tắt</button></div>
-  <p class="copy-hint">Nội dung chia sẻ do hệ thống biên tập từ tiêu đề và mô tả RSS; hãy kiểm tra bài gốc trước khi đăng.</p>
-</article>
-</template>
-<script src="./app.js" defer></script>
-</body></html>
+<footer><b>Mỗi Ngày Một Điều Hay</b><span>Chia sẻ thông tin có chọn lọc, tôn trọng nguồn và bản quyền.</span><small>NewsHub · Bản nháp chỉ đăng sau khi biên tập và kiểm chứng.</small></footer>
+<div id="editorModal" class="modal" aria-hidden="true"><div class="modal-backdrop" data-close="true"></div><section class="editor-panel" role="dialog" aria-modal="true" aria-labelledby="editorTitle"><header class="editor-head"><div><span class="section-kicker">GÓC BIÊN TẬP</span><h2 id="editorTitle">Soạn bài Facebook</h2></div><button id="closeEditor" class="icon-btn" aria-label="Đóng">✕</button></header><div class="editor-body">
+<label class="field-label">Tiêu đề<input id="editTitle" maxlength="240" placeholder="Nhập tiêu đề rõ ràng, không giật gân"></label>
+<div class="field-row"><label class="field-label">Chuyên mục<select id="editCategory"><option value="law">Pháp luật – Chính sách</option><option value="society">Đời sống – Xã hội</option><option value="economy">Kinh tế</option><option value="technology">Công nghệ – AI</option><option value="world">Thế giới</option><option value="other">Khác</option></select></label><label class="field-label">Trạng thái kiểm chứng<select id="verifyStatus"><option value="Chưa kiểm chứng – cần đối chiếu nguồn gốc">Chưa kiểm chứng</option><option value="Đã đối chiếu nguồn chính thức">Đã đối chiếu nguồn chính thức</option><option value="Dự thảo – chưa phải quy định có hiệu lực">Dự thảo</option></select></label></div>
+<label class="field-label">Nội dung bài đăng<textarea id="editContent" rows="13" placeholder="Biên tập nội dung tại đây. Có thể sửa hoàn toàn trước khi sao chép."></textarea></label>
+<div class="field-row"><label class="field-label">Nguồn / đường dẫn<input id="editSource" placeholder="Tên nguồn và URL bài gốc"></label><label class="field-label">Tags<input id="editTags" placeholder="PhapLuat, ChinhSachMoi, Thue"></label></div>
+<div class="ai-box"><div><b>✦ Trợ lý AI biên tập</b><p>AI giúp viết lại rõ ràng, tóm tắt tác động, tạo tiêu đề và rà soát câu chữ. Không tự xác nhận tính pháp lý.</p></div><button id="aiPromptBtn" class="btn btn-ai">Tạo prompt cho ChatGPT</button></div>
+<div class="editor-actions"><button id="saveDraftBtn" class="btn btn-light">Lưu bản nháp</button><button id="copyArticleBtn" class="btn btn-primary">▣ Sao chép bài đăng</button></div><p class="privacy-note">Bản nháp được lưu trong bộ nhớ trình duyệt trên thiết bị hiện tại, không đồng bộ sang thiết bị khác.</p>
+</div></section></div>
+<div id="draftsModal" class="modal" aria-hidden="true"><div class="modal-backdrop" data-close-drafts="true"></div><section class="drafts-panel" role="dialog" aria-modal="true"><header class="editor-head"><div><span class="section-kicker">LƯU TRÊN THIẾT BỊ</span><h2>Bản nháp của tôi</h2></div><button id="closeDrafts" class="icon-btn">✕</button></header><div id="draftList" class="draft-list"></div></section></div>
+<template id="newsTemplate"><article class="news-card"><div class="card-top"><span class="category-label"></span><span class="published"></span></div><h3 class="news-title"></h3><p class="summary"></p><div class="tags"></div><div class="card-meta"><span class="source-name"></span><a class="source-link" target="_blank" rel="noopener">Đọc nguồn ↗</a></div><div class="card-actions"><button class="btn btn-primary edit-news">✎ Biên tập & sao chép</button><button class="btn btn-light copy-summary">Sao chép tóm tắt</button></div><p class="copy-hint">Nội dung RSS chỉ là đầu vào. Hãy đọc nguồn gốc, kiểm chứng và biên tập trước khi đăng.</p></article></template>
+<script src="./app.js" defer></script></body></html>
