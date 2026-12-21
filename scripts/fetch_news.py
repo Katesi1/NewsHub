@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Collect attributed RSS headlines and retain a rolling 30-day archive."""
 import json, re, html, urllib.request
-from datetime import datetime, timezone, timedelta
+from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 import xml.etree.ElementTree as ET
@@ -95,10 +95,10 @@ def main():
         try:
             dt=datetime.fromisoformat((item.get("publishedAt") or "").replace("Z","+00:00"))
             if dt.tzinfo is None:dt=dt.replace(tzinfo=timezone.utc)
-            if dt>=cutoff:retained.append(item)
+            retained.append(item)
         except Exception:continue
     retained.sort(key=lambda x:x.get("publishedAt") or "",reverse=True)
-    payload={"updatedAt":now.isoformat(),"items":retained[:1000],"sourcesChecked":len(FEEDS),"sourcesFailed":failed,"archiveDays":30}
+    payload={"updatedAt":now.isoformat(),"items":retained[:1000],"sourcesChecked":len(FEEDS),"sourcesFailed":failed,"archiveDays":None}
     OUTPUT.parent.mkdir(parents=True,exist_ok=True)
     OUTPUT.write_text(json.dumps(payload,ensure_ascii=False,indent=2),encoding="utf-8")
     print("Saved",len(retained),"items;",len(failed),"feeds failed.")
