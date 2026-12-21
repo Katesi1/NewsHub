@@ -1,36 +1,63 @@
 <!doctype html>
-<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#102b55"><meta name="description" content="Bản tin chi tiết, điểm đáng chú ý và nguồn gốc thông tin."><title>Chi tiết tin tức | Mỗi Ngày Một Điều Hay</title><link rel="stylesheet" href="./styles.css"></head>
-<body>
-<header class="topbar"><a class="brand" href="./"><span class="brand-mark">MD</span><span><b>Mỗi Ngày Một Điều Hay</b><small>Tin tức · Sự kiện · Chính sách</small></span></a><a class="btn btn-light back-home" href="./">← Quay lại bảng tin</a></header>
-<main class="detail-wrap"><a class="back-link" href="./">← Tất cả tin tức</a><article id="articleDetail" class="detail-card"><div class="loading">Đang tải nội dung tin…</div></article></main>
-<footer><b>Mỗi Ngày Một Điều Hay</b><span>Bản tin tự động tổng hợp — luôn đọc nguồn gốc trước khi chia sẻ.</span></footer>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#102b55">
+<meta name="description" content="Trang đọc tin tức chi tiết, rõ ràng và dễ theo dõi.">
+<title>Chi tiết tin tức | Mỗi Ngày Một Điều Hay</title>
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body class="detail-page">
+<header class="topbar detail-nav">
+  <a class="brand" href="./"><span class="brand-mark">MD</span><span><b>Mỗi Ngày Một Điều Hay</b><small>Tin tức · Sự kiện · Chính sách</small></span></a>
+  <a class="btn btn-light back-home" href="./">← Bảng tin</a>
+</header>
+<main class="detail-shell">
+  <nav class="detail-breadcrumb"><a href="./">Trang chủ</a><span>/</span><span>Chi tiết bài viết</span></nav>
+  <article id="articleDetail" class="detail-article"><div class="detail-loading"><span></span>Đang chuẩn bị nội dung…</div></article>
+  <div class="detail-bottom"><a href="./" class="detail-bottom-link">← Trở về danh sách tin tức</a><span>Mỗi Ngày Một Điều Hay · Cập nhật mỗi ngày</span></div>
+</main>
+<footer class="detail-footer"><b>Mỗi Ngày Một Điều Hay</b><span>Đọc kỹ · Kiểm chứng · Chia sẻ có trách nhiệm</span></footer>
 <script>
 const DATA_URL="./data/news.json",q=new URLSearchParams(location.search).get("id"),root=document.querySelector("#articleDetail");
 const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const fmt=v=>{const d=new Date(v);return v&&!Number.isNaN(d.getTime())?d.toLocaleString("vi-VN",{timeZone:"Asia/Ho_Chi_Minh",dateStyle:"long",timeStyle:"short"}):"Chưa rõ ngày đăng";};
-const cats={law:"Pháp luật – Chính sách",society:"Đời sống – Xã hội",economy:"Kinh tế",technology:"Công nghệ – AI",world:"Thế giới",other:"Tin khác"};
+const cats={law:"Pháp luật & Chính sách",society:"Đời sống & Xã hội",economy:"Kinh tế",technology:"Công nghệ",world:"Thế giới",other:"Tin tức"};
 function render(n){
- const title=n.title||"Tin tức";const summary=(n.summary||"Nguồn RSS chưa cung cấp mô tả chi tiết. Hãy mở bài gốc để đọc nội dung đầy đủ.").trim();
- const sentences=summary.split(/(?<=[.!?])\s+/).filter(Boolean);
- const highlights=sentences.length>1?sentences.slice(0,5):[summary];
+ const title=n.title||"Tin tức";const summary=(n.summary||"Nguồn tin chưa cung cấp phần mô tả. Hãy xem nội dung tại trang báo phát hành.").trim();
+ const parts=summary.split(/(?<=[.!?])\s+/).filter(Boolean);
+ const points=(parts.length>1?parts:[summary]).slice(0,7);
  const official=/\.gov\.vn|congbao\.chinhphu|baochinhphu|vanban\.chinhphu/i.test((n.source||"")+" "+(n.link||""));
- const urgent=/(khẩn cấp|breaking|tin nóng|cảnh báo khẩn|thiên tai|bão số|động đất|sơ tán|ngừng hoạt động|mất an toàn|triệu hồi khẩn)/i.test(title+" "+summary);
+ const hot=/(khẩn cấp|breaking|tin nóng|cảnh báo khẩn|thiên tai|bão số|động đất|sơ tán|ngừng hoạt động|mất an toàn|triệu hồi khẩn)/i.test(title+" "+summary);
  const important=n.category==="law"||/(cảnh báo|mức phạt|tăng lương|lương cơ sở|bảo hiểm xã hội|quy định mới)/i.test(title+" "+summary);
- const image=n.image&&/^https:\/\//i.test(n.image)?'<figure class="detail-hero-image"><img src="'+esc(n.image)+'" alt="Ảnh minh họa bài viết: '+esc(title)+'" loading="lazy" referrerpolicy="no-referrer"><figcaption>Ảnh từ nguồn tin / dữ liệu RSS của nhà xuất bản. <a href="'+esc(n.link||"#")+'" target="_blank" rel="noopener">Mở bài gốc</a></figcaption></figure>':'<div class="image-suggestion"><div class="image-suggestion-icon">▧</div><div><b>Chưa có ảnh được cung cấp trong RSS</b><p>Gợi ý tìm ảnh theo đúng chủ đề bài viết. Ưu tiên ảnh do cơ quan báo chí hoặc đơn vị phát hành cung cấp, kiểm tra quyền sử dụng trước khi đăng lại.</p><a class="image-search-link" href="https://www.google.com/search?tbm=isch&q='+encodeURIComponent(title)+'" target="_blank" rel="noopener">Tìm ảnh phù hợp với tin này ↗</a></div></div>';
- const keypoints=highlights.map((s,i)=>'<li><span class="point-number">'+(i+1)+'</span><span>'+esc(s)+'</span></li>').join("");
- const categoryImpact={law:"Người dân, người lao động, doanh nghiệp hoặc nhóm đối tượng được nêu trong quy định cần kiểm tra phạm vi áp dụng, cơ quan ban hành và thời điểm hiệu lực. Không coi tin về đề xuất/dự thảo là quy định đã có hiệu lực.",society:"Người dân tại địa bàn hoặc nhóm được nhắc đến nên theo dõi thông báo chính thức và hướng dẫn của cơ quan chức năng. Các thông tin ban đầu có thể tiếp tục được cập nhật.",economy:"Người tiêu dùng, người lao động và doanh nghiệp có thể theo dõi tác động tới giá cả, thị trường, hoạt động sản xuất hoặc cơ hội kinh doanh; bài viết hiện có chưa đủ dữ liệu để kết luận mức ảnh hưởng cụ thể.",technology:"Người dùng và tổ chức nên chú ý phạm vi ảnh hưởng, điều kiện áp dụng, rủi ro an toàn và khuyến nghị từ đơn vị có trách nhiệm.",world:"Theo dõi diễn biến tiếp theo và phản hồi từ các bên liên quan; tránh suy rộng tác động tới Việt Nam khi bài viết chưa nêu căn cứ.",other:"Đối chiếu thêm thông tin từ nguồn gốc và các thông báo chính thức liên quan trước khi đưa ra kết luận."};
- root.innerHTML='<div class="detail-top"><span class="category-label '+(n.category==="law"?"law":"")+'">'+esc(cats[n.category]||cats.other)+'</span><div class="detail-flags">'+(urgent?'<span class="corner-flag hot">TIN NÓNG</span>':important?'<span class="corner-flag important">ĐÁNG CHÚ Ý</span>':"")+(official?'<span class="corner-flag official">NGUỒN CHÍNH THỐNG</span>':"")+'</div></div>'+
- '<h1>'+esc(title)+'</h1><div class="detail-byline"><span>▣ '+esc(n.source||"Nguồn chưa xác định")+'</span><span>◷ '+fmt(n.publishedAt)+'</span></div>'+
+ const image=n.image&&/^https:\/\//i.test(n.image)
+ ?'<figure class="article-cover"><img src="'+esc(n.image)+'" alt="Ảnh bài viết: '+esc(title)+'" loading="lazy" referrerpolicy="no-referrer"><figcaption>Ảnh được cung cấp kèm dữ liệu từ nguồn tin.</figcaption></figure>'
+ :'<div class="article-image-empty"><div class="image-empty-symbol">▧</div><div><b>Ảnh minh họa cho chủ đề</b><p>RSS của nguồn này chưa đính kèm ảnh. Có thể xem các hình ảnh liên quan và chọn ảnh phù hợp với nội dung.</p><a href="https://www.google.com/search?tbm=isch&q='+encodeURIComponent(title)+'" target="_blank" rel="noopener">Xem ảnh liên quan ↗</a></div></div>';
+ const audience={
+ law:"Người dân, người lao động, doanh nghiệp hoặc nhóm đối tượng được nhắc đến nên kiểm tra phạm vi áp dụng, cơ quan ban hành và thời điểm hiệu lực. Phân biệt rõ đề xuất, dự thảo với quy định đã được ban hành.",
+ society:"Người dân tại địa bàn hoặc nhóm được nhắc đến nên theo dõi thông báo chính thức và hướng dẫn của cơ quan chức năng. Diễn biến ban đầu có thể tiếp tục được cập nhật.",
+ economy:"Người tiêu dùng, người lao động và doanh nghiệp có thể theo dõi tác động tới giá cả, thị trường và hoạt động sản xuất. Cần thêm dữ liệu trước khi kết luận mức ảnh hưởng.",
+ technology:"Người dùng và tổ chức nên chú ý phạm vi ảnh hưởng, điều kiện áp dụng, rủi ro an toàn và khuyến nghị từ đơn vị có trách nhiệm.",
+ world:"Nên theo dõi diễn biến tiếp theo và phản hồi từ các bên liên quan; tránh suy rộng tác động khi bài viết chưa nêu căn cứ.",
+ other:"Đối chiếu thêm thông tin từ nguồn gốc và các thông báo chính thức liên quan trước khi đưa ra kết luận."
+ };
+ const bullets=points.map((s,i)=>'<li><span class="article-number">'+String(i+1).padStart(2,"0")+'</span><p>'+esc(s)+'</p></li>').join("");
+ root.innerHTML=
+ '<div class="article-heading"><div class="article-heading-top"><span class="article-category">'+esc(cats[n.category]||cats.other)+'</span><div class="article-badges">'+(hot?'<span class="article-badge hot">TIN NÓNG</span>':important?'<span class="article-badge important">ĐÁNG CHÚ Ý</span>':"")+(official?'<span class="article-badge official">NGUỒN CHÍNH THỐNG</span>':"")+'</div></div>'+
+ '<h1>'+esc(title)+'</h1><div class="article-meta"><span class="meta-source"><i>●</i>'+esc(n.source||"Nguồn chưa xác định")+'</span><span>◷ '+fmt(n.publishedAt)+'</span></div></div>'+
  image+
- '<section class="detail-section"><span class="detail-kicker">01 / TỔNG QUAN</span><h2>Chuyện gì đang diễn ra?</h2><p class="detail-lead">'+esc(summary)+'</p></section>'+
- '<section class="detail-section"><span class="detail-kicker">02 / NỘI DUNG ĐÁNG CHÚ Ý</span><h2>Các thông tin chính trong bản tin</h2><ul class="detail-points">'+keypoints+'</ul></section>'+
- '<section class="detail-section"><span class="detail-kicker">03 / GÓC NHÌN THỰC TẾ</span><h2>Ai nên quan tâm?</h2><p>'+esc(categoryImpact[n.category]||categoryImpact.other)+'</p></section>'+
- '<section class="detail-section"><span class="detail-kicker">04 / THEO DÕI TIẾP</span><h2>Những điều cần kiểm chứng</h2><ul class="detail-checks"><li>Đọc toàn bộ bài viết tại nguồn ban đầu, không chỉ dựa vào mô tả RSS.</li><li>Kiểm tra ngày cập nhật, thông tin đính chính và các thông báo mới hơn.</li><li>'+ (n.category==="law"?"Đối chiếu văn bản gốc, số hiệu, cơ quan ban hành, đối tượng áp dụng và ngày có hiệu lực.":"Đối chiếu thông tin với thông báo hoặc dữ liệu từ cơ quan, tổ chức có trách nhiệm.")+'</li></ul></section>'+
- '<div class="detail-note"><b>Minh bạch nội dung:</b> Đây là bản tin biên tập mở rộng từ tiêu đề và mô tả RSS được nguồn cung cấp, không phải toàn văn bài báo. Các nhận định về nhóm ảnh hưởng là hướng dẫn đọc tin, không thay thế xác minh độc lập. Hệ thống không tự bịa thêm số liệu hoặc trích dẫn khi nguồn chưa cung cấp.</div>'+
- '<div class="detail-tags">'+(n.tags||[]).map(t=>'<span class="tag">#'+esc(t)+'</span>').join("")+'</div>'+
- '<div class="detail-actions"><a class="btn btn-primary" href="'+esc(n.link||"#")+'" target="_blank" rel="noopener">Đọc toàn bộ bài gốc tại '+esc(n.source||"nguồn tin")+' ↗</a><button class="btn btn-light" id="copyDetail">Sao chép bản tóm tắt</button></div>';
+ '<div class="article-content-grid"><div class="article-main">'+
+ '<section class="article-section article-intro"><span class="article-overline">TỔNG QUAN</span><h2>Điểm chính của sự việc</h2><p class="article-summary">'+esc(summary)+'</p></section>'+
+ '<section class="article-section"><span class="article-overline">NỘI DUNG</span><h2>Những thông tin cần nắm</h2><ol class="article-points">'+bullets+'</ol></section>'+
+ '<section class="article-section"><span class="article-overline">GÓC NHÌN</span><h2>Ai cần quan tâm?</h2><p>'+esc(audience[n.category]||audience.other)+'</p></section>'+
+ '<section class="article-section"><span class="article-overline">ĐỌC CÓ KIỂM CHỨNG</span><h2>Những điểm nên xác minh</h2><ul class="article-checklist"><li>Kiểm tra nội dung đầy đủ và ngữ cảnh tại nguồn phát hành.</li><li>Đối chiếu ngày đăng, thông tin cập nhật hoặc đính chính mới nhất.</li><li>'+(n.category==="law"?"Kiểm tra văn bản gốc, số hiệu, cơ quan ban hành, đối tượng áp dụng và ngày có hiệu lực.":"Đối chiếu thông tin với thông báo hoặc dữ liệu từ cơ quan, tổ chức có trách nhiệm.")+'</li></ul></section>'+
+ '</div><aside class="article-aside"><div class="aside-card"><span class="aside-icon">↗</span><span class="article-overline">NGUỒN THAM KHẢO</span><h3>Đọc nội dung từ nhà xuất bản</h3><p>Truy cập bài viết gốc để xem toàn bộ thông tin, hình ảnh và các cập nhật mới nhất.</p><a class="article-source-button" href="'+esc(n.link||"#")+'" target="_blank" rel="noopener">Đọc bài gốc <span>↗</span></a></div>'+
+ '<div class="aside-card aside-share"><span class="article-overline">LƯU LẠI</span><h3>Ghi chú nhanh</h3><p>Sao chép tiêu đề, mô tả và đường dẫn nguồn để lưu hoặc chia sẻ.</p><button class="article-copy-button" id="copyDetail">Sao chép thông tin</button></div></aside></div>'+
+ '<div class="article-footnote"><span>ⓘ</span><p>Nội dung hiển thị được tổng hợp từ dữ liệu bản tin hiện có. Với thông tin quan trọng, hãy đối chiếu bài viết gốc và thông báo chính thức trước khi sử dụng hoặc chia sẻ.</p></div>'+
+ '<div class="article-tags">'+(n.tags||[]).map(t=>'<span>#'+esc(t)+'</span>').join("")+'</div>';
  document.title=title+" | Mỗi Ngày Một Điều Hay";
- document.querySelector("#copyDetail").onclick=()=>{const text=title+"\n\n"+summary+"\n\nNguồn: "+(n.source||"")+"\nNgày đăng: "+fmt(n.publishedAt)+"\n"+(n.link||"");navigator.clipboard.writeText(text).then(()=>{const b=document.querySelector("#copyDetail");b.textContent="✓ Đã sao chép";setTimeout(()=>b.textContent="Sao chép bản tóm tắt",1400)}).catch(()=>alert("Không thể sao chép nội dung."));};
+ document.querySelector("#copyDetail").onclick=()=>{const text=title+"\n\n"+summary+"\n\nNguồn: "+(n.source||"")+"\nNgày đăng: "+fmt(n.publishedAt)+"\n"+(n.link||"");navigator.clipboard.writeText(text).then(()=>{const b=document.querySelector("#copyDetail");b.textContent="✓ Đã sao chép";setTimeout(()=>b.textContent="Sao chép thông tin",1400)}).catch(()=>alert("Không thể sao chép nội dung."));};
 }
-fetch(DATA_URL+"?v="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw Error();return r.json();}).then(data=>{const n=(data.items||[]).find(x=>String(x.id||x.link||x.title||"")===q);if(!n){root.innerHTML='<div class="empty-detail"><h1>Không tìm thấy tin tức</h1><p>Tin có thể đã được gỡ khỏi dữ liệu.</p><a class="btn btn-primary" href="./">Về bảng tin</a></div>';return;}render(n);}).catch(()=>{root.innerHTML='<div class="empty-detail"><h1>Không tải được tin</h1><p>Kiểm tra kết nối rồi thử lại.</p><a class="btn btn-primary" href="./">Về bảng tin</a></div>';});
-</script></body></html>
+fetch(DATA_URL+"?v="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw Error();return r.json();}).then(data=>{const n=(data.items||[]).find(x=>String(x.id||x.link||x.title||"")===q);if(!n){root.innerHTML='<div class="detail-error"><h1>Không tìm thấy bài viết</h1><p>Tin có thể đã được cập nhật hoặc không còn trong dữ liệu.</p><a class="btn btn-primary" href="./">Về bảng tin</a></div>';return;}render(n);}).catch(()=>{root.innerHTML='<div class="detail-error"><h1>Chưa thể tải nội dung</h1><p>Kiểm tra kết nối rồi thử lại.</p><a class="btn btn-primary" href="./">Về bảng tin</a></div>';});
+</script>
+</body></html>
