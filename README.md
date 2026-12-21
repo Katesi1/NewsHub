@@ -17,6 +17,17 @@ Website tổng hợp tin tức và kiến thức hữu ích cho cộng đồng V
 
 Có thể chạy cập nhật thủ công trong tab **Actions → Update daily news → Run workflow**.
 
+
+## Công cụ biên tập Facebook
+
+- **Biên tập & sao chép:** mở một tin, chỉnh tiêu đề/nội dung/nguồn/tag rồi sao chép bài đăng.
+- **Viết bài:** tạo bài viết thủ công khi muốn đăng thông báo hoặc nội dung cộng đồng.
+- **Lưu bản nháp:** lưu trong localStorage của trình duyệt hiện tại; không đồng bộ qua máy khác và có thể mất khi xóa dữ liệu trình duyệt.
+- **Trợ lý AI:** nút “Tạo prompt cho ChatGPT” sao chép yêu cầu biên tập có quy tắc kiểm chứng và mở ChatGPT trong tab mới. Dán prompt vào cuộc trò chuyện để AI hỗ trợ. Phiên bản này không gọi API và không yêu cầu lưu API key.
+- **Responsive:** bố cục một cột trên điện thoại; trình biên tập dạng panel toàn màn hình để dễ thao tác cảm ứng.
+
+AI chỉ hỗ trợ diễn đạt, cấu trúc và phát hiện chỗ thiếu dữ liệu. AI không phải nguồn xác minh. Người biên tập phải kiểm tra văn bản gốc, nguồn và quyền sử dụng nội dung trước khi đăng.
+
 ## Nhóm nội dung
 
 - Pháp luật – Chính sách (ưu tiên): văn bản mới, luật, nghị định, thông tư, chính sách.
