@@ -18,3 +18,19 @@ button:disabled{opacity:.55;cursor:wait}.top-actions{gap:9px}.workspace-bar{disp
 .category-tabs .filter.active{background:#eaf2fb;color:var(--navy);border-bottom-color:var(--blue)}
 .btn-delete{background:#fff0ef;color:#b32b2b;border:1px solid #f4d1ce}
 @media(max-width:700px){.top-actions{grid-template-columns:1fr 1fr}.category-tabs{margin-left:-2px;margin-right:-2px}.category-tabs .filter{padding:11px 12px}}
+
+/* Sidebar navigation layout */
+.news-layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:22px;align-items:start;margin-top:8px}
+.news-sidebar{position:sticky;top:18px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:17px 12px;box-shadow:0 4px 15px #172b4407}
+.sidebar-group+.sidebar-group{border-top:1px solid #edf0f4;margin-top:15px;padding-top:15px}
+.sidebar-heading{display:block;padding:0 10px 9px;color:#8995a5;font-size:9px;letter-spacing:.12em}
+.sidebar-nav{display:flex;flex-direction:column;gap:3px}
+.side-link{display:flex;align-items:center;gap:10px;width:100%;border:0;background:transparent;color:#526277;text-align:left;padding:10px;border-radius:8px;font:600 11px "Be Vietnam Pro",sans-serif;cursor:pointer}
+.side-link>span{width:17px;text-align:center;color:#8294aa;font-size:14px}
+.side-link:hover{background:#f4f7fb}.side-link.active{background:#eaf2fb;color:var(--navy);font-weight:800}.side-link.active>span{color:var(--blue)}
+.sidebar-tools{border-top:1px solid #edf0f4;margin-top:15px;padding:14px 8px 2px}
+.delete-old{width:100%;border:1px solid #f2d7d4;background:#fff5f4;color:#a93434;border-radius:8px;padding:10px 8px;font:700 10px "Be Vietnam Pro",sans-serif;cursor:pointer}
+.sidebar-tools p{font-size:9px;line-height:1.6;color:#929eac;margin:8px 2px 0}
+.feed-column{min-width:0}.feed-column .feed-meta{margin:0 0 13px}.feed-column .news-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:900px){.news-layout{grid-template-columns:190px minmax(0,1fr);gap:14px}.feed-column .news-grid{grid-template-columns:1fr}}
+@media(max-width:700px){.news-layout{grid-template-columns:1fr;gap:15px}.news-sidebar{position:static;padding:13px}.sidebar-group+.sidebar-group{margin-top:11px;padding-top:11px}.sidebar-nav{display:grid;grid-template-columns:1fr 1fr;gap:5px}.side-link{font-size:10px;padding:10px 8px}.sidebar-heading{padding-bottom:7px}.sidebar-tools{margin-top:11px;padding-top:11px}.sidebar-tools p{display:none}.feed-column .news-grid{grid-template-columns:1fr}}
