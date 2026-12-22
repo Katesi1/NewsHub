@@ -1,44 +1,878 @@
 {
-  "updatedAt": "2026-12-21T20:02:05.699545+00:00",
+  "updatedAt": "2026-12-22T03:36:43.959858+00:00",
   "items": [
+    {
+      "id": "https://thanhnien.vn/540-dai-bieu-du-dai-hoi-hoi-nha-bao-viet-nam-185261222092955579.htm",
+      "title": "540 đại biểu dự Đại hội Hội Nhà báo Việt Nam",
+      "summary": "Sáng nay 22.12, tại nhà khách La Thành (Hà Nội), Đại hội đại biểu toàn quốc Hội Nhà báo Việt Nam lần thứ XII, nhiệm kỳ 2026 - 2031 tiến hành phiên thứ nhất.",
+      "link": "https://thanhnien.vn/540-dai-bieu-du-dai-hoi-hoi-nha-bao-viet-nam-185261222092955579.htm",
+      "source": "Thanh Niên – Thời sự",
+      "publishedAt": "2026-12-22T03:06:00+00:00",
+      "category": "law",
+      "tags": [
+        "ChinhSachMoi"
+      ],
+      "image": null
+    },
+    {
+      "id": "https://thanhnien.vn/khong-bo-sot-mot-tac-dat-tim-thay-hang-chuc-hai-cot-liet-si-o-quang-ngai-185261222082408893.htm",
+      "title": "Không bỏ sót một tấc đất, tìm thấy hàng chục hài cốt liệt sĩ ở Quảng Ngãi",
+      "summary": "Lực lượng quân đội đã tìm kiếm, quy tập được 27 hài cốt liệt sĩ và 1 bộ hài cốt liệt sĩ tập thể chưa bóc tách tại khu vực Gò Mồ (thôn Ngọc Trì) và thôn Thạch An, xã Bình Chương, tỉnh Quảng Ngãi.",
+      "link": "https://thanhnien.vn/khong-bo-sot-mot-tac-dat-tim-thay-hang-chuc-hai-cot-liet-si-o-quang-ngai-185261222082408893.htm",
+      "source": "Thanh Niên – Thời sự",
+      "publishedAt": "2026-12-22T02:50:00+00:00",
+      "category": "society",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "https://thanhnien.vn/13-nguoi-bi-phat-hon-400-trieu-dong-vi-vi-pham-quy-dinh-xuat-nhap-canh-luu-tru-185261222082403155.htm",
+      "title": "13 người bị phạt hơn 400 triệu đồng vì vi phạm quy định xuất nhập cảnh, lưu trú",
+      "summary": "Công an xã Cồn Tiên (Quảng Trị) vừa phối hợp xử phạt 13 người vi phạm quy định về thủ tục xuất nhập cảnh và thông báo lưu trú.",
+      "link": "https://thanhnien.vn/13-nguoi-bi-phat-hon-400-trieu-dong-vi-vi-pham-quy-dinh-xuat-nhap-canh-luu-tru-185261222082403155.htm",
+      "source": "Thanh Niên – Thời sự",
+      "publishedAt": "2026-12-22T02:33:00+00:00",
+      "category": "society",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "https://thanhnien.vn/thuc-nghiem-hien-truong-vu-giet-nguoi-roi-hiep-dam-tren-nui-o-an-giang-185261222082932186.htm",
+      "title": "Thực nghiệm hiện trường vụ giết người rồi hiếp dâm trên núi ở An Giang",
+      "summary": "Sau khi sát hại một phụ nữ, bị can Chau Sem thực hiện hành vi hiếp dâm rồi che giấu thi thể nạn nhân. Công an tỉnh An Giang đã tổ chức thực nghiệm hiện trường nhằm phục vụ công tác truy tố, xét xử đúng người, đúng tội.",
+      "link": "https://thanhnien.vn/thuc-nghiem-hien-truong-vu-giet-nguoi-roi-hiep-dam-tren-nui-o-an-giang-185261222082932186.htm",
+      "source": "Thanh Niên – Thời sự",
+      "publishedAt": "2026-12-22T02:17:00+00:00",
+      "category": "society",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "https://vnexpress.net/nguoi-nha-benh-nhan-ngu-ngoai-troi-trong-dem-ret-buot-5158673.html",
+      "title": "Người nhà bệnh nhân ngủ ngoài trời trong đêm rét buốt",
+      "summary": "Nhiệt độ Hà Nội về đêm xuống khoảng 11 độ C, nhiều người nhà bệnh nhân tìm những góc khuất gió, nằm co ro ngoài trời, tranh thủ chợp mắt sau những giờ chăm sóc người thân.",
+      "link": "https://vnexpress.net/nguoi-nha-benh-nhan-ngu-ngoai-troi-trong-dem-ret-buot-5158673.html",
+      "source": "VnExpress – Thời sự",
+      "publishedAt": "2026-12-22T02:08:54+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/22/wm1-4-1797896234-1797896666.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Ve-boLHCVYn4MD4vguuw3Q"
+    },
+    {
+      "id": "https://thanhnien.vn/co-nen-dau-tu-vao-dien-thoai-dung-pin-silicon-carbon-18526122118442426.htm",
+      "title": "Có nên đầu tư vào điện thoại dùng pin silicon-carbon?",
+      "summary": "Pin silicon-carbon giúp điện thoại đạt dung lượng lớn trong thiết kế mỏng nhẹ, nhưng lợi ích thực tế chưa chắc tương xứng chi phí.",
+      "link": "https://thanhnien.vn/co-nen-dau-tu-vao-dien-thoai-dung-pin-silicon-carbon-18526122118442426.htm",
+      "source": "Thanh Niên – Công nghệ",
+      "publishedAt": "2026-12-22T01:51:00+00:00",
+      "category": "technology",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "https://thanhnien.vn/my-muon-bop-nghet-viec-san-xuat-dram-cua-trung-quoc-185261222004229276.htm",
+      "title": "Mỹ muốn 'bóp nghẹt' việc sản xuất DRAM của Trung Quốc",
+      "summary": "Chính phủ Mỹ cân nhắc kiểm soát thiết bị bán dẫn Trung Quốc bằng đạo luật mới, tập trung vào công nghệ sản xuất DRAM và HBM, theo Wccftech.",
+      "link": "https://thanhnien.vn/my-muon-bop-nghet-viec-san-xuat-dram-cua-trung-quoc-185261222004229276.htm",
+      "source": "Thanh Niên – Công nghệ",
+      "publishedAt": "2026-12-22T01:33:00+00:00",
+      "category": "law",
+      "tags": [
+        "LuatMoi",
+        "CongNghe",
+        "ChinhSachMoi"
+      ],
+      "image": null
+    },
+    {
+      "id": "https://vnexpress.net/dieu-gi-xay-ra-khi-tre-thieu-vitamin-d-keo-dai-5158685.html",
+      "title": "Điều gì xảy ra khi trẻ thiếu vitamin D kéo dài?",
+      "summary": "Thiếu vitamin D kéo dài có thể ảnh hưởng đến tăng trưởng chiều cao, còi xương, yếu cơ, chậm phát triển vận động, thậm chí co giật do hạ canxi máu.",
+      "link": "https://vnexpress.net/dieu-gi-xay-ra-khi-tre-thieu-vitamin-d-keo-dai-5158685.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2026-12-22T01:30:00+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://i1-suckhoe.vnecdn.net/2026/12/22/image001-1797900180-6712-1797900225.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=A4ErO6J61lWdOG05FXSpsg"
+    },
+    {
+      "id": "https://vnexpress.net/nhet-chai-nhua-15-cm-vao-hau-mon-nguoi-dan-ong-dung-moc-kheu-gay-thung-ruot-5158657.html",
+      "title": "Nhét chai nhựa 15 cm vào hậu môn, người đàn ông dùng móc khều gây thủng ruột",
+      "summary": "Người đàn ông 38 tuổi ở Quảng Châu tự nhét chai nhựa dài 15 cm vào hậu môn, sau đó dùng móc tự chế khều ngược ra và đâm thủng thành ruột",
+      "link": "https://vnexpress.net/nhet-chai-nhua-15-cm-vao-hau-mon-nguoi-dan-ong-dung-moc-kheu-gay-thung-ruot-5158657.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2026-12-22T01:24:45+00:00",
+      "category": "society",
+      "tags": [
+        "CongNghe"
+      ],
+      "image": "https://i1-suckhoe.vnecdn.net/2026/12/21/6-1797865902-1420-1797866063.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=sxyH_nqqVs2w-gM796h3Yw"
+    },
+    {
+      "id": "https://thanhnien.vn/xe-mercedes-lao-len-via-he-3-nguoi-bi-thuong-185261222080608906.htm",
+      "title": "Xe Mercedes lao lên vỉa hè, 3 người bị thương",
+      "summary": "Đang lưu thông trên đường Trần Duy Hưng (Hà Nội), xe Mercedes bất ngờ lao lên vỉa hè, đâm thẳng vào gốc cây và cửa cuốn nhà dân. Hậu quả, tài xế và 2 phụ nữ trên xe bị thương.",
+      "link": "https://thanhnien.vn/xe-mercedes-lao-len-via-he-3-nguoi-bi-thuong-185261222080608906.htm",
+      "source": "Thanh Niên – Thời sự",
+      "publishedAt": "2026-12-22T01:20:00+00:00",
+      "category": "society",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "https://vnexpress.net/camera-ghi-lai-dan-cho-cung-up-sot-co-chu-5158509.html",
+      "title": "Camera ghi lại đàn chó cưng 'úp sọt' cô chủ",
+      "summary": "Đang nằm võng thư giãn, cô gái bất ngờ bị ba chú chó lao tới quấn chặt trong chiếc võng.",
+      "link": "https://vnexpress.net/camera-ghi-lai-dan-cho-cung-up-sot-co-chu-5158509.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2026-12-22T01:00:00+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/21/52118b55ec4c4c34bee621a3e781b8-9404-5505-1797840545.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=KRJMrmaFmq4y7aI8ON9q4Q&t=image"
+    },
+    {
+      "id": "https://vnexpress.net/me-mang-mau-hiem-con-nguy-co-bat-dong-nhom-mau-5158682.html",
+      "title": "Mẹ mang máu hiếm, con nguy cơ bất đồng nhóm máu",
+      "summary": "Chị Giang, 26 tuổi, khám thai tuần 32 mới biết thuộc nhóm máu Rh(-) trong khi chồng nhóm Rh(+), con sinh ra có thể bất đồng nhóm máu với mẹ.",
+      "link": "https://vnexpress.net/me-mang-mau-hiem-con-nguy-co-bat-dong-nhom-mau-5158682.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2026-12-22T01:00:00+00:00",
+      "category": "society",
+      "tags": [
+        "CongNghe"
+      ],
+      "image": "https://i1-suckhoe.vnecdn.net/2026/12/22/image001-1797899530-4313-1797899647.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=VMNE-kEt-lqCZsApDxwvRg"
+    },
+    {
+      "id": "https://vnexpress.net/bao-hiem-pvi-phan-phoi-san-pham-suc-khoe-qua-he-thong-t-matsuoka-nura-5158612.html",
+      "title": "Bảo hiểm PVI phân phối sản phẩm sức khỏe qua hệ thống T-Matsuoka Nura",
+      "summary": "Bảo hiểm PVI đưa sản phẩm bảo hiểm sức khỏe Ưu Việt vào phân phối qua hệ thống trung tâm tầm soát T-Matsuoka Nura, nhằm hỗ trợ khách hàng chăm sóc sức khỏe và dự phòng tài chính.",
+      "link": "https://vnexpress.net/bao-hiem-pvi-phan-phoi-san-pham-suc-khoe-qua-he-thong-t-matsuoka-nura-5158612.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2026-12-22T01:00:00+00:00",
+      "category": "society",
+      "tags": [
+        "BaoHiem"
+      ],
+      "image": "https://i1-kinhdoanh.vnecdn.net/2026/12/21/dsc04179-1797851827-4153-1797851915.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=I2l9i0EbmRV80V8WQjHAkw"
+    },
+    {
+      "id": "https://vnexpress.net/benh-vien-mat-viet-nga-mo-80-000-ca-smile-va-smile-pro-5158605.html",
+      "title": "Bệnh viện Mắt Việt - Nga mổ 80.000 ca Smile và Smile Pro",
+      "summary": "Carl Zeiss Việt Nam trao chứng nhận Top Contributor cho hệ thống Bệnh viện Mắt Quốc tế Việt - Nga, ghi nhận mốc 80.000 ca điều trị khúc xạ bằng Smile và Smile Pro.",
+      "link": "https://vnexpress.net/benh-vien-mat-viet-nga-mo-80-000-ca-smile-va-smile-pro-5158605.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2026-12-22T01:00:00+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://i1-suckhoe.vnecdn.net/2026/12/21/image-jpeg-1797854302-1613-1797854323.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Ut8RFajBiD1OtLjPfl8baA"
+    },
+    {
+      "id": "https://vnexpress.net/msb-ra-mat-the-tin-dung-danh-cho-chu-ho-kinh-doanh-5158602.html",
+      "title": "MSB ra mắt thẻ tín dụng dành cho chủ hộ kinh doanh",
+      "summary": "MSB ra mắt thẻ tín dụng Visa M.Wave hạng Platinum dành riêng cho nhóm chủ hộ kinh doanh, hoàn tiền tới 36 triệu đồng mỗi năm cho chi phí quảng cáo và phần mềm kinh doanh.",
+      "link": "https://vnexpress.net/msb-ra-mat-the-tin-dung-danh-cho-chu-ho-kinh-doanh-5158602.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2026-12-22T01:00:00+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://i1-kinhdoanh.vnecdn.net/2026/12/21/originalb9b5-b013e1e4890bf04-j-1520-6415-1797849050.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=OTuG_lKr39VF_ytZbrParQ"
+    },
+    {
+      "id": "https://vnexpress.net/norton-park-mo-ban-can-ho-gia-tu-66-trieu-dong-mot-m2-5158553.html",
+      "title": "Norton Park mở bán căn hộ giá từ 66 triệu đồng một m2",
+      "summary": "Norton Park mở bán phân khu B với đa dạng loại hình căn hộ, giá từ 66 triệu đồng mỗi m2, tổng mức chiết khấu đến 17%.",
+      "link": "https://vnexpress.net/norton-park-mo-ban-can-ho-gia-tu-66-trieu-dong-mot-m2-5158553.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2026-12-22T01:00:00+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/21/1-1797844567-5729-1797844725.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=hKRSC5ycXGrpbux4-nzfUQ"
+    },
+    {
+      "id": "https://vnexpress.net/hyundai-palisade-hybrid-tren-hanh-trinh-12-500-km-toi-tay-tang-5151696.html",
+      "title": "Hyundai Palisade Hybrid trên hành trình 12.500 km tới Tây Tạng",
+      "summary": "Đảm nhiệm vai trò xe dẫn đoàn tại Everest Rally 2026, Palisade Hybrid vượt hơn 12.500 km qua ba quốc gia, trải nghiệm đa dạng địa hình và điều kiện khí hậu khắc nghiệt.",
+      "link": "https://vnexpress.net/hyundai-palisade-hybrid-tren-hanh-trinh-12-500-km-toi-tay-tang-5151696.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2026-12-22T01:00:00+00:00",
+      "category": "society",
+      "tags": [
+        "CongNghe"
+      ],
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/21/2-1797832629-9306-1797844386.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=15fkfqtS6cx6aBJo2kCjHw"
+    },
+    {
+      "id": "https://vnexpress.net/ke-giau-xac-nguoi-phu-nu-tren-nui-dien-lai-hanh-vi-5158678.html",
+      "title": "Kẻ giấu xác người phụ nữ trên núi diễn lại hành vi",
+      "summary": "Chau Sem, 31 tuổi, bị cáo buộc dùng dao sát hại người phụ nữ 44 tuổi, sau đó xâm hại thi thể và giấu trong hố trên núi ở Tri Tôn.",
+      "link": "https://vnexpress.net/ke-giau-xac-nguoi-phu-nu-tren-nui-dien-lai-hanh-vi-5158678.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2026-12-22T00:56:45+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/22/h7-1797897580-2951-1797897606.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=NWC-IeWDYgDhNYn9wsub6g"
+    },
+    {
+      "id": "https://vnexpress.net/nghi-si-cong-hoa-tu-chuc-som-de-do-ton-tien-thue-cua-dan-5158675.html",
+      "title": "Nghị sĩ Cộng hòa từ chức sớm để 'đỡ tốn tiền thuế của dân'",
+      "summary": "Hạ nghị sĩ Lauren Boebert từ chức ngay trước thời điểm mãn nhiệm để chuyển sang lĩnh vực tư nhân vì \"muốn tiết kiệm tiền thuế của người dân\".",
+      "link": "https://vnexpress.net/nghi-si-cong-hoa-tu-chuc-som-de-do-ton-tien-thue-cua-dan-5158675.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2026-12-22T00:40:02+00:00",
+      "category": "society",
+      "tags": [
+        "Thue"
+      ],
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/22/AFP-20250305-36Z63K7-v1-HighRe-9408-5718-1797899303.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=I1gRQVbTgiJ3WgB58U_Tag"
+    },
+    {
+      "id": "https://vnexpress.net/nen-mua-vinfast-vf-8-hay-toyota-corolla-cross-1-8-hev-5158260.html",
+      "title": "Nên mua VinFast VF 8 hay Toyota Corolla Cross 1.8 HEV?",
+      "summary": "Tôi đổi xe mới, cùng tầm tiền tôi phân vân giữa hai lựa chọn trên, nhờ độc giả có kinh nghiệm tư vấn thêm. (Lưu Minh)",
+      "link": "https://vnexpress.net/nen-mua-vinfast-vf-8-hay-toyota-corolla-cross-1-8-hev-5158260.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2026-12-22T00:21:56+00:00",
+      "category": "society",
+      "tags": [
+        "CongNghe"
+      ],
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/21/toyotacorollacross20244-179781-7884-6776-1797815260.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=ML6E_k3So5GIJD_cgWTmfg"
+    },
+    {
+      "id": "https://vnexpress.net/spacex-thu-hoi-thanh-cong-tang-day-starship-cho-cu-bat-kep-lich-su-5158671.html",
+      "title": "SpaceX thu hồi thành công tầng đẩy Starship, chờ cú bắt kép lịch sử",
+      "summary": "Lần đầu tiên sau gần hai năm, SpaceX thu hồi thành công tầng đẩy của tên lửa Starship trong chuyến bay 16 lúc rạng sáng nay (giờ Hà Nội), sẵn sàng chờ tầng trên Ship quay về tháp phóng vào ngày mai.",
+      "link": "https://vnexpress.net/spacex-thu-hoi-thanh-cong-tang-day-starship-cho-cu-bat-kep-lich-su-5158671.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2026-12-22T00:19:03+00:00",
+      "category": "society",
+      "tags": [
+        "CongNghe"
+      ],
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/22/SpaceXbackGif-1797897996-3986-1797898183.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=4hbqvbRWXbbFVey30EtJCA&t=image"
+    },
+    {
+      "id": "https://thanhnien.vn/nhung-mon-do-cong-nghe-thap-nien-1990-bat-ngo-tro-lai-185261221111937107.htm",
+      "title": "Những món đồ công nghệ thập niên 1990 bất ngờ trở lại",
+      "summary": "Giữa thời đại smartphone và trí tuệ nhân tạo, những món đồ công nghệ tưởng lỗi thời lại mang đến sức hút riêng.",
+      "link": "https://thanhnien.vn/nhung-mon-do-cong-nghe-thap-nien-1990-bat-ngo-tro-lai-185261221111937107.htm",
+      "source": "Thanh Niên – Công nghệ",
+      "publishedAt": "2026-12-22T00:10:00+00:00",
+      "category": "technology",
+      "tags": [
+        "CongNghe"
+      ],
+      "image": null
+    },
+    {
+      "id": "https://vnexpress.net/viet-nam-vuon-xa-den-dau-sau-40-nam-doi-moi-5158664.html",
+      "title": "Việt Nam vươn xa đến đâu sau 40 năm Đổi mới?",
+      "summary": "Giữa thập niên 80, điều thế giới nhớ về Việt Nam là một quốc gia vừa kiên cường đi qua chiến tranh, nhưng khó khăn thiếu thốn đủ bề.",
+      "link": "https://vnexpress.net/viet-nam-vuon-xa-den-dau-sau-40-nam-doi-moi-5158664.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2026-12-22T00:08:23+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://i1-kinhdoanh.vnecdn.net/2026/12/22/newThumbnail40namDoimoiv71500x-4225-6489-1797876908.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=F3ZJpYOw4VEOlcX9NhPodw"
+    },
+    {
+      "id": "https://vnexpress.net/ong-kim-jong-un-tuyen-bo-tang-cuong-the-tran-hat-nhan-trieu-tien-5158669.html",
+      "title": "Ông Kim Jong-un tuyên bố tăng cường thế trận hạt nhân Triều Tiên",
+      "summary": "Lãnh đạo Triều Tiên Kim Jong-un cho biết nước này đã thông qua các biện pháp mới nhằm tăng cường thế trận hạt nhân và cam kết mở rộng lực lượng hạt nhân.",
+      "link": "https://vnexpress.net/ong-kim-jong-un-tuyen-bo-tang-cuong-the-tran-hat-nhan-trieu-tien-5158669.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2026-12-22T00:05:42+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/22/20261221T221449Z66183RC2LCPA95-5409-4513-1797896543.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=itjim-VoF4TZem8Y9zsd-Q"
+    },
+    {
+      "id": "https://vnexpress.net/tour-san-tuyet-trung-quoc-7-trieu-dong-hut-khach-viet-5158531.html",
+      "title": "Tour săn tuyết Trung Quốc 7 triệu đồng hút khách Việt",
+      "summary": "Tour đường bộ săn tuyết ở núi Kiệu Tử, Trung Quốc, giá 7 triệu đồng được đặt nhiều dịp cuối năm, một số đoàn kín chỗ đến hết tháng 12.",
+      "link": "https://vnexpress.net/tour-san-tuyet-trung-quoc-7-trieu-dong-hut-khach-viet-5158531.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2026-12-22T00:00:00+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://i1-dulich.vnecdn.net/2026/12/21/1wupukzwkli9ikeyxamvv9usvi7chm-4772-5054-1797842438.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=bQhIQeebEt3OV5q3BMyavw"
+    },
+    {
+      "id": "https://vnexpress.net/elon-musk-bat-dau-thuc-hien-cam-ket-rot-20-ty-usd-vao-tai-khoan-trump-cho-tre-em-my-5158667.html",
+      "title": "Elon Musk bắt đầu thực hiện cam kết rót 20 tỷ USD vào Tài khoản Trump cho trẻ em Mỹ",
+      "summary": "Elon Musk và SpaceX bắt đầu chuyển hai cổ phiếu cho mỗi trẻ em Mỹ đã đăng ký Tài khoản Trump, với tổng giá trị có thể vượt 20 tỷ USD nếu toàn bộ người đủ điều kiện đều nhận quà.",
+      "link": "https://vnexpress.net/elon-musk-bat-dau-thuc-hien-cam-ket-rot-20-ty-usd-vao-tai-khoan-trump-cho-tre-em-my-5158667.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2026-12-21T23:53:32+00:00",
+      "category": "society",
+      "tags": [
+        "CongNghe"
+      ],
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/22/2026t162337z-rc26znau7izn-rtrm-4389-7244-1797895772.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=aSddiAJaNUOfqB9U1qfjtg"
+    },
+    {
+      "id": "https://vnexpress.net/aston-villa-thang-chelsea-du-choi-thieu-nguoi-5158672.html",
+      "title": "Aston Villa thắng Chelsea dù chơi thiếu người",
+      "summary": "Aston Villa thắng Chelsea 2-0 ở vòng 16 Ngoại hạng Anh, dù chơi thiếu người hơn nửa giờ và trải qua một tình huống thoát thẻ đỏ gây tranh cãi.",
+      "link": "https://vnexpress.net/aston-villa-thang-chelsea-du-choi-thieu-nguoi-5158672.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2026-12-21T23:41:39+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://i1-thethao.vnecdn.net/2026/12/22/a-nh-ma-n-hi-nh-lu-c-179789647-6255-1755-1797896478.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=tv47R0QRpTYY_Z4GwK7U9Q"
+    },
+    {
+      "id": "https://vnexpress.net/chu-re-nigeria-mac-ao-dai-hat-tieng-viet-cuoi-vo-thanh-hoa-5158328.html",
+      "title": "Chú rể Nigeria mặc áo dài, hát tiếng Việt cưới vợ Thanh Hóa",
+      "summary": "Sau một tuần tự luyện, chú rể Philip Caleb Binna hát ca khúc \"50 năm về sau\" bằng hai thứ tiếng Việt - Trung tặng vợ và 600 khách mời trong hôn lễ của mình.",
+      "link": "https://vnexpress.net/chu-re-nigeria-mac-ao-dai-hat-tieng-viet-cuoi-vo-thanh-hoa-5158328.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2026-12-21T23:29:00+00:00",
+      "category": "society",
+      "tags": [
+        "CongNghe"
+      ],
+      "image": "https://i1-giadinh.vnecdn.net/2026/12/21/936477819-n-1797864253-5991-1797865529.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=29lMlRPe_gcCANEJ_sgcOg"
+    },
+    {
+      "id": "https://vnexpress.net/thien-ha-de-nhat-hung-quan-hai-van-30-nam-truoc-5158190.html",
+      "title": "'Thiên hạ đệ nhất hùng quan' Hải Vân 30 năm trước",
+      "summary": "Đèo Hải Vân với những khúc cua uốn lượn, núi rừng trùng điệp và biển xanh mênh mông hiện lên qua loạt bưu thiếp từ thập niên 1990.",
+      "link": "https://vnexpress.net/thien-ha-de-nhat-hung-quan-hai-van-30-nam-truoc-5158190.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2026-12-21T23:15:19+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://i1-dulich.vnecdn.net/2026/12/20/20-2-1797767428.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=nAVd5lPVNrzw6zhmHOctQQ"
+    },
+    {
+      "id": "https://vnexpress.net/diem-tin-6h-so-nguoi-ngo-doc-sau-an-banh-mi-banh-bao-o-ha-tinh-tang-len-56-gia-vang-mieng-sjc-di-ngang-5158668.html",
+      "title": "Điểm tin 6h: Số người ngộ độc sau ăn bánh mì, bánh bao ở Hà Tĩnh tăng lên 56 | Giá vàng miếng SJC đi ngang",
+      "summary": "Nam sinh mất liên lạc khi leo núi Tà Chì Nhù; Chợ đầu mối TP HCM có thể được hỗ trợ đến 10 tỷ đồng kiểm soát thực phẩm...",
+      "link": "https://vnexpress.net/diem-tin-6h-so-nguoi-ngo-doc-sau-an-banh-mi-banh-bao-o-ha-tinh-tang-len-56-gia-vang-mieng-sjc-di-ngang-5158668.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2026-12-21T23:05:46+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/22/179789377684621479483505191090-5509-8376-1797893818.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=xafcQjpS4j1Hf_w6fssA3g"
+    },
+    {
+      "id": "https://vnexpress.net/jensen-huang-gui-nhan-vien-toi-da-khien-cac-ban-that-vong-5158666.html",
+      "title": "Jensen Huang gửi nhân viên: 'Tôi đã khiến các bạn thất vọng'",
+      "summary": "Trong thư gửi nhân viên nhân dịp Giáng sinh, CEO Nvidia Jensen Huang bày tỏ sự hối tiếc về những gì đã xảy ra và nói sẽ nỗ lực không ngừng để lấy lại niềm tin.",
+      "link": "https://vnexpress.net/jensen-huang-gui-nhan-vien-toi-da-khien-cac-ban-that-vong-5158666.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2026-12-21T23:05:44+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/22/AFP-20261203-D9EN4HT-v1-HighRe-2886-9963-1797894038.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=mm0dSBZj50IDnPb4qgeONw"
+    },
+    {
+      "id": "https://vnexpress.net/ten-lua-sarmat-quy-satan-2-cua-nga-manh-the-nao-5158559.html",
+      "title": "Tên lửa Sarmat 'Quỷ Satan 2' của Nga mạnh thế nào?",
+      "summary": "Sarmat, tên lửa liên lục địa hạng nặng Nga vừa đưa vào trực chiến, mang được tới 10 đầu đạn hạt nhân, tăng tốc nhanh và có thể bay vòng qua Nam Cực để né radar.",
+      "link": "https://vnexpress.net/ten-lua-sarmat-quy-satan-2-cua-nga-manh-the-nao-5158559.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2026-12-21T23:00:18+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/21/intro300180-1797843965-1321-1797844205.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=z14xrcrJJaJCNSYsj-fNOQ"
+    },
+    {
+      "id": "https://vnexpress.net/can-nha-hoa-lau-dai-bang-vi-gia-chu-quen-khoa-voi-nuoc-5158593.html",
+      "title": "Căn nhà hóa 'lâu đài băng' vì gia chủ quên khóa vòi nước",
+      "summary": "Quên khóa vòi nước bếp khi ra ngoài ba ngày giữa thời tiết giá rét ở Hắc Long Giang, người đàn ông trở về thấy sàn nhà, bàn bếp đóng băng dày và đường ống nứt vỡ.",
+      "link": "https://vnexpress.net/can-nha-hoa-lau-dai-bang-vi-gia-chu-quen-khoa-voi-nuoc-5158593.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2026-12-21T23:00:00+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://i1-giadinh.vnecdn.net/2026/12/21/a-nh-ma-n-hi-nh-lu-c-179784813-3097-5099-1797848174.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=DLo1R9HZRfyfK0K-TytqoA"
+    },
+    {
+      "id": "https://vnexpress.net/gout-cap-viem-tuy-lien-cau-lon-rinh-rap-sau-bua-tiec-tat-nien-5156667.html",
+      "title": "Gout cấp, viêm tụy, liên cầu lợn rình rập sau bữa tiệc tất niên",
+      "summary": "Thực đơn tất niên dồn dập thịt đỏ, nội tạng, món chiên rán, tiết canh cùng những cuộc rượu bia kéo dài khiến cơ thể quá tải, dễ khởi phát cơn gout cấp, rối loạn tiêu hóa, ngộ độc, thậm chí nhiễm liên cầu lợn.",
+      "link": "https://vnexpress.net/gout-cap-viem-tuy-lien-cau-lon-rinh-rap-sau-bua-tiec-tat-nien-5156667.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2026-12-21T23:00:00+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://i1-suckhoe.vnecdn.net/2026/12/21/8c7cdbef697fdb21826e-179782191-8886-7497-1797821981.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=rqSB2S5E7mOvTghc7r8Qmg"
+    },
+    {
+      "id": "https://vnexpress.net/hang-trung-quoc-trieu-hoi-xe-sau-be-boi-gay-ban-dap-phanh-5158030.html",
+      "title": "Hãng Trung Quốc triệu hồi xe sau bê bối gãy bàn đạp phanh",
+      "summary": "Sau vụ gãy bàn đạp phanh khi thử nghiệm, JAC Motors thông báo triệu hồi 25.321 xe thuộc ba dòng của thương hiệu xe sang Maextro.",
+      "link": "https://vnexpress.net/hang-trung-quoc-trieu-hoi-xe-sau-be-boi-gay-ban-dap-phanh-5158030.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2026-12-21T23:00:00+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/21/Maextro2-1797837549-9509-1797837642.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=_W-tBYIoU2wk6Y1zqeVVHA"
+    },
+    {
+      "id": "https://bnews.vn/phe-duyet-chien-luoc-tai-nguyen-nuoc-quoc-gia-den-nam-2035/468080.html",
+      "title": "Phê duyệt Chiến lược tài nguyên nước quốc gia đến năm 2035",
+      "summary": "Phó Thủ tướng Hồ Quốc Dũng vừa ký ban hành Quyết định số 2495/QĐ-TTg phê duyệt Chiến lược tài nguyên nước quốc gia đến năm 2035, tầm nhìn đến năm 2075 (Chiến lược).",
+      "link": "https://bnews.vn/phe-duyet-chien-luoc-tai-nguyen-nuoc-quoc-gia-den-nam-2035/468080.html",
+      "source": "Bnews – Truyền thông chính sách",
+      "publishedAt": "2026-12-21T23:00:00+00:00",
+      "category": "law",
+      "tags": [
+        "ChinhSachMoi"
+      ],
+      "image": null
+    },
+    {
+      "id": "https://vnexpress.net/man-utd-khong-du-da-cho-phien-cho-thang-1-2027-5158663.html",
+      "title": "Man Utd không dư dả cho phiên chợ tháng 1/2027",
+      "summary": "Đứng bét bảng Ngoại hạng Anh dịp Giáng sinh, Man Utd cần tăng cường cả ba tuyến trong tháng 1/2027, nhưng ngân sách lại không dư dả.",
+      "link": "https://vnexpress.net/man-utd-khong-du-da-cho-phien-cho-thang-1-2027-5158663.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2026-12-21T22:57:31+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://i1-thethao.vnecdn.net/2026/12/22/ac7c1399776742deb1ad116015c388-5301-5571-1797876812.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=NzYbQfCS94tsEOoLSszO0Q"
+    },
+    {
+      "id": "https://thanhnien.vn/lanh-dao-tphcm-toi-co-so-thao-go-diem-nghen-185261221215538519.htm",
+      "title": "Lãnh đạo TP.HCM tới cơ sở tháo gỡ điểm nghẽn",
+      "summary": "Trực tiếp làm việc với phường, xã, lãnh đạo UBND TP.HCM lắng nghe những khó khăn, vướng mắc từ cơ sở, đồng thời yêu cầu các sở, ngành phối hợp tháo gỡ, đẩy mạnh phân cấp, phân quyền.",
+      "link": "https://thanhnien.vn/lanh-dao-tphcm-toi-co-so-thao-go-diem-nghen-185261221215538519.htm",
+      "source": "Thanh Niên – Thời sự",
+      "publishedAt": "2026-12-21T22:30:00+00:00",
+      "category": "society",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "https://thanhnien.vn/le-phong-tuong-chinh-quy-trong-toan-quan-185261221194807632.htm",
+      "title": "Lễ phong tướng chính quy trong toàn quân",
+      "summary": "Ngày 1.9.1959, Chủ tịch Hồ Chí Minh trao quân hàm cấp tướng cho cán bộ cao cấp quân đội. Đây là lễ phong tướng chính quy đầu tiên trong toàn quân kể từ ngày Chính phủ về thủ đô Hà Nội.",
+      "link": "https://thanhnien.vn/le-phong-tuong-chinh-quy-trong-toan-quan-185261221194807632.htm",
+      "source": "Thanh Niên – Thời sự",
+      "publishedAt": "2026-12-21T22:12:00+00:00",
+      "category": "law",
+      "tags": [
+        "ChinhSachMoi"
+      ],
+      "image": null
+    },
+    {
+      "id": "https://vnexpress.net/nu-sinh-tot-nghiep-voi-diem-cao-nhat-hv-ky-thuat-quan-su-5158377.html",
+      "title": "Nữ sinh tốt nghiệp với điểm cao nhất HV Kỹ thuật quân sự",
+      "summary": "Thấu hiểu ý nghĩa của liên lạc thông suốt khi bố thường xuyên ra khơi, Huyền gắn bó hơn với ngành Thông tin, tốt nghiệp với điểm cao nhất Học viện Kỹ thuật quân sự năm nay.",
+      "link": "https://vnexpress.net/nu-sinh-tot-nghiep-voi-diem-cao-nhat-hv-ky-thuat-quan-su-5158377.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2026-12-21T22:06:00+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/21/mta-1797840986-7998-1797843649.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=1Vn4BnnpZz-qGoa0MHVerw"
+    },
+    {
+      "id": "https://thanhnien.vn/lap-du-an-ma-lua-hon-498-ti-dong-o-phu-quoc-19-bi-cao-lanh-an-185261221202523824.htm",
+      "title": "Vẽ dự án 'ma' lừa hơn 498 tỉ đồng ở Phú Quốc: 19 bị cáo lãnh án",
+      "summary": "TAND tỉnh An Giang tuyên án đối với 19 bị cáo liên quan trong vụ vẽ dự án 'ma', lừa đảo hơn 498 tỉ đồng của 352 bị hại xảy ra tại Phú Quốc.",
+      "link": "https://thanhnien.vn/lap-du-an-ma-lua-hon-498-ti-dong-o-phu-quoc-19-bi-cao-lanh-an-185261221202523824.htm",
+      "source": "Thanh Niên – Thời sự",
+      "publishedAt": "2026-12-21T22:02:00+00:00",
+      "category": "society",
+      "tags": [
+        "CanhBao"
+      ],
+      "image": null
+    },
+    {
+      "id": "https://vnexpress.net/toi-co-duoc-huong-luong-huu-khi-cong-ty-no-dong-bao-hiem-xa-hoi-5158557.html",
+      "title": "Tôi có được hưởng lương hưu khi công ty nợ đóng bảo hiểm xã hội?",
+      "summary": "Tôi là công nhân may, có 15 năm đóng bảo hiểm xã hội. Sau đại dịch, công ty gặp nhiều khó khăn nhưng tôi vẫn cố gắng gắn bó làm việc cho đến nay, và hiện sắp đến tuổi nghỉ hưu.",
+      "link": "https://vnexpress.net/toi-co-duoc-huong-luong-huu-khi-cong-ty-no-dong-bao-hiem-xa-hoi-5158557.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2026-12-21T22:00:00+00:00",
+      "category": "society",
+      "tags": [
+        "BaoHiem"
+      ],
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/21/ngbohim-1797845662-2688-1797845695.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=OXNQGvc5a22HdN_vDJ4ajw"
+    },
+    {
+      "id": "https://vnexpress.net/hanh-trinh-che-tao-to-hop-phao-nhiet-ap-dau-tien-cua-viet-nam-5158528.html",
+      "title": "Hành trình chế tạo tổ hợp pháo nhiệt áp đầu tiên của Việt Nam",
+      "summary": "Chưa đầy một năm kể từ khi nhận nhiệm vụ, các kỹ sư Viện Vũ khí đã biến bản vẽ thành tổ hợp vũ khí hoàn chỉnh, gồm xe phóng, xe nạp đạn và đạn nhiệt áp 220 mm.",
+      "link": "https://vnexpress.net/hanh-trinh-che-tao-to-hop-phao-nhiet-ap-dau-tien-cua-viet-nam-5158528.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2026-12-21T22:00:00+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/21/huy-1797841467-1944-1797841555.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=_MqFBXuJkxwzgAvGKD4_Lw"
+    },
+    {
+      "id": "https://vnexpress.net/thach-thuc-voi-israel-khi-ong-netanyahu-keu-goi-lat-do-chinh-phu-moi-5158420.html",
+      "title": "Thách thức với Israel khi ông Netanyahu kêu gọi lật đổ chính phủ mới",
+      "summary": "Lời kêu gọi biểu tình của ông Netanyahu đẩy Israel vào vòng xoáy căng thẳng, làm dấy lên lo ngại bạo lực chính trị và chia rẽ sắc tộc.",
+      "link": "https://vnexpress.net/thach-thuc-voi-israel-khi-ong-netanyahu-keu-goi-lat-do-chinh-phu-moi-5158420.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2026-12-21T22:00:00+00:00",
+      "category": "law",
+      "tags": [
+        "ChinhSachMoi"
+      ],
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/21/afp-aa-v1-highres-netanyahusup-4729-1239-1797846238.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=_BSLP4Fuxu051Rgst3_ndQ"
+    },
+    {
+      "id": "https://vnexpress.net/mot-nam-y-te-viet-nam-voi-nhung-thay-doi-anh-huong-toan-dan-5158064.html",
+      "title": "Một năm y tế Việt Nam với những thay đổi ảnh hưởng toàn dân",
+      "summary": "Gần 90 triệu người đã được khám sức khỏe miễn phí, tăng quyền lợi BHYT, mở rộng khuyến sinh, thống nhất đầu mối quản lý thực phẩm là những dấu ấn y tế năm 2026 mở ra những thay đổi lớn trong năm tới.",
+      "link": "https://vnexpress.net/mot-nam-y-te-viet-nam-voi-nhung-thay-doi-anh-huong-toan-dan-5158064.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2026-12-21T22:00:00+00:00",
+      "category": "society",
+      "tags": [
+        "YTe"
+      ],
+      "image": "https://i1-suckhoe.vnecdn.net/2026/12/21/1797838573108-bee2fe25a745f560-6799-9019-1797841595.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=JQOmMbfgFAiUlgX3_xhqjA"
+    },
+    {
+      "id": "https://vnexpress.net/4-mon-an-sang-giup-nguoi-trung-nien-duy-tri-suc-khoe-5157992.html",
+      "title": "4 món ăn sáng giúp người trung niên duy trì sức khỏe",
+      "summary": "Quả mọng, sữa chua kiểu Hy Lạp, yến mạch và quả óc chó cung cấp chất chống oxy hóa, chất béo lành mạnh, hỗ trợ sức khỏe khi tuổi tác tăng lên.",
+      "link": "https://vnexpress.net/4-mon-an-sang-giup-nguoi-trung-nien-duy-tri-suc-khoe-5157992.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2026-12-21T22:00:00+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://i1-suckhoe.vnecdn.net/2026/12/19/sua-chua-Hy-Lap-1797673874.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=uH7COL7twbDU4Q8vKZhi6Q"
+    },
+    {
+      "id": "https://vnexpress.net/bac-si-da-lieu-canh-bao-hiem-hoa-tu-quan-ao-hang-thung-5157292.html",
+      "title": "Bác sĩ da liễu cảnh báo hiểm họa từ quần áo hàng thùng",
+      "summary": "Quần áo hàng thùng có thể lưu giữ vi nấm, ký sinh trùng và hóa chất tồn dư, làm tăng nguy cơ mắc bệnh ngoài da nếu không được vệ sinh đúng cách trước khi sử dụng.",
+      "link": "https://vnexpress.net/bac-si-da-lieu-canh-bao-hiem-hoa-tu-quan-ao-hang-thung-5157292.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2026-12-21T22:00:00+00:00",
+      "category": "society",
+      "tags": [
+        "CanhBao"
+      ],
+      "image": "https://i1-suckhoe.vnecdn.net/2026/12/18/gemini-generated-imagece7857f1-1783-1114-1797562309.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=jLJ-TVRElpAc3pA_wSRwug"
+    },
+    {
+      "id": "https://vnexpress.net/he-thong-y-te-lech-tai-5154305.html",
+      "title": "Hệ thống y tế lệch tải",
+      "summary": "Có mặt ở Bệnh viện Chợ Rẫy từ 1h sáng, anh Huỳnh Văn Thanh (44 tuổi, Đồng Tháp) vẫn không kịp hoàn tất việc khám bệnh trong ngày, buộc phải vạ vật ở sảnh chờ thêm một đêm để làm xét nghiệm.",
+      "link": "https://vnexpress.net/he-thong-y-te-lech-tai-5154305.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2026-12-21T22:00:00+00:00",
+      "category": "society",
+      "tags": [
+        "YTe"
+      ],
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/21/233A4666-1759-1797848927.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=1lNASqxjTBEQJvrVSfhHlg"
+    },
+    {
+      "id": "https://vnexpress.net/nha-dau-tu-bat-dong-san-giam-ky-vong-loi-nhuan-ve-muc-thuc-te-5153627.html",
+      "title": "Nhà đầu tư bất động sản giảm kỳ vọng lợi nhuận về mức thực tế",
+      "summary": "Thay vì kỳ vọng kiếm lời 10-20% trong ngắn hạn, nhiều nhà đầu tư chấp nhận mức tăng giá thấp hơn, kéo dài thời gian nắm giữ và khai thác cho thuê để duy trì dòng tiền.",
+      "link": "https://vnexpress.net/nha-dau-tu-bat-dong-san-giam-ky-vong-loi-nhuan-ve-muc-thuc-te-5153627.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2026-12-21T22:00:00+00:00",
+      "category": "society",
+      "tags": [
+        "CongNghe"
+      ],
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/08/dji-d-1796707689-3789-1796707809.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=QVk4vD2_F5u3y8ubjKcKrQ"
+    },
+    {
+      "id": "https://vnexpress.net/vf-6-va-yaris-cross-an-khach-nhat-nhom-xe-gam-cao-co-b-5158237.html",
+      "title": "VF 6 và Yaris Cross ăn khách nhất nhóm xe gầm cao cỡ B",
+      "summary": "Tính đến tháng 11, toàn phân khúc CUV cỡ B bán hơn 76.000 xe, trong đó VF 6 và Yaris Cross bán chạy nhất, tổng chiếm hơn 50% thị phần.",
+      "link": "https://vnexpress.net/vf-6-va-yaris-cross-an-khach-nhat-nhom-xe-gam-cao-co-b-5158237.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2026-12-21T22:00:00+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/21/toyotayariscrossvnexpressjpg-1-1377-7394-1797818028.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Zk4xJyc84XbsvURErMWclA"
+    },
+    {
+      "id": "https://thanhnien.vn/can-thiep-bao-thai-gianh-su-song-tu-trong-bung-me-de-su-song-tiep-dien-185261217232924144.htm",
+      "title": "Can thiệp bào thai - giành sự sống từ trong bụng mẹ: Để sự sống tiếp diễn",
+      "summary": "Làm chủ kỹ thuật can thiệp bào thai đã khó, làm thế nào để nhiều gia đình được thụ hưởng thành quả của y học lại là một bài toán khác.",
+      "link": "https://thanhnien.vn/can-thiep-bao-thai-gianh-su-song-tu-trong-bung-me-de-su-song-tiep-dien-185261217232924144.htm",
+      "source": "Thanh Niên – Thời sự",
+      "publishedAt": "2026-12-21T21:45:00+00:00",
+      "category": "society",
+      "tags": [
+        "CongNghe"
+      ],
+      "image": null
+    },
+    {
+      "id": "https://thanhnien.vn/vu-alibaba-ban-dau-gia-5-thua-dat-de-boi-thuong-cho-4500-bi-hai-185261221181730756.htm",
+      "title": "Vụ Alibaba: Bán đấu giá 5 thửa đất để bồi thường cho 4.500 bị hại",
+      "summary": "Năm thửa đất tại xã Châu Pha liên quan vụ án lừa đảo xảy ra tại Công ty cổ phần địa ốc Alibaba, sẽ được đưa ra đấu giá ngày 14.1.2027.",
+      "link": "https://thanhnien.vn/vu-alibaba-ban-dau-gia-5-thua-dat-de-boi-thuong-cho-4500-bi-hai-185261221181730756.htm",
+      "source": "Thanh Niên – Thời sự",
+      "publishedAt": "2026-12-21T21:34:00+00:00",
+      "category": "society",
+      "tags": [
+        "CanhBao"
+      ],
+      "image": null
+    },
+    {
+      "id": "https://thanhnien.vn/csgt-tphcm-ra-quan-cao-diem-tet-gan-24000-truong-hop-vi-pham-loi-nao-nhieu-nhat-185261221220926167.htm",
+      "title": "CSGT TP.HCM ra quân cao điểm tết: Gần 24.000 trường hợp vi phạm, lỗi nào nhiều nhất?",
+      "summary": "Gần 24.000 trường hợp vi phạm giao thông bị CSGT TP.HCM lập biên bản chỉ trong 6 ngày đầu ra quân cao điểm tết; trong đó vi phạm tốc độ, dừng đỗ xe sai quy định, nồng độ cồn... là những lỗi phổ biến.",
+      "link": "https://thanhnien.vn/csgt-tphcm-ra-quan-cao-diem-tet-gan-24000-truong-hop-vi-pham-loi-nao-nhieu-nhat-185261221220926167.htm",
+      "source": "Thanh Niên – Thời sự",
+      "publishedAt": "2026-12-21T21:32:00+00:00",
+      "category": "society",
+      "tags": [
+        "GiaoThong",
+        "CongNghe"
+      ],
+      "image": null
+    },
+    {
+      "id": "https://thanhnien.vn/ben-trong-dai-cong-truong-trung-tam-hanh-chinh-moi-tphcm-nhung-ngay-cuoi-nam-185261218143329618.htm",
+      "title": "Bên trong đại công trường Trung tâm hành chính mới TP.HCM những ngày cuối năm",
+      "summary": "Sau gần 8 tháng khởi công, Trung tâm hành chính mới TP.HCM ở Thủ Thiêm dần hiện rõ tầng hầm và những hạng mục đầu tiên, hàng trăm máy móc cùng công nhân thi công xuyên đêm.",
+      "link": "https://thanhnien.vn/ben-trong-dai-cong-truong-trung-tam-hanh-chinh-moi-tphcm-nhung-ngay-cuoi-nam-185261218143329618.htm",
+      "source": "Thanh Niên – Thời sự",
+      "publishedAt": "2026-12-21T21:31:00+00:00",
+      "category": "society",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "https://thanhnien.vn/tphcm-lam-duong-vanh-dai-bao-ve-ho-chua-nuoc-cung-cap-cho-cac-khu-do-thi-18526122115043687.htm",
+      "title": "TP.HCM làm đường vành đai bảo vệ hồ chứa nước cung cấp cho các khu đô thị",
+      "summary": "Để triển khai dự án xây dựng tuyến đường vành đai bảo vệ an toàn hồ chứa nước Đá Đen, UBND xã Ngãi Giao đang tổ chức khảo sát, đo đạc, kiểm đếm tài sản trên diện tích đất dự kiến thu hồi.",
+      "link": "https://thanhnien.vn/tphcm-lam-duong-vanh-dai-bao-ve-ho-chua-nuoc-cung-cap-cho-cac-khu-do-thi-18526122115043687.htm",
+      "source": "Thanh Niên – Thời sự",
+      "publishedAt": "2026-12-21T21:30:00+00:00",
+      "category": "society",
+      "tags": [
+        "CongNghe"
+      ],
+      "image": null
+    },
+    {
+      "id": "https://vnexpress.net/so-nguoi-ngo-doc-sau-an-banh-mi-banh-bao-o-ha-tinh-tang-len-56-5158649.html",
+      "title": "Số người ngộ độc sau ăn bánh mì, bánh bao ở Hà Tĩnh tăng lên 56",
+      "summary": "Xã Đức Minh ghi nhận 56 học sinh và phụ huynh nhập viện sau khi ăn bánh mì, bánh bao mua tại cơ sở Tứ Quý 2, phần lớn bệnh nhân có sức khỏe cơ bản ổn định.",
+      "link": "https://vnexpress.net/so-nguoi-ngo-doc-sau-an-banh-mi-banh-bao-o-ha-tinh-tang-len-56-5158649.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2026-12-21T21:06:00+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://i1-suckhoe.vnecdn.net/2026/12/21/co-so-banh-mi-1797864488-3703-1797864494.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=SXw8gLlflJAh4-OZMSWGZg"
+    },
+    {
+      "id": "https://vnexpress.net/hon-1-100-vi-tri-viec-lam-du-kien-duoc-phan-bo-the-nao-5158635.html",
+      "title": "Hơn 1.100 vị trí việc làm dự kiến được phân bổ thế nào?",
+      "summary": "Trong 1.113 vị trí việc làm công chức, viên chức dự kiến áp dụng từ 1/1/2027, có 758 vị trí chuyên môn, nghiệp vụ, gần gấp ba số vị trí lãnh đạo, quản lý.",
+      "link": "https://vnexpress.net/hon-1-100-vi-tri-viec-lam-du-kien-duoc-phan-bo-the-nao-5158635.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2026-12-21T21:00:00+00:00",
+      "category": "society",
+      "tags": [
+        "LaoDong"
+      ],
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/21/TOP-2-1797858998.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=m3kwWfMjlDL1d3Fv-6lizA"
+    },
+    {
+      "id": "https://vnexpress.net/viet-nam-se-chuan-hoa-cong-nghe-an-toan-adas-oto-5158406.html",
+      "title": "Việt Nam sẽ chuẩn hóa công nghệ an toàn ADAS ôtô",
+      "summary": "Chỉ thị 42 nghiên cứu chuẩn hóa ADAS, phanh tự động trên ôtô, đồng thời siết quản lý xe máy điện bị can thiệp công suất.",
+      "link": "https://vnexpress.net/viet-nam-se-chuan-hoa-cong-nghe-an-toan-adas-oto-5158406.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2026-12-21T21:00:00+00:00",
+      "category": "society",
+      "tags": [
+        "CongNghe"
+      ],
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/21/4-png-1797867596-4042-1797867872.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=DnGmdTNePvFUkwlPFQIPUg"
+    },
+    {
+      "id": "https://vnexpress.net/kinh-te-toan-cau-2026-co-nhung-dau-an-nao-dang-nho-5157930.html",
+      "title": "Kinh tế toàn cầu 2026 có những dấu ấn nào đáng nhớ?",
+      "summary": "Từ cú sốc năng lượng, thuế quan của ông Trump đến biến động giá vàng và cơn sốt AI, cùng nhìn lại hiểu biết về kinh tế thế giới 2026.",
+      "link": "https://vnexpress.net/kinh-te-toan-cau-2026-co-nhung-dau-an-nao-dang-nho-5157930.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2026-12-21T20:07:21+00:00",
+      "category": "society",
+      "tags": [
+        "Thue",
+        "CongNghe"
+      ],
+      "image": "https://i1-kinhdoanh.vnecdn.net/2026/12/21/AP26250403856787-6290-1797842099.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=yIwsiV_nXWE5LbulPWK5nw"
+    },
+    {
+      "id": "https://vnexpress.net/cai-tao-can-ho-69-m2-theo-nhu-cau-song-doc-than-5158491.html",
+      "title": "Cải tạo căn hộ 69 m2 theo nhu cầu sống độc thân",
+      "summary": "Căn hộ dành cho một người ở được cải tạo theo hướng ưu tiên không gian sinh hoạt chung, tận dụng tối đa ánh sáng tự nhiên và tầm nhìn ra thành phố.",
+      "link": "https://vnexpress.net/cai-tao-can-ho-69-m2-theo-nhu-cau-song-doc-than-5158491.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2026-12-21T20:00:00+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/21/6-1797837874.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=7wguKSgQwUU4HDJh31A-hg"
+    },
+    {
+      "id": "https://vnexpress.net/tong-cong-ty-thuoc-la-lai-ky-luc-hon-3-300-ty-dong-5158636.html",
+      "title": "Tổng công ty Thuốc lá lãi kỷ lục hơn 3.300 tỷ đồng",
+      "summary": "Lợi nhuận trước thuế năm 2026 của Tổng công ty Thuốc lá Việt Nam (Vinataba) ước đạt 3.338 tỷ đồng, mức cao nhất từng được ghi nhận.",
+      "link": "https://vnexpress.net/tong-cong-ty-thuoc-la-lai-ky-luc-hon-3-300-ty-dong-5158636.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2026-12-21T19:58:24+00:00",
+      "category": "society",
+      "tags": [
+        "Thue"
+      ],
+      "image": "https://i1-kinhdoanh.vnecdn.net/2026/12/21/vinataba-1797859059-6164-1797859292.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=Amg-DaywdDuD2JGH-LTUPg"
+    },
+    {
+      "id": "https://vnexpress.net/cho-dau-moi-tp-hcm-co-the-duoc-ho-tro-den-10-ty-dong-kiem-soat-thuc-pham-5158507.html",
+      "title": "Chợ đầu mối TP HCM có thể được hỗ trợ đến 10 tỷ đồng kiểm soát thực phẩm",
+      "summary": "TP HCM đề xuất hỗ trợ mỗi chợ đầu mối tối đa 10 tỷ đồng xây dựng khu tiếp nhận, sơ chế, phân loại thực phẩm nhằm nâng cao năng lực kiểm soát an toàn thực phẩm.",
+      "link": "https://vnexpress.net/cho-dau-moi-tp-hcm-co-the-duoc-ho-tro-den-10-ty-dong-kiem-soat-thuc-pham-5158507.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2026-12-21T19:54:21+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://i1-kinhdoanh.vnecdn.net/2026/12/21/wm1-wm1-screen-shot-at-pm-17978408-8380-1159-1797841067.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=-B3dyBCmkaB1ldShF2zyhw"
+    },
     {
       "id": "https://vnexpress.net/nam-sinh-mat-lien-lac-khi-leo-nui-ta-chi-nhu-5158548.html",
       "title": "Nam sinh mất liên lạc khi leo núi Tà Chì Nhù",
       "summary": "Quyền Đình Lâm, 20 tuổi, sinh viên Đại học Sư phạm Thể dục Thể thao Hà Nội, mất liên lạc với gia đình sau khi đi xe máy từ Hà Nội lên Lào Cai leo núi Tà Chì Nhù.",
       "link": "https://vnexpress.net/nam-sinh-mat-lien-lac-khi-leo-nui-ta-chi-nhu-5158548.html",
-      "source": "VnExpress – Thời sự",
+      "source": "VnExpress – Tin mới",
       "publishedAt": "2026-12-21T17:10:00+00:00",
       "category": "society",
       "tags": [
         "CongNghe"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/21/1797867541633e18701dd8f83c6543-3349-1718-1797867718.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=YZ5wjEFmgWqaBKCkhPlWlw"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/21/1797867541633e18701dd8f83c6543-3349-1718-1797867718.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=YZ5wjEFmgWqaBKCkhPlWlw"
+    },
+    {
+      "id": "https://vnexpress.net/my-tam-va-dan-sao-se-trinh-dien-tai-lien-hoan-am-nhac-hozo-5158460.html",
+      "title": "Mỹ Tâm và dàn sao sẽ trình diễn tại liên hoan âm nhạc Hozo",
+      "summary": "Ca sĩ Mỹ Tâm, Hoàng Thùy Linh, Trúc Nhân cùng dàn sao sẽ diễn tại Liên hoan âm nhạc quốc tế Hozo lần sáu, hai ngày 25-26/12 tại TP HCM.",
+      "link": "https://vnexpress.net/my-tam-va-dan-sao-se-trinh-dien-tai-lien-hoan-am-nhac-hozo-5158460.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2026-12-21T17:06:00+00:00",
+      "category": "society",
+      "tags": [
+        "CongNghe"
+      ],
+      "image": "https://i1-giaitri.vnecdn.net/2026/12/21/my-tam-hozo-jpeg-1797836090-9886-1797836400.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=I7eyd6AvvCLfDz6xGrM_Vg"
+    },
+    {
+      "id": "https://vnexpress.net/nhung-ty-phu-kiem-nhieu-tien-nhat-the-gioi-nam-2026-5158540.html",
+      "title": "Những tỷ phú kiếm nhiều tiền nhất thế giới năm 2026",
+      "summary": "Năm nay, 7 trong 10 người của danh sách đến từ Anthropic, và riêng số tiền Elon Musk có thêm đã bằng 3 tỷ phú xếp sau cộng lại.",
+      "link": "https://vnexpress.net/nhung-ty-phu-kiem-nhieu-tien-nhat-the-gioi-nam-2026-5158540.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2026-12-21T17:05:00+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://i1-kinhdoanh.vnecdn.net/2026/12/21/2026t220550z-rc21roah5bkl-rtrm-5851-5411-1797846761.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=r80bHo53etIAwEmT9mG5mw"
+    },
+    {
+      "id": "https://vnexpress.net/thuoc-huyet-ap-tram-cam-va-rung-toc-anh-huong-sinh-ly-nam-the-nao-5158162.html",
+      "title": "Thuốc huyết áp, trầm cảm và rụng tóc ảnh hưởng sinh lý nam thế nào?",
+      "summary": "Một số thuốc điều trị bệnh mạn tính có thể làm giảm ham muốn, gây khó cương hoặc rối loạn xuất tinh, song nam giới không nên tự ý ngừng thuốc vì nguyên nhân đôi khi đến từ chính bệnh nền.",
+      "link": "https://vnexpress.net/thuoc-huyet-ap-tram-cam-va-rung-toc-anh-huong-sinh-ly-nam-the-nao-5158162.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2026-12-21T17:03:00+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://i1-suckhoe.vnecdn.net/2026/12/20/gemini-generated-image-1797758-9484-2475-1797758872.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=Tuw9i-OLHeDwYKQohMmo5g"
+    },
+    {
+      "id": "https://vnexpress.net/van-do-lien-tiep-go-cua-3-con-giap-trong-10-ngay-toi-5158580.html",
+      "title": "Vận đỏ liên tiếp gõ cửa ba con giáp trong 10 ngày tới",
+      "summary": "Không chỉ có công việc và tiền bạc khởi sắc, phương diện tình cảm của 3 con giáp này cũng được kỳ vọng xuất hiện nhiều tín hiệu đáng mừng.",
+      "link": "https://vnexpress.net/van-do-lien-tiep-go-cua-3-con-giap-trong-10-ngay-toi-5158580.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2026-12-21T17:01:00+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/21/gemini-generated-image-1797849-4468-3943-1797849777.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=yUbH-ln9VLgg94f-e69rgw"
     },
     {
       "id": "https://vnexpress.net/vu-co-gai-say-ruou-bi-tan-cong-tinh-duc-va-ban-an-6-thang-tu-gay-phan-no-5158611.html",
       "title": "Vụ cô gái say rượu bị tấn công tình dục và bản án 6 tháng tù gây phẫn nộ",
       "summary": "Brock Turner, sinh viên Đại học Stanford, bị kết án ba tội danh liên quan đến hành vi xâm hại tình dục một cô gái bất tỉnh trong khuôn viên trường, nhưng thẩm phán chỉ tuyên án 6 tháng tù.",
       "link": "https://vnexpress.net/vu-co-gai-say-ruou-bi-tan-cong-tinh-duc-va-ban-an-6-thang-tu-gay-phan-no-5158611.html",
-      "source": "VnExpress – Pháp luật",
+      "source": "VnExpress – Tin mới",
       "publishedAt": "2026-12-21T17:00:00+00:00",
-      "category": "law",
-      "tags": [
-        "ChinhSachMoi"
-      ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/21/2-1797849825-7014-1797850367.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=MqMV2Xp-jauc8gfFyEr1WA"
+      "category": "society",
+      "tags": [],
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/21/2-1797849825-7014-1797850367.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=MqMV2Xp-jauc8gfFyEr1WA"
     },
     {
       "id": "https://vnexpress.net/hai-doan-cao-toc-dong-bac-du-kien-mo-mien-phi-dip-tet-5158644.html",
       "title": "Hai đoạn cao tốc Đông Bắc dự kiến mở miễn phí dịp Tết",
       "summary": "Hai đoạn cao tốc Hữu Nghị - Chi Lăng và Đồng Đăng - Trà Lĩnh qua Lạng Sơn, Cao Bằng dự kiến được khai thác tạm, miễn phí 30 ngày từ 27/1/2027 (20 tháng Chạp).",
       "link": "https://vnexpress.net/hai-doan-cao-toc-dong-bac-du-kien-mo-mien-phi-dip-tet-5158644.html",
-      "source": "VnExpress – Thời sự",
+      "source": "VnExpress – Tin mới",
       "publishedAt": "2026-12-21T17:00:00+00:00",
       "category": "society",
       "tags": [
         "CongNghe"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/21/dji-d-webp-1797863903-4302-1797864059.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=KbtY0nfTi63ZySV44naR1g"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/21/dji-d-webp-1797863903-4302-1797864059.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=KbtY0nfTi63ZySV44naR1g"
+    },
+    {
+      "id": "https://vnexpress.net/chong-thuong-thuc-khuya-xem-phim-nong-nhung-khong-gan-gui-toi-5158582.html",
+      "title": "Chồng thường thức khuya xem phim nóng nhưng không gần gũi tôi",
+      "summary": "hiều lúc tôi chỉ mong anh hỏi han, quan tâm, thể hiện tình cảm để bớt tủi thân nhưng chuyện ấy giờ xa vời quá.",
+      "link": "https://vnexpress.net/chong-thuong-thuc-khuya-xem-phim-nong-nhung-khong-gan-gui-toi-5158582.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2026-12-21T17:00:00+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/21/gemini-generated-image-1797845-6936-7470-1797845970.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=_IRQHKCULhEkCRpa869EVg"
+    },
+    {
+      "id": "https://vnexpress.net/vi-sao-giac-mo-oto-bay-chua-thanh-hien-thuc-5158567.html",
+      "title": "Vì sao giấc mơ ôtô bay chưa thành hiện thực?",
+      "summary": "Dù công nghệ xe bay có nhiều bước tiến lớn, các nhà phát triển vẫn đang loay hoay giải quyết những nút thắt nan giải ngoài phạm vi kỹ thuật nhằm đưa phương tiện vào hoạt động thương mại.",
+      "link": "https://vnexpress.net/vi-sao-giac-mo-oto-bay-chua-thanh-hien-thuc-5158567.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2026-12-21T17:00:00+00:00",
+      "category": "society",
+      "tags": [
+        "CongNghe"
+      ],
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/21/VNECar-1797844728-3167-1797844835.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=fmfGRxws5qyQj6ahtBgZqA"
+    },
+    {
+      "id": "https://vnexpress.net/tai-xe-do-oto-kin-duong-vi-khong-co-bien-cam-mac-ke-dan-pho-toi-kho-5158545.html",
+      "title": "Tài xế đỗ ôtô kín đường vì không có biển cấm, mặc kệ dân phố tôi khổ",
+      "summary": "Khó khăn của người có ôtô không tìm được chỗ đỗ không thể trở thành lý do để sử dụng lòng đường trước nhà người khác làm nơi dừng đỗ.",
+      "link": "https://vnexpress.net/tai-xe-do-oto-kin-duong-vi-khong-co-bien-cam-mac-ke-dan-pho-toi-kho-5158545.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2026-12-21T17:00:00+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/21/37371663336529-1797842762-1775-1797842855.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=OonGqr9DqK6AD4PYMC-Iow"
+    },
+    {
+      "id": "https://vnexpress.net/avengers-doomsday-duoc-yeu-thich-du-gioi-phe-binh-cham-diem-thap-5158404.html",
+      "title": "'Avengers: Doomsday' được yêu thích dù giới phê bình chấm điểm thấp",
+      "summary": "Một bộ phận khán giả bênh vực \"Avengers: Doomsday\" trước những đánh giá tiêu cực của giới phê bình, cho rằng phim mang đến trải nghiệm giải trí hấp dẫn.",
+      "link": "https://vnexpress.net/avengers-doomsday-duoc-yeu-thich-du-gioi-phe-binh-cham-diem-thap-5158404.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2026-12-21T17:00:00+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://i1-giaitri.vnecdn.net/2026/12/21/thor-and-steve-rogers-in-aveng-7763-2411-1797826232.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=W9gWO1TQ0j2rGFNf_L6UZA"
     },
     {
       "id": "https://bnews.vn/tong-bi-thu-chu-tich-nuoc-to-lam-tiep-pho-thu-tuong-vuong-quoc-campuchia/468111.html",
@@ -187,7 +1021,7 @@
       "tags": [
         "ChinhSachMoi"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/21/179785556705321486803112921729-6774-9559-1797855767.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=P-apfkTN_Wa9wCgkPaf3Eg"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/21/179785556705321486803112921729-6774-9559-1797855767.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=P-apfkTN_Wa9wCgkPaf3Eg"
     },
     {
       "id": "https://bnews.vn/chot-han-cuoi-31-12-2026-hoan-thanh-truong-noi-tru-bien-gioi-giai-doan-1/468084.html",
@@ -262,7 +1096,7 @@
       "publishedAt": "2026-12-21T12:13:37+00:00",
       "category": "society",
       "tags": [],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/21/82904661eff94ed2927ddc9b68da58-5841-8461-1797860082.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=lecF9yAS1NU29fuNSg-xpw&t=image"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/21/82904661eff94ed2927ddc9b68da58-5841-8461-1797860082.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=lecF9yAS1NU29fuNSg-xpw&t=image"
     },
     {
       "id": "https://thanhnien.vn/ky-ket-8-noi-dung-phoi-hop-giua-mat-tran-va-quan-doi-185261221185013125.htm",
@@ -299,7 +1133,7 @@
       "tags": [
         "CongNghe"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/21/thoi-su-cau-trung-ca-ngu-nang-7255-2695-1797854139.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=5TE8uvqnXOZPjrcfFQTowg"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/21/thoi-su-cau-trung-ca-ngu-nang-7255-2695-1797854139.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=5TE8uvqnXOZPjrcfFQTowg"
     },
     {
       "id": "https://vnexpress.net/xa-o-ha-noi-giai-toa-335-mo-gia-5158601.html",
@@ -310,7 +1144,7 @@
       "publishedAt": "2026-12-21T11:52:42+00:00",
       "category": "society",
       "tags": [],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/21/967683365153919326810127917439-9030-2221-1797848661.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=ffg8grZ1xIQXDYVMWF2mwg"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/21/967683365153919326810127917439-9030-2221-1797848661.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=ffg8grZ1xIQXDYVMWF2mwg"
     },
     {
       "id": "https://bnews.vn/khu-kinh-te-dac-biet-quy-hoach-phai-di-truoc-mot-buoc-de-tao-loi-the-canh-tranh/468037.html",
@@ -398,7 +1232,7 @@
       "tags": [
         "GiaoThong"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/21/a-nh-ma-n-hi-nh-lu-c-179784975-7030-1852-1797849793.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=xlftbeyZJx03__gGEoyIAw"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/21/a-nh-ma-n-hi-nh-lu-c-179784975-7030-1852-1797849793.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=xlftbeyZJx03__gGEoyIAw"
     },
     {
       "id": "https://bnews.vn/buoc-tien-moi-trong-tien-trinh-phe-chuan-hiep-dinh-bao-ho-dau-tu-giua-viet-nam-va-eu/468057.html",
@@ -454,7 +1288,7 @@
         "CanhBao",
         "ChinhSachMoi"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/21/2aoborl2xjkdmlqwk0hdyg80dbe2ye-7575-6287-1797845288.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=m8TwSyERFrbT5jgpLBOfng"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/21/2aoborl2xjkdmlqwk0hdyg80dbe2ye-7575-6287-1797845288.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=m8TwSyERFrbT5jgpLBOfng"
     },
     {
       "id": "https://bnews.vn/tong-bi-thu-chu-tich-nuoc-to-lam-tiep-tuc-lan-toa-hinh-anh-nguoi-chien-si-sao-vuong-trong-long-nhan-dan/468056.html",
@@ -530,7 +1364,7 @@
       "tags": [
         "ChinhSachMoi"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/21/screenshot-1797848581-5930-1797848600.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=33plSdFiziFmLWuS1wuiqA"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/21/screenshot-1797848581-5930-1797848600.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=33plSdFiziFmLWuS1wuiqA"
     },
     {
       "id": "https://vnexpress.net/xe-tai-cuon-nu-sinh-huc-do-cong-trung-tam-hoi-nghi-5158588.html",
@@ -541,7 +1375,7 @@
       "publishedAt": "2026-12-21T10:09:27+00:00",
       "category": "society",
       "tags": [],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/21/1-1797846695-9709-1797846792.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=f9u1m7NvnbQOL0cHb_4vPA"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/21/1-1797846695-9709-1797846792.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=f9u1m7NvnbQOL0cHb_4vPA"
     },
     {
       "id": "https://thanhnien.vn/ai-se-viet-tiep-giac-mo-dua-chao-bot-ca-loc-ca-men-ra-the-gioi-185261221162314172.htm",
@@ -635,7 +1469,7 @@
       "tags": [
         "ChinhSachMoi"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/21/1797839486034cfadb1cdf92451ce5-7648-3220-1797844535.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=amPESrn_80NFprh6fXwnig"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/21/1797839486034cfadb1cdf92451ce5-7648-3220-1797844535.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=amPESrn_80NFprh6fXwnig"
     },
     {
       "id": "https://thanhnien.vn/vu-hoc-sinh-nghi-ngo-doc-o-ha-tinh-tam-dinh-chi-hoat-dong-lo-banh-mi-185261221152243287.htm",
@@ -657,7 +1491,7 @@
       "publishedAt": "2026-12-21T09:12:25+00:00",
       "category": "society",
       "tags": [],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/21/tau-tong-cheng-anh-1797842877-8040-1797843015.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=RoYKv1sivt7Q9J16AzsdeA"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/21/tau-tong-cheng-anh-1797842877-8040-1797843015.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=RoYKv1sivt7Q9J16AzsdeA"
     },
     {
       "id": "https://thanhnien.vn/facebooker-hien-nguyen-thua-kien-phai-boi-thuong-cho-vingroup-10000-usd-18526122115360372.htm",
@@ -813,15 +1647,15 @@
     {
       "id": "https://vnexpress.net/nguoi-dan-ong-ket-5-ngay-duoi-gam-cau-keu-cuu-nhung-khong-ai-nghe-5158418.html",
       "title": "Người đàn ông kẹt 5 ngày dưới gầm cầu: 'Kêu cứu nhưng không ai nghe'",
-      "summary": "Bị gãy tay, nứt xương chậu sau cú ngã từ thành cầu, ông Trinh, 48 tuổi, kể đã cố lết đến bờ suối lấy nước uống, nhổ cỏ dại ăn để cầm cự, chờ người ứng cứu.",
+      "summary": "Bị gãy tay, nứt xương chậu sau cú ngã từ thành cầu, ông Trinh, 54 tuổi, kể đã cố lết đến bờ suối lấy nước uống, nhổ cỏ dại ăn để cầm cự.",
       "link": "https://vnexpress.net/nguoi-dan-ong-ket-5-ngay-duoi-gam-cau-keu-cuu-nhung-khong-ai-nghe-5158418.html",
-      "source": "VnExpress – Tin mới",
+      "source": "VnExpress – Thời sự",
       "publishedAt": "2026-12-21T07:30:34+00:00",
       "category": "society",
       "tags": [
         "CongNghe"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/21/2aOboRL0KOsA5nrEj83YDKqqwhUN3n-9343-5059-1797829794.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=SLCpL6WS8UN3ZFy2NOa14w"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/21/2aOboRL0KOsA5nrEj83YDKqqwhUN3n-9343-5059-1797829794.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=SLCpL6WS8UN3ZFy2NOa14w"
     },
     {
       "id": "https://bnews.vn/day-manh-ket-noi-mo-rong-thi-truong-cho-hang-viet/468026.html",
@@ -852,14 +1686,14 @@
       "title": "Thủ tướng: Cải cách tiền lương phải tạo động lực làm việc",
       "summary": "Thủ tướng Lê Minh Hưng yêu cầu đánh giá tính khả thi của việc trả lương theo vị trí việc làm, bảo đảm chính sách mới tạo động lực cho cán bộ, công chức, viên chức.",
       "link": "https://vnexpress.net/thu-tuong-cai-cach-tien-luong-phai-tao-dong-luc-lam-viec-5158456.html",
-      "source": "VnExpress – Tin mới",
+      "source": "VnExpress – Thời sự",
       "publishedAt": "2026-12-21T07:19:34+00:00",
       "category": "law",
       "tags": [
         "ChinhSachMoi",
         "LaoDong"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/21/wm31-wm31-wm31-editkabctfje24bq0k-1-4376-8124-1797838428.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=dR5ntOFn43Zi-nOLb4376Q"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/21/wm31-wm31-wm31-editkabctfje24bq0k-1-4376-8124-1797838428.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=dR5ntOFn43Zi-nOLb4376Q"
     },
     {
       "id": "https://vnexpress.net/can-canh-f-16-ukraine-thung-lo-lon-vi-chan-uav-nga-5158447.html",
@@ -1295,13 +2129,14 @@
       "title": "Tài xế tông xe khiến bé trai tử vong sau khi mắc ở nắp ca pô",
       "summary": "Cho rằng tài xế không dừng lại dù bé trai mắc trên nắp capô sau va chạm, gia đình nạn nhân đề nghị làm rõ dấu hiệu tội giết người, song tòa không chấp nhận kháng cáo này.",
       "link": "https://vnexpress.net/tai-xe-tong-xe-khien-be-trai-tu-vong-sau-khi-mac-o-nap-ca-po-5158412.html",
-      "source": "VnExpress – Tin mới",
+      "source": "VnExpress – Pháp luật",
       "publishedAt": "2026-12-21T05:15:24+00:00",
-      "category": "society",
+      "category": "law",
       "tags": [
-        "CongNghe"
+        "CongNghe",
+        "ChinhSachMoi"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/21/phie-n-to-a-trang-nghie-m-vo-i-2738-6481-1797826841.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=LYwOO2gHAWBE_qKrp2cIZw"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/21/phie-n-to-a-trang-nghie-m-vo-i-2738-6481-1797826841.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=LYwOO2gHAWBE_qKrp2cIZw"
     },
     {
       "id": "https://vnexpress.net/uec-2026-lien-quan-mobile-4-doi-vao-play-off-5158425.html",
@@ -1371,7 +2206,7 @@
       "publishedAt": "2026-12-21T05:01:39+00:00",
       "category": "society",
       "tags": [],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/21/hcn06405-1797836317-6178-1797836321.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=SA24kxrLoBQXhxIXl0bGww"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/21/hcn06405-1797836317-6178-1797836321.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=SA24kxrLoBQXhxIXl0bGww"
     },
     {
       "id": "https://vnexpress.net/doanh-nghiep-nhat-muon-noi-tran-gio-lam-them-5158408.html",
@@ -1502,13 +2337,13 @@
       "title": "Tái diễn khai thác vàng trái phép trong rừng Pù Luông",
       "summary": "Nhiều bể ủ đất, máy móc khai thác vàng trái phép được phát hiện trong vùng lõi khu bảo tồn thiên nhiên Pù Luông, nơi từng xảy ra vụ ngạt khí khiến ba người chết.",
       "link": "https://vnexpress.net/tai-dien-khai-thac-vang-trai-phep-trong-rung-pu-luong-5158370.html",
-      "source": "VnExpress – Tin mới",
+      "source": "VnExpress – Thời sự",
       "publishedAt": "2026-12-21T04:45:32+00:00",
       "category": "society",
       "tags": [
         "CongNghe"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/21/2-webp-1797823711-7708-1797823775.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=UrPZbVmh6hJWKFbS4o-JxQ"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/21/2-webp-1797823711-7708-1797823775.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=UrPZbVmh6hJWKFbS4o-JxQ"
     },
     {
       "id": "https://vnexpress.net/di-nguoc-chieu-tren-cao-toc-tai-xe-bi-phat-35-trieu-dong-5158290.html",
@@ -1526,11 +2361,13 @@
       "title": "Cô gái bị người yêu cũ tống tiền bằng 1.000 video nhạy cảm",
       "summary": "Cô gái 25 tuổi bị người yêu cũ Nguyễn Văn Bảo đe dọa phát tán khoảng 1.000 video nhạy cảm, ép chuyển tiền 6 lần và yêu cầu quan hệ tình dục.",
       "link": "https://vnexpress.net/co-gai-bi-nguoi-yeu-cu-tong-tien-bang-1-000-video-nhay-cam-5158417.html",
-      "source": "VnExpress – Tin mới",
+      "source": "VnExpress – Pháp luật",
       "publishedAt": "2026-12-21T04:40:58+00:00",
-      "category": "society",
-      "tags": [],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/21/co-gai-bi-tong-tien-1797827972-6950-1797827978.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=lqIKgBs27LnZW7ypJD8AkA"
+      "category": "law",
+      "tags": [
+        "ChinhSachMoi"
+      ],
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/21/co-gai-bi-tong-tien-1797827972-6950-1797827978.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=lqIKgBs27LnZW7ypJD8AkA"
     },
     {
       "id": "https://thanhnien.vn/gta-6-co-the-bi-cam-cua-tai-trung-dong-vi-noi-dung-bao-luc-tinh-duc-185261221101708585.htm",
@@ -1581,14 +2418,15 @@
       "title": "Đội cảnh sát đặc biệt chuyên bí mật theo dõi, điều tra chính đồng nghiệp",
       "summary": "Các điều tra viên thuộc đơn vị đặc nhiệm bí mật của Sở Cảnh sát Los Angeles (LAPD) thường cải trang theo dõi cuộc sống của những cảnh sát bị nghi sai phạm, từ gian lận bảo hiểm đến quấy rối tình dục.",
       "link": "https://vnexpress.net/doi-canh-sat-dac-biet-chuyen-bi-mat-theo-doi-dieu-tra-chinh-dong-nghiep-5158413.html",
-      "source": "VnExpress – Tin mới",
+      "source": "VnExpress – Pháp luật",
       "publishedAt": "2026-12-21T04:30:11+00:00",
-      "category": "society",
+      "category": "law",
       "tags": [
         "BaoHiem",
-        "CongNghe"
+        "CongNghe",
+        "ChinhSachMoi"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/21/media-zenfs-1797826504-3673-1797826884.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=eDUHuRYbYj7p5evvWlHkZg"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/21/media-zenfs-1797826504-3673-1797826884.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=eDUHuRYbYj7p5evvWlHkZg"
     },
     {
       "id": "https://vnexpress.net/fujifilm-business-innovation-day-manh-nang-luc-noi-dia-hoa-tai-viet-nam-5158397.html",
@@ -1624,7 +2462,7 @@
         "GiaoThong",
         "CongNghe"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/21/wm1-wm1-dsc01681-jpg-1797822076-9858-1797822115.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=XC2fa1nEuWlyG37r3WWq7w"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/21/wm1-wm1-dsc01681-jpg-1797822076-9858-1797822115.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=XC2fa1nEuWlyG37r3WWq7w"
     },
     {
       "id": "https://vnexpress.net/hai-nguoi-di-bo-the-duc-bi-xe-tai-tong-tu-vong-5158389.html",
@@ -1637,7 +2475,7 @@
       "tags": [
         "CongNghe"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/21/anh-hien-truong-1797829481-5946-1797829489.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=EoI3h10sYITJlpPzJn-uqA"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/21/anh-hien-truong-1797829481-5946-1797829489.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=EoI3h10sYITJlpPzJn-uqA"
     },
     {
       "id": "https://vnexpress.net/chu-nha-cao-xuoc-xe-mercedes-phai-boi-thuong-them-1-4-trieu-dong-5158384.html",
@@ -1651,7 +2489,7 @@
         "CongNghe",
         "ChinhSachMoi"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/21/123417828985245901178289893504-2670-1653-1797825362.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=2rU1eQeckWzA8niIzvbeYg"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/21/123417828985245901178289893504-2670-1653-1797825362.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=2rU1eQeckWzA8niIzvbeYg"
     },
     {
       "id": "https://vnexpress.net/hun-von-cho-vay-nang-lai-360-hai-nguoi-o-tp-hcm-bi-bat-5158378.html",
@@ -1665,7 +2503,7 @@
         "CongNghe",
         "ChinhSachMoi"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/21/179782183771576795809871697797-5121-3762-1797824199.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=25S4l7RcgWFec262LpyoFQ"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/21/179782183771576795809871697797-5121-3762-1797824199.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=25S4l7RcgWFec262LpyoFQ"
     },
     {
       "id": "https://vnexpress.net/thu-nhap-binh-quan-lao-dong-nam-2026-dat-9-1-trieu-dong-thang-5158337.html",
@@ -1678,7 +2516,7 @@
       "tags": [
         "LaoDong"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/21/233a2194-1797825248-6813-1797825276.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Jxuezu_ad2LQM7IeDk4ajg"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/21/233a2194-1797825248-6813-1797825276.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Jxuezu_ad2LQM7IeDk4ajg"
     },
     {
       "id": "https://thanhnien.vn/lao-dong-viet-nam-di-lam-viec-o-nuoc-ngoai-gui-ve-nuoc-hon-7-ti-usd-185261221103119543.htm",
@@ -1705,7 +2543,7 @@
         "DatDai",
         "ChinhSachMoi"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/21/1-1797823813-7105-1797823862.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Fdbw-Og20kO3uh-SUiS_pw"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/21/1-1797823813-7105-1797823862.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Fdbw-Og20kO3uh-SUiS_pw"
     },
     {
       "id": "https://thanhnien.vn/nguoi-dung-microsoft-sap-duoc-bao-ve-boi-mat-ma-hau-luong-tu-185261221074628911.htm",
@@ -1746,17 +2584,19 @@
         "CongNghe",
         "ChinhSachMoi"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/21/1797818249956edbe31eab1306aa61-8213-1176-1797818606.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=TfV8bSdrJU36Wcg18FqwaA"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/21/1797818249956edbe31eab1306aa61-8213-1176-1797818606.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=TfV8bSdrJU36Wcg18FqwaA"
     },
     {
       "id": "https://thanhnien.vn/cong-an-can-tho-dieu-tra-vu-gia-vo-xin-nuoc-uong-roi-lay-xe-bo-chay-185261221093934042.htm",
       "title": "Công an Cần Thơ điều tra vụ giả vờ xin nước uống rồi lấy xe bỏ chạy",
       "summary": "Trong quá trình giao dịch mua xe, người đàn ông ở Cần Thơ giả vờ xin nước uống. Khi chủ xe vào nhà lấy nước thì người này leo lên phương tiện bỏ chạy.",
       "link": "https://thanhnien.vn/cong-an-can-tho-dieu-tra-vu-gia-vo-xin-nuoc-uong-roi-lay-xe-bo-chay-185261221093934042.htm",
-      "source": "Thanh Niên – Thời sự",
+      "source": "Thanh Niên – Pháp luật",
       "publishedAt": "2026-12-21T03:28:00+00:00",
-      "category": "society",
-      "tags": [],
+      "category": "law",
+      "tags": [
+        "ChinhSachMoi"
+      ],
       "image": null
     },
     {
@@ -1816,17 +2656,19 @@
       "tags": [
         "ChinhSachMoi"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/21/wm1-wm1-vne6566-jpg-1797818823-6700-1797819130.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=KyIONshB0MJPlbEllLeB6Q"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/21/wm1-wm1-vne6566-jpg-1797818823-6700-1797819130.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=KyIONshB0MJPlbEllLeB6Q"
     },
     {
       "id": "https://thanhnien.vn/hoan-phien-toa-phuc-tham-xet-xu-tai-xe-nguyen-van-bao-trung-185261221083836666.htm",
       "title": "Hoãn phiên tòa phúc thẩm xét xử tài xế Nguyễn Văn Bảo Trung",
       "summary": "HĐXX phúc thẩm TAND tỉnh Vĩnh Long đã hoãn phiên tòa xét xử bị cáo Nguyễn Văn Bảo Trung để đảm bảo quyền và lợi ích hợp pháp cho phía gia đình bị hại.",
       "link": "https://thanhnien.vn/hoan-phien-toa-phuc-tham-xet-xu-tai-xe-nguyen-van-bao-trung-185261221083836666.htm",
-      "source": "Thanh Niên – Thời sự",
+      "source": "Thanh Niên – Pháp luật",
       "publishedAt": "2026-12-21T02:41:00+00:00",
-      "category": "society",
-      "tags": [],
+      "category": "law",
+      "tags": [
+        "ChinhSachMoi"
+      ],
       "image": null
     },
     {
@@ -1851,18 +2693,19 @@
       "tags": [
         "CongNghe"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/21/noel-1797818398-8394-1797818485.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Uz9fpY6-DsvXHFXePwLG-w"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/21/noel-1797818398-8394-1797818485.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Uz9fpY6-DsvXHFXePwLG-w"
     },
     {
       "id": "https://thanhnien.vn/csgt-dong-nai-xu-phat-200-trieu-dong-mot-o-to-cho-hang-sieu-truong-sieu-trong-khong-phep-185261221082903656.htm",
       "title": "CSGT Đồng Nai xử phạt 200 triệu đồng một ô tô chở hàng siêu trường, siêu trọng không phép",
       "summary": "Điều khiển xe đầu kéo kéo theo sơmi rơ moóc vận chuyển hàng siêu trọng nhưng không có giấy phép cùng nhiều vi phạm khác, tài xế và chủ phương tiện bị xử phạt 200 triệu đồng.",
       "link": "https://thanhnien.vn/csgt-dong-nai-xu-phat-200-trieu-dong-mot-o-to-cho-hang-sieu-truong-sieu-trong-khong-phep-185261221082903656.htm",
-      "source": "Thanh Niên – Thời sự",
+      "source": "Thanh Niên – Pháp luật",
       "publishedAt": "2026-12-21T02:15:00+00:00",
-      "category": "society",
+      "category": "law",
       "tags": [
-        "CongNghe"
+        "CongNghe",
+        "ChinhSachMoi"
       ],
       "image": null
     },
@@ -1889,7 +2732,7 @@
         "CongNghe",
         "ChinhSachMoi"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/21/2baotrungngay21-1797824934-6256-1797824939.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=WVVjP3g-DS5zJRozXnuA8Q"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/21/2baotrungngay21-1797824934-6256-1797824939.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=WVVjP3g-DS5zJRozXnuA8Q"
     },
     {
       "id": "https://thanhnien.vn/phat-hien-335-ngoi-mo-gia-chiem-dung-dat-nghia-trang-185261221083210847.htm",
@@ -1907,12 +2750,13 @@
       "title": "Phúc thẩm vụ tài xế Nguyễn Văn Bảo Trung tông chết nữ sinh ở Vĩnh Long",
       "summary": "Liên quan vụ tai nạn giao thông khiến nữ sinh ở Vĩnh Long tử vong hơn 2 năm trước, hôm nay TAND tỉnh Vĩnh Long mở phiên tòa phúc thẩm theo kháng cáo của gia đình nạn nhân.",
       "link": "https://thanhnien.vn/phuc-tham-vu-tai-xe-nguyen-van-bao-trung-tong-chet-nu-sinh-o-vinh-long-185261221070619165.htm",
-      "source": "Thanh Niên – Thời sự",
+      "source": "Thanh Niên – Pháp luật",
       "publishedAt": "2026-12-21T01:47:00+00:00",
-      "category": "society",
+      "category": "law",
       "tags": [
         "GiaoThong",
-        "CongNghe"
+        "CongNghe",
+        "ChinhSachMoi"
       ],
       "image": null
     },
@@ -2011,7 +2855,7 @@
       "publishedAt": "2026-12-20T23:00:00+00:00",
       "category": "society",
       "tags": [],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/20/dsc09376-jpg-1797780516-9427-1797780968.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=b0nV1-QHRkt4Pt0752U0tg"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/20/dsc09376-jpg-1797780516-9427-1797780968.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=b0nV1-QHRkt4Pt0752U0tg"
     },
     {
       "id": "https://thanhnien.vn/30-nam-truoc-microsoft-dua-windows-len-thiet-bi-chi-co-2-mb-ram-185261220223615887.htm",
@@ -2035,7 +2879,7 @@
       "tags": [
         "ChinhSachMoi"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/20/d20218608-1797783677-4364-1797783791.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=qWf7hg-2YvsnvPTOB7Lj8Q"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/20/d20218608-1797783677-4364-1797783791.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=qWf7hg-2YvsnvPTOB7Lj8Q"
     },
     {
       "id": "https://thanhnien.vn/can-thiep-bao-thai-gianh-su-song-tu-trong-bung-me-nhung-duong-kim-di-tim-185261217232720987.htm",
@@ -2059,7 +2903,7 @@
       "publishedAt": "2026-12-20T18:00:00+00:00",
       "category": "society",
       "tags": [],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/19/anh-1797676184.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=cExdZydsQcX8St1xzgLjuA"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/19/anh-1797676184.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=cExdZydsQcX8St1xzgLjuA"
     },
     {
       "id": "https://vnexpress.net/lap-quy-nha-o-cho-nguoi-chua-du-tien-mua-nha-5157059.html",
@@ -2072,7 +2916,7 @@
       "tags": [
         "DatDai"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/17/dji-jpg-1797481342-3964-1797481624.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=f7fh9SXtwCS9CZik-T5jLg"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/17/dji-jpg-1797481342-3964-1797481624.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=f7fh9SXtwCS9CZik-T5jLg"
     },
     {
       "id": "https://vnexpress.net/khoi-cong-cau-hy-vong-thu-500-5158149.html",
@@ -2083,7 +2927,7 @@
       "publishedAt": "2026-12-20T17:00:00+00:00",
       "category": "society",
       "tags": [],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/20/a-nh-ma-n-hi-nh-lu-c-179775204-6095-3486-1797752058.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=j1VnBHes2Eiu_zrqfqgkkQ"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/20/a-nh-ma-n-hi-nh-lu-c-179775204-6095-3486-1797752058.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=j1VnBHes2Eiu_zrqfqgkkQ"
     },
     {
       "id": "https://vnexpress.net/gan-30-hoc-sinh-hai-phong-duoi-danh-nhau-bang-hung-khi-binh-xit-hoi-cay-5158211.html",
@@ -2097,7 +2941,7 @@
         "CongNghe",
         "ChinhSachMoi"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/20/1797778179195-eca52cb206e2456b-1320-8230-1797778667.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=e3HhwfQHswNcY_C-rTBd5w"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/20/1797778179195-eca52cb206e2456b-1320-8230-1797778667.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=e3HhwfQHswNcY_C-rTBd5w"
     },
     {
       "id": "https://bnews.vn/chu-tich-uy-ban-trung-uong-mat-tran-to-quoc-viet-nam-bui-thi-minh-hoai-hoi-dam-voi-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh/467934.html",
@@ -2209,7 +3053,7 @@
         "CongNghe",
         "ChinhSachMoi"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/20/batdoituongdacbietnguyhiemtron-5752-9099-1797766135.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=TydderGOjrMeG9MG4fMSGA"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/20/batdoituongdacbietnguyhiemtron-5752-9099-1797766135.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=TydderGOjrMeG9MG4fMSGA"
     },
     {
       "id": "https://vnexpress.net/tim-thay-nguoi-dan-ong-duoi-gam-cau-sau-5-ngay-mat-tich-5158174.html",
@@ -2220,7 +3064,7 @@
       "publishedAt": "2026-12-20T11:46:23+00:00",
       "category": "society",
       "tags": [],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/20/1797760385122-b9a6eb9d212bccc9-9702-1710-1797767183.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=uVLQywngrr0VcTfFG0kz6A"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/20/1797760385122-b9a6eb9d212bccc9-9702-1710-1797767183.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=uVLQywngrr0VcTfFG0kz6A"
     },
     {
       "id": "https://bnews.vn/tao-gia-tri-gia-tang-tu-nang-suat-lao-dong/467916.html",
@@ -2488,7 +3332,7 @@
         "CongNghe",
         "ChinhSachMoi"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/20/quoc-1797755497-9133-1797755503.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=trkex28I0YQ3rkvcUOFHjA"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/20/quoc-1797755497-9133-1797755503.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=trkex28I0YQ3rkvcUOFHjA"
     },
     {
       "id": "https://thanhnien.vn/tran-quoc-huong-nguoi-chi-huy-tinh-bao-loi-lac-dac-biet-voi-chien-thang-khong-do-mau-185261219235920457.htm",
@@ -2509,7 +3353,7 @@
       "publishedAt": "2026-12-20T05:00:38+00:00",
       "category": "society",
       "tags": [],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/20/sunlit-mountain-interchange-re-9601-3203-1797741432.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=VbY9fwMPUbunmsaVMlncLg"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/20/sunlit-mountain-interchange-re-9601-3203-1797741432.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=VbY9fwMPUbunmsaVMlncLg"
     },
     {
       "id": "https://bnews.vn/hoan-tat-dam-phan-art-viet-nam-hoa-ky-huong-toi-moi-truong-thuong-mai-minh-bach-hon/467863.html",
@@ -2544,7 +3388,7 @@
       "publishedAt": "2026-12-20T03:17:58+00:00",
       "category": "society",
       "tags": [],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/20/74f5ce2b006246a493fd079bf0a0e7-3213-4616-1797738122.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=D_l0NHDzGs5vE9RNbFIFkw&t=image"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/20/74f5ce2b006246a493fd079bf0a0e7-3213-4616-1797738122.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=D_l0NHDzGs5vE9RNbFIFkw&t=image"
     },
     {
       "id": "https://vnexpress.net/nguoi-tre-duoc-ho-tro-gi-khi-ket-hon-sinh-con-5157250.html",
@@ -2561,7 +3405,7 @@
         "YTe",
         "CongNghe"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/17/benbachdang-jpg-1797497364-4672-1797517152.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=5_-nIcKGjzoaCEGHF94tMQ"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/17/benbachdang-jpg-1797497364-4672-1797517152.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=5_-nIcKGjzoaCEGHF94tMQ"
     },
     {
       "id": "https://vnexpress.net/trung-tam-hoi-nghi-kien-truc-bo-tre-ben-bien-quy-nhon-5156840.html",
@@ -2572,7 +3416,7 @@
       "publishedAt": "2026-12-20T03:00:00+00:00",
       "category": "society",
       "tags": [],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/19/dji-fly-photo-1797655998.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=igdRQZSRPThfL8PW7Tfsaw"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/19/dji-fly-photo-1797655998.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=igdRQZSRPThfL8PW7Tfsaw"
     },
     {
       "id": "https://vnexpress.net/cuu-nguoi-dan-ong-roi-xuong-gieng-sau-25-m-5158085.html",
@@ -2583,7 +3427,7 @@
       "publishedAt": "2026-12-20T02:27:01+00:00",
       "category": "society",
       "tags": [],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/20/Screenshot20261220at083528-179-4161-8318-1797730835.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=34l9qRNw4GaRBb7Te235YQ"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/20/Screenshot20261220at083528-179-4161-8318-1797730835.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=34l9qRNw4GaRBb7Te235YQ"
     },
     {
       "id": "https://thanhnien.vn/dung-chatgpt-de-tu-bao-chua-mot-nguoi-dan-ong-gap-rac-roi-phap-ly-185261219105708245.htm",
@@ -2607,7 +3451,7 @@
       "publishedAt": "2026-12-20T01:34:06+00:00",
       "category": "society",
       "tags": [],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/20/wm1-wm1-dsc04050-1797730379-6168-1797730403.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=qItskPUfSM4HyqvCCrrWhw"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/20/wm1-wm1-dsc04050-1797730379-6168-1797730403.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=qItskPUfSM4HyqvCCrrWhw"
     },
     {
       "id": "https://vnexpress.net/cuop-tai-san-de-doi-no-3-nguoi-nuoc-ngoai-bi-bat-tai-san-bay-5158075.html",
@@ -2620,7 +3464,7 @@
       "tags": [
         "ChinhSachMoi"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/20/1797727629154-1797729377-2792-1797729481.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Y67jBiIiG885ZZvtiigqOw"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/20/1797727629154-1797729377-2792-1797729481.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Y67jBiIiG885ZZvtiigqOw"
     },
     {
       "id": "https://thanhnien.vn/robot-hinh-nguoi-trung-quoc-gay-kinh-ngac-voi-cu-lon-ba-vong-khong-can-lay-da-185261220002310885.htm",
@@ -2657,7 +3501,7 @@
       "tags": [
         "ChinhSachMoi"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/20/images-1797729745-5041-1797729751.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=phFbCRDcL0UQnYYKPUWieA"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/20/images-1797729745-5041-1797729751.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=phFbCRDcL0UQnYYKPUWieA"
     },
     {
       "id": "https://vnexpress.net/tranh-luan-vu-an-chi-gop-tien-chua-cam-nam-van-mang-toi-tang-tru-ma-tuy-5157937.html",
@@ -2670,7 +3514,7 @@
       "tags": [
         "ChinhSachMoi"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/19/2aobori1f3svrjuidyonmlcr8iqcma-6280-5842-1797690659.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=bUfA3H-LTKmc-4QMmrF6fw"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/19/2aobori1f3svrjuidyonmlcr8iqcma-6280-5842-1797690659.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=bUfA3H-LTKmc-4QMmrF6fw"
     },
     {
       "id": "https://vnexpress.net/niem-tin-thang-loi-ton-vinh-suc-manh-toan-dan-5158032.html",
@@ -2681,7 +3525,7 @@
       "publishedAt": "2026-12-20T00:40:14+00:00",
       "category": "society",
       "tags": [],
-      "image": "https://vcdn1-giaitri.vnecdn.net/2026/12/20/nguyen-chien-si-ve-ut-17977306-6172-3028-1797730663.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=mVXdAT860680ijcReFLCLg"
+      "image": "https://i1-giaitri.vnecdn.net/2026/12/20/nguyen-chien-si-ve-ut-17977306-6172-3028-1797730663.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=mVXdAT860680ijcReFLCLg"
     },
     {
       "id": "https://vnexpress.net/gia-dat-cua-lan-cong-chung-hop-dong-uy-quyen-gia-5157986.html",
@@ -2696,7 +3540,7 @@
         "CanhBao",
         "ChinhSachMoi"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/19/17b08d87ebec46dfbe9eed6af874dc-1454-6595-1797674320.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=5CQC-YBiGM2UzmjPR2MufQ"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/19/17b08d87ebec46dfbe9eed6af874dc-1454-6595-1797674320.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=5CQC-YBiGM2UzmjPR2MufQ"
     },
     {
       "id": "https://vnexpress.net/nha-may-muon-tuyen-lao-dong-nuoc-ngoai-de-giai-con-khat-nhan-cong-5157405.html",
@@ -2711,7 +3555,7 @@
         "CongNghe",
         "CanhBao"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/19/wm1-wm1-wm1-img-jpg-1797690655-5014-1797690877.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=JD3dY1Y3O5iubf9Ef7Kr2Q"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/19/wm1-wm1-wm1-img-jpg-1797690655-5014-1797690877.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=JD3dY1Y3O5iubf9Ef7Kr2Q"
     },
     {
       "id": "https://thanhnien.vn/vu-an-ma-tuy-2-cao-trang-khac-nhau-toa-noi-khong-thay-doi-ban-chat-tuyen-an-tu-185261219215339619.htm",
@@ -2738,7 +3582,7 @@
         "LaoDong",
         "ChinhSachMoi"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/20/anhcatafp2024020334hl6ykv3high-5640-2015-1797700867.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=QK-uN133RwX8wNSCW3GgWA"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/20/anhcatafp2024020334hl6ykv3high-5640-2015-1797700867.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=QK-uN133RwX8wNSCW3GgWA"
     },
     {
       "id": "https://vnexpress.net/hai-tu-nhan-cua-cua-so-vuot-nguc-bang-ga-trai-giuong-va-tham-yoga-5158044.html",
@@ -2752,7 +3596,7 @@
         "CongNghe",
         "ChinhSachMoi"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/20/anhmanhinh20261219luc235949-17-4849-1455-1797699740.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=XIPdVCu9R3M4e6ySKL_CfA"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/20/anhmanhinh20261219luc235949-17-4849-1455-1797699740.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=XIPdVCu9R3M4e6ySKL_CfA"
     },
     {
       "id": "https://vnexpress.net/ve-may-bay-tet-cao-nhat-3-5-trieu-thap-nhat-49-000-dong-5158009.html",
@@ -2766,7 +3610,7 @@
         "Thue",
         "YTe"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/19/z7699618325204-afa2370af9b7ad1-9646-5691-1797691686.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=0IhuK5BQAvxN1WCk_KPlyg"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/19/z7699618325204-afa2370af9b7ad1-9646-5691-1797691686.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=0IhuK5BQAvxN1WCk_KPlyg"
     },
     {
       "id": "https://vnexpress.net/ong-nguyen-tri-tue-lam-chu-tich-lien-doan-luat-su-viet-nam-5158029.html",
@@ -2780,7 +3624,7 @@
         "LuatMoi",
         "ChinhSachMoi"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/19/img2026121920041020051874-1797-6867-4783-1797690626.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=ahaF6Ep27GGE-dCg0pHfbQ"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/19/img2026121920041020051874-1797-6867-4783-1797690626.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=ahaF6Ep27GGE-dCg0pHfbQ"
     },
     {
       "id": "https://thanhnien.vn/soundbar-co-thuc-su-dang-tien-nhu-nhieu-nguoi-van-nghi-185261219144337229.htm",
@@ -2802,7 +3646,7 @@
       "publishedAt": "2026-12-19T13:03:23+00:00",
       "category": "society",
       "tags": [],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/19/hien-truong-tai-nan-1797684708-8744-1797685360.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=X_m76fxDu0h-veZpwKud0Q"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/19/hien-truong-tai-nan-1797684708-8744-1797685360.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=X_m76fxDu0h-veZpwKud0Q"
     },
     {
       "id": "https://thanhnien.vn/bat-giu-nguoi-trung-quoc-bi-truy-na-lan-tron-o-lang-son-185261219191046662.htm",
@@ -2826,7 +3670,7 @@
       "publishedAt": "2026-12-19T10:15:10+00:00",
       "category": "society",
       "tags": [],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/19/wm1-wm1-wm1-td5-1797675096-8848-1797675237.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=0BwXgYxmZWhJOyZScAH3hw"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/19/wm1-wm1-wm1-td5-1797675096-8848-1797675237.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=0BwXgYxmZWhJOyZScAH3hw"
     },
     {
       "id": "https://vnexpress.net/nup-bong-deo-trang-suc-53-cay-vang-de-qua-cua-khau-2-phu-nu-bi-bat-5157973.html",
@@ -2840,7 +3684,7 @@
         "CongNghe",
         "ChinhSachMoi"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/19/anh-jpg-1797669354-9482-1797669374.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=h6z0hfHkFj-wT-1d8DODBw"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/19/anh-jpg-1797669354-9482-1797669374.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=h6z0hfHkFj-wT-1d8DODBw"
     },
     {
       "id": "https://thanhnien.vn/hai-phu-nu-lo-hanh-vi-buon-lau-vi-deo-ca-kg-vang-9999-tren-nguoi-185261219155057587.htm",
@@ -2900,7 +3744,7 @@
       "publishedAt": "2026-12-19T08:25:30+00:00",
       "category": "society",
       "tags": [],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/19/wm31-wm31-2aoborkx2nsnjdpa96qiwe9fp-9673-6434-1797663767.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=tiTMoatszMIljKL68T7X1g"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/19/wm31-wm31-2aoborkx2nsnjdpa96qiwe9fp-9673-6434-1797663767.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=tiTMoatszMIljKL68T7X1g"
     },
     {
       "id": "https://thanhnien.vn/apple-dua-them-hai-mau-iphone-vao-danh-sach-loi-thoi-185261219124801147.htm",
@@ -2941,7 +3785,7 @@
         "GiaoThong",
         "CongNghe"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/19/duong-vanh-dai-da-lat-17976553-9197-9599-1797655610.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=otb6axnn-90QS8jkmnIOMA"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/19/duong-vanh-dai-da-lat-17976553-9197-9599-1797655610.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=otb6axnn-90QS8jkmnIOMA"
     },
     {
       "id": "https://thanhnien.vn/honor-ra-mat-smartphone-sieu-ben-pin-11000-mah-185261219125253826.htm",
@@ -2965,7 +3809,7 @@
       "tags": [
         "ChinhSachMoi"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/19/e8c9914702305dffcc8a52476c69d1-7225-6974-1797651678.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=JYT0PQew6qkCxtZlrCmivw"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/19/e8c9914702305dffcc8a52476c69d1-7225-6974-1797651678.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=JYT0PQew6qkCxtZlrCmivw"
     },
     {
       "id": "https://vnexpress.net/hue-thue-than-den-di-doi-biet-thu-phap-hon-100-tuoi-5157912.html",
@@ -2976,7 +3820,7 @@
       "publishedAt": "2026-12-19T05:40:32+00:00",
       "category": "society",
       "tags": [],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/19/wm1-wm1-1797658777-1348-1797658814.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=pLKLt4E0MkkOGdZgCU8Xnw"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/19/wm1-wm1-1797658777-1348-1797658814.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=pLKLt4E0MkkOGdZgCU8Xnw"
     },
     {
       "id": "https://vnexpress.net/de-xuat-giam-tuoi-cap-giay-phep-lai-xe-chuyen-nghiep-5157922.html",
@@ -2989,7 +3833,7 @@
       "tags": [
         "GiaoThong"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/19/179310759004819934286712260914-1311-9616-1797660957.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=QX065zcmDI21FUjtDgL4Zw"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/19/179310759004819934286712260914-1311-9616-1797660957.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=QX065zcmDI21FUjtDgL4Zw"
     },
     {
       "id": "https://thanhnien.vn/3-anh-em-ruot-cam-dau-duong-day-lua-hang-nghin-nguoi-chiem-doat-hang-tram-ti-185261219114740038.htm",
@@ -3030,7 +3874,7 @@
       "publishedAt": "2026-12-19T04:45:40+00:00",
       "category": "society",
       "tags": [],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/19/wm1-2aoborkyc6680ms5dwtt0kyhc4awhrk07kadzdwe-1797657909.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=qbqhWG3V82IFylGgKVPMPQ"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/19/wm1-2aoborkyc6680ms5dwtt0kyhc4awhrk07kadzdwe-1797657909.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=qbqhWG3V82IFylGgKVPMPQ"
     },
     {
       "id": "https://thanhnien.vn/khoi-to-hang-loat-lanh-dao-doanh-nghiep-xay-dung-o-son-la-185261219105230003.htm",
@@ -3056,7 +3900,7 @@
       "tags": [
         "ChinhSachMoi"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/19/111-1797654322-2433-1797654351.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=nBaO2f2FeLEcaO9MuuWeOA"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/19/111-1797654322-2433-1797654351.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=nBaO2f2FeLEcaO9MuuWeOA"
     },
     {
       "id": "https://thanhnien.vn/ba-chu-bat-dong-san-nhat-nam-neu-lua-dao-tu-dau-co-may-nghin-ti-da-tron-lau-roi-185261219104007319.htm",
@@ -3096,7 +3940,7 @@
       "tags": [
         "ChinhSachMoi"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/19/thd00566-1797650686-2319-1797650871.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=AZlGiZkjlkjjQC95xqHwVQ"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/19/thd00566-1797650686-2319-1797650871.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=AZlGiZkjlkjjQC95xqHwVQ"
     },
     {
       "id": "https://thanhnien.vn/cach-dang-ky-nguoi-phu-thuoc-tren-etax-mobile-de-duoc-giam-tru-gia-canh-nam-2026-1852612190958591.htm",
@@ -3149,7 +3993,7 @@
       "tags": [
         "ChinhSachMoi"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/19/1-1797648219-2247-1797648229.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=nG0XEjv8XRjXkvXanNb6Lg"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/19/1-1797648219-2247-1797648229.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=nG0XEjv8XRjXkvXanNb6Lg"
     },
     {
       "id": "https://vnexpress.net/sep-bds-nhat-nam-bi-cao-ma-nhan-tam-lua-ca-me-thi-khong-phai-con-nguoi-5157563.html",
@@ -3163,7 +4007,7 @@
         "CanhBao",
         "ChinhSachMoi"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/19/2aoborjr6w8m3epuxkogqn16psvi4x-4374-2600-1797615344.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=76ocI7QhpfZO79c89ejuMA"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/19/2aoborjr6w8m3epuxkogqn16psvi4x-4374-2600-1797615344.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=76ocI7QhpfZO79c89ejuMA"
     },
     {
       "id": "https://vnexpress.net/thiet-ke-hai-nut-giao-4-tang-phia-nam-tp-hcm-5157661.html",
@@ -3176,7 +4020,7 @@
       "tags": [
         "CongNghe"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/18/1-1797574625.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=9TamVSZWR4UK8V1dSxrBzw"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/18/1-1797574625.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=9TamVSZWR4UK8V1dSxrBzw"
     },
     {
       "id": "https://thanhnien.vn/6-cai-dat-nguoi-dung-nen-doi-ngay-tren-iphone-18-pro-185261218130402218.htm",
@@ -3202,7 +4046,7 @@
       "tags": [
         "DatDai"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/19/wm1-wm1-2aoborkyyzwsewtdf73ho7hjgd-6880-3909-1797660370.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=gr34QEirIpf4iK9fi6wWuA"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/19/wm1-wm1-2aoborkyyzwsewtdf73ho7hjgd-6880-3909-1797660370.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=gr34QEirIpf4iK9fi6wWuA"
     },
     {
       "id": "https://thanhnien.vn/dong-galaxy-s27-doi-mat-nguy-co-thua-kem-doi-thu-185261219044301987.htm",
@@ -3226,7 +4070,7 @@
       "tags": [
         "ChinhSachMoi"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/19/2aoborknpzsauerspc9ls3ntpvmh9f-9091-8517-1797641661.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Do3HrDvvXum_7nwY2zsB4w"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/19/2aoborknpzsauerspc9ls3ntpvmh9f-9091-8517-1797641661.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Do3HrDvvXum_7nwY2zsB4w"
     },
     {
       "id": "https://vnexpress.net/nha-may-thu-hep-san-xuat-bo-don-hang-vi-thieu-lao-dong-5157403.html",
@@ -3240,7 +4084,7 @@
         "LaoDong",
         "CongNghe"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/17/wm1-wm1-nam-thai-son-jpg-179752445-5795-4786-1797524532.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=WFBa6dnoNcvFVfJIHUBh8A"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/17/wm1-wm1-nam-thai-son-jpg-179752445-5795-4786-1797524532.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=WFBa6dnoNcvFVfJIHUBh8A"
     },
     {
       "id": "https://vnexpress.net/to-hop-phao-phan-luc-nhiet-ap-do-viet-nam-che-tao-5157215.html",
@@ -3253,7 +4097,7 @@
       "tags": [
         "CongNghe"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/19/Unknown-5-jpeg-1797650821.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=hSmghK3fOSNbA_1bnGJ1Dg"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/19/Unknown-5-jpeg-1797650821.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=hSmghK3fOSNbA_1bnGJ1Dg"
     },
     {
       "id": "https://vnexpress.net/cai-bay-sau-nhung-chuyen-taxi-dem-cua-ga-tai-xe-san-moi-5157753.html",
@@ -3266,7 +4110,7 @@
       "tags": [
         "ChinhSachMoi"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/18/article11966218-1797592429-8354-1797592787.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=BOakD9ioxzSr03agIgijxg"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/18/article11966218-1797592429-8354-1797592787.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=BOakD9ioxzSr03agIgijxg"
     },
     {
       "id": "https://vnexpress.net/316-vi-tri-viec-lam-vien-chuc-du-kien-ap-dung-tu-1-1-2027-5157684.html",
@@ -3279,7 +4123,7 @@
       "tags": [
         "LaoDong"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/18/233a5099-1797585979-1335-1797586221.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=IMOYSt-upUcymjA_99ykNA"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/18/233a5099-1797585979-1335-1797586221.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=IMOYSt-upUcymjA_99ykNA"
     },
     {
       "id": "https://vnexpress.net/hang-nui-phat-di-loi-keu-goi-toan-quoc-khang-chien-5156507.html",
@@ -3290,7 +4134,7 @@
       "publishedAt": "2026-12-18T17:00:00+00:00",
       "category": "society",
       "tags": [],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/15/yst00010-jpg-1797344960.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=heJ-rpVMuKL7XwFK-3tpMA"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/15/yst00010-jpg-1797344960.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=heJ-rpVMuKL7XwFK-3tpMA"
     },
     {
       "id": "https://thanhnien.vn/ninh-binh-xu-ly-hon-300-thanh-thieu-nien-tu-tap-lang-lach-danh-vong-185261218213218314.htm",
@@ -3318,7 +4162,7 @@
         "BaoHiem",
         "ChinhSachMoi"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/18/HOA7229JPG-1797599784-6292-1797599919.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=PtMaWdeuWqQGW2w4qEZyzg"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/18/HOA7229JPG-1797599784-6292-1797599919.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=PtMaWdeuWqQGW2w4qEZyzg"
     },
     {
       "id": "https://vnexpress.net/hai-cuu-lanh-dao-binh-phuoc-bi-khai-tru-dang-5157771.html",
@@ -3331,7 +4175,7 @@
       "tags": [
         "CongNghe"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/18/6-1797598757-7923-1797598822.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=-5y4G0hso5O3IFZZLSUL4A"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/18/6-1797598757-7923-1797598822.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=-5y4G0hso5O3IFZZLSUL4A"
     },
     {
       "id": "https://thanhnien.vn/triet-pha-duong-day-cho-vay-nang-lai-den-430-nam-kiem-soat-tai-khoan-icloud-doi-no-185261218193841805.htm",
@@ -3358,7 +4202,7 @@
         "YTe",
         "CongNghe"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/18/nguoi-dan-ong-phat-bieu-t-1797-2029-6335-1797599229.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=_FHmFaNO201Ih0A-KLqhgQ"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/18/nguoi-dan-ong-phat-bieu-t-1797-2029-6335-1797599229.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=_FHmFaNO201Ih0A-KLqhgQ"
     },
     {
       "id": "https://vnexpress.net/se-ban-hanh-quy-dinh-giam-phat-tien-loi-giao-thong-nhe-trong-quy-i-2027-5157757.html",
@@ -3373,7 +4217,7 @@
         "GiaoThong",
         "ChinhSachMoi"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/18/wm1-wm1-huy-1797595591-6769-1797595966.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=athIy4aGWmEhK5kjk5l7oQ"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/18/wm1-wm1-huy-1797595591-6769-1797595966.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=athIy4aGWmEhK5kjk5l7oQ"
     },
     {
       "id": "https://thanhnien.vn/nhung-thiet-bi-samsung-doc-la-tung-xuat-hien-roi-bien-mat-18526121615442009.htm",
@@ -3397,7 +4241,7 @@
       "tags": [
         "CongNghe"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/18/wm1-wm1-dji-d-1797591699-4309-1797591722.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Rvzc7tIWU6pAV0rnzksmMg"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/18/wm1-wm1-dji-d-1797591699-4309-1797591722.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Rvzc7tIWU6pAV0rnzksmMg"
     },
     {
       "id": "https://vnexpress.net/suot-dem-truy-bat-nghich-tu-tong-xe-vao-me-5157719.html",
@@ -3410,7 +4254,7 @@
       "tags": [
         "ChinhSachMoi"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/18/anh-1-1797587666-7925-1797588059.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=493tyDRrvrgqlPCqA5SR3g"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/18/anh-1-1797587666-7925-1797588059.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=493tyDRrvrgqlPCqA5SR3g"
     },
     {
       "id": "https://vnexpress.net/rao-can-khi-truy-xuat-nguon-goc-nong-san-5157668.html",
@@ -3424,7 +4268,7 @@
         "CongNghe",
         "ChinhSachMoi"
       ],
-      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/18/b1c219b2b4-be4ce84106d755-1797-9118-6261-1797589656.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=xhQdqF-Fcp8knsEOSEFbdw"
+      "image": "https://i1-kinhdoanh.vnecdn.net/2026/12/18/b1c219b2b4-be4ce84106d755-1797-9118-6261-1797589656.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=xhQdqF-Fcp8knsEOSEFbdw"
     },
     {
       "id": "https://thanhnien.vn/dien-bien-vu-truy-bat-nguoi-con-lai-o-to-tong-me-tu-vong-o-hue-185261218161457735.htm",
@@ -3450,7 +4294,7 @@
       "tags": [
         "CongNghe"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/18/1797586361938ecd3156835ad81bb3-6277-5036-1797586448.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=mLTC7Rtl87JONI7aqvKJRw"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/18/1797586361938ecd3156835ad81bb3-6277-5036-1797586448.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=mLTC7Rtl87JONI7aqvKJRw"
     },
     {
       "id": "https://thanhnien.vn/google-rut-quyet-dinh-khai-tu-tinh-nang-gui-thu-quan-trong-tren-gmail-185261218134610273.htm",
@@ -3514,7 +4358,7 @@
       "tags": [
         "CongNghe"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/18/wm31-wm31-base64-1797582795-8878-1797582802.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=opmbREB2CxYAqM108FVPGA"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/18/wm31-wm31-base64-1797582795-8878-1797582802.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=opmbREB2CxYAqM108FVPGA"
     },
     {
       "id": "https://vnexpress.net/toa-chia-30-di-san-cua-co-nghe-si-vu-linh-cho-em-gai-va-chau-5157609.html",
@@ -3527,7 +4371,7 @@
       "tags": [
         "ChinhSachMoi"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/18/2aoborkksgpjmwvfezyt9lnsja2z8x-8322-1115-1797582595.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=KcZe_Ua8KC_fSFCJWdxxTA"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/18/2aoborkksgpjmwvfezyt9lnsja2z8x-8322-1115-1797582595.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=KcZe_Ua8KC_fSFCJWdxxTA"
     },
     {
       "id": "https://vnexpress.net/vks-de-nghi-5-an-chung-than-trong-vu-bds-nhat-nam-lua-5-000-ty-dong-5157652.html",
@@ -3541,7 +4385,7 @@
         "CongNghe",
         "ChinhSachMoi"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/18/2aoborjr2v2qadsshn8cvccqpn4ifu-5545-1472-1797580076.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=cJgwbXuVZO_yeKGfin70XA"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/18/2aoborjr2v2qadsshn8cvccqpn4ifu-5545-1472-1797580076.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=cJgwbXuVZO_yeKGfin70XA"
     },
     {
       "id": "https://thanhnien.vn/so-phan-kinh-apple-vision-pro-ra-sao-sau-3-nam-ra-mat-185261218095257936.htm",
@@ -3577,7 +4421,7 @@
         "LaoDong",
         "CongNghe"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/18/tau-khach-jpg-1797578077-6086-1797578160.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=woEKcHa5RBP5GdvSeAriQw"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/18/tau-khach-jpg-1797578077-6086-1797578160.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=woEKcHa5RBP5GdvSeAriQw"
     },
     {
       "id": "https://vnexpress.net/ha-noi-bo-de-xuat-chuyen-van-tai-duong-sat-tu-ga-ha-noi-ve-phu-xuyen-5157606.html",
@@ -3588,7 +4432,7 @@
       "publishedAt": "2026-12-18T07:37:15+00:00",
       "category": "society",
       "tags": [],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/18/wm1-wm1-abui-of-1797580619-4643-1797580625.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=6lM1Y_80-IR5zcclsiQCCw"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/18/wm1-wm1-abui-of-1797580619-4643-1797580625.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=6lM1Y_80-IR5zcclsiQCCw"
     },
     {
       "id": "https://thanhnien.vn/iphone-18-bat-ngo-lo-dien-voi-cum-camera-hoan-toan-moi-18526121813164411.htm",
@@ -3610,7 +4454,7 @@
       "publishedAt": "2026-12-18T06:45:21+00:00",
       "category": "society",
       "tags": [],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/18/1797572105722c7d5e58d534a47911-6703-8413-1797576141.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=RmJ0yLX69bzVnGE0kWfKBQ"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/18/1797572105722c7d5e58d534a47911-6703-8413-1797576141.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=RmJ0yLX69bzVnGE0kWfKBQ"
     },
     {
       "id": "https://thanhnien.vn/tim-ra-cach-thu-hoi-95-vang-tu-do-dien-tu-cu-185261218103943993.htm",
@@ -3632,7 +4476,7 @@
       "publishedAt": "2026-12-18T05:29:59+00:00",
       "category": "society",
       "tags": [],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/18/1797571338927ebbdc74ed4737aee3-7071-8542-1797571799.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=1m7q06N2Ba__O0IOb-4qxw"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/18/1797571338927ebbdc74ed4737aee3-7071-8542-1797571799.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=1m7q06N2Ba__O0IOb-4qxw"
     },
     {
       "id": "https://vnexpress.net/de-xuat-to-chuc-dan-quan-tu-ve-tac-chien-cong-nghe-cao-5157560.html",
@@ -3645,7 +4489,7 @@
       "tags": [
         "CongNghe"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/18/dong9790-jpg-1797566165-5897-1797566644.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=l34AhPbM_t1Ef-acv6iCYw"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/18/dong9790-jpg-1797566165-5897-1797566644.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=l34AhPbM_t1Ef-acv6iCYw"
     },
     {
       "id": "https://thanhnien.vn/dieu-tra-nguoi-con-trai-lai-o-to-tong-me-tu-vong-lam-bi-thuong-canh-sat-khu-vuc-18526121811264872.htm",
@@ -3672,7 +4516,7 @@
       "tags": [
         "ChinhSachMoi"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/18/d4b68fa5f7da84cbc79f2e1386e3fd-2525-9076-1797567607.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=MI9YVvpxKWA9Ix8lAiXq3g"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/18/d4b68fa5f7da84cbc79f2e1386e3fd-2525-9076-1797567607.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=MI9YVvpxKWA9Ix8lAiXq3g"
     },
     {
       "id": "https://vnexpress.net/bi-hang-xom-ban-chet-vi-di-nham-nha-luc-rang-sang-5157569.html",
@@ -3685,7 +4529,7 @@
       "tags": [
         "ChinhSachMoi"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/18/113081795-image-a-1797566738-1381-1797567078.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=vxX5HaxzDVC0R1foSRhkMA"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/18/113081795-image-a-1797566738-1381-1797567078.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=vxX5HaxzDVC0R1foSRhkMA"
     },
     {
       "id": "https://vnexpress.net/di-tich-quoc-gia-200-tuoi-nguy-co-do-sap-5157223.html",
@@ -3735,7 +4579,7 @@
       "tags": [
         "ChinhSachMoi"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/18/1-1797563341-3403-1797563712.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=s84ZyumxF4lffLM5mDUFZQ"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/18/1-1797563341-3403-1797563712.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=s84ZyumxF4lffLM5mDUFZQ"
     },
     {
       "id": "https://vnexpress.net/vks-ba-chu-bds-nhat-nam-dan-huy-du-lieu-truoc-khi-bi-bat-du-khai-mat-tri-nho-5157539.html",
@@ -3749,7 +4593,7 @@
         "CongNghe",
         "ChinhSachMoi"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/18/BSNhtNamVThThy-1797567535-9197-1797567548.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=LUkutfy9ZTzlYTLnfCjPOg"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/18/BSNhtNamVThThy-1797567535-9197-1797567548.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=LUkutfy9ZTzlYTLnfCjPOg"
     },
     {
       "id": "https://vnexpress.net/quang-ninh-khoi-cong-cang-gan-3-900-ty-dong-5157474.html",
@@ -3834,7 +4678,7 @@
       "tags": [
         "ChinhSachMoi"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/18/bicantrinhtaicongan1234-179756-6014-9503-1797560976.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Ew17htInBJDqucy0ATz62Q"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/18/bicantrinhtaicongan1234-179756-6014-9503-1797560976.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Ew17htInBJDqucy0ATz62Q"
     },
     {
       "id": "https://thanhnien.vn/hon-50-trieu-smartphone-xuat-xuong-nam-2027-co-the-dung-chip-nho-tai-su-dung-185261217150535521.htm",
@@ -3899,7 +4743,7 @@
       "tags": [
         "ChinhSachMoi"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/18/179756656529414636724076385125-8927-1220-1797568089.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=qsh5dmkoNEhKGylTBy1zKw"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/18/179756656529414636724076385125-8927-1220-1797568089.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=qsh5dmkoNEhKGylTBy1zKw"
     },
     {
       "id": "https://thanhnien.vn/google-bat-dau-yeu-cau-dang-nhap-de-xem-them-ket-qua-tim-kiem-18526121723174462.htm",
@@ -3949,7 +4793,7 @@
         "LuatMoi",
         "ChinhSachMoi"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/15/1-jpeg-1797308646-7100-1797308687.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=AqS6I1YbvxXH3TkeE9SItg"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/15/1-jpeg-1797308646-7100-1797308687.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=AqS6I1YbvxXH3TkeE9SItg"
     },
     {
       "id": "https://vnexpress.net/cuoc-hen-danh-ghen-dan-den-bi-kich-cua-nu-sinh-16-tuoi-5157362.html",
@@ -3962,7 +4806,7 @@
       "tags": [
         "ChinhSachMoi"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/17/article37977240-1797506154-5062-1797506820.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=nw4kLfDSefwAN2NdzFVu-g"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/17/article37977240-1797506154-5062-1797506820.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=nw4kLfDSefwAN2NdzFVu-g"
     },
     {
       "id": "https://vnexpress.net/cuoc-giang-co-tren-ban-giay-5154695.html",
@@ -4000,7 +4844,7 @@
         "BaoHiem",
         "ChinhSachMoi"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/17/chmcng-1797478665-6901-1797478965.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=IWQ2N7ASJ1Zmq-kPAo4ODw"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/17/chmcng-1797478665-6901-1797478965.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=IWQ2N7ASJ1Zmq-kPAo4ODw"
     },
     {
       "id": "https://thanhnien.vn/bat-khan-cap-ba-chu-khach-san-chua-mai-dam-o-tphcm-18526121722530074.htm",
@@ -4140,7 +4984,7 @@
         "CongNghe",
         "ChinhSachMoi"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/17/2aobork7psrxfwwkrlvjn9y1nr3tbz-3501-9952-1797501374.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=c4fkbaM0PhIGXz2kRH5M3Q"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/17/2aobork7psrxfwwkrlvjn9y1nr3tbz-3501-9952-1797501374.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=c4fkbaM0PhIGXz2kRH5M3Q"
     },
     {
       "id": "https://thanhnien.vn/cong-ty-trung-quoc-gay-soc-voi-pin-xe-dien-sac-day-chi-trong-36-giay-185261217160939836.htm",
@@ -4180,7 +5024,7 @@
         "DatDai",
         "ChinhSachMoi"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/17/20261216161835-1797498869-8540-1797499010.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=dn_SmDnQ6g5jPUZJZPb1zQ"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/17/20261216161835-1797498869-8540-1797499010.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=dn_SmDnQ6g5jPUZJZPb1zQ"
     },
     {
       "id": "https://vnexpress.net/dao-dien-le-minh-duoc-tra-tu-do-ngay-tai-toa-5157301.html",
@@ -4193,7 +5037,7 @@
       "tags": [
         "ChinhSachMoi"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/17/2aobork6qecpriy4pxgoeseetmsgti-2745-4874-1797500866.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=wtCMwW6va1UMEpmLxHVJKw"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/17/2aobork6qecpriy4pxgoeseetmsgti-2745-4874-1797500866.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=wtCMwW6va1UMEpmLxHVJKw"
     },
     {
       "id": "https://thanhnien.vn/toa-chua-tuyen-an-shark-thuy-tiep-tuc-lam-ro-tien-da-di-dau-185261217154308117.htm",
@@ -4219,7 +5063,7 @@
       "tags": [
         "ChinhSachMoi"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/17/179749736634021486803112921729-5135-1650-1797497724.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=YQTyDGn39WJwdQFGNlvGng"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/17/179749736634021486803112921729-5135-1650-1797497724.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=YQTyDGn39WJwdQFGNlvGng"
     },
     {
       "id": "https://thanhnien.vn/thiet-lap-tren-windows-11-co-the-khien-tai-nghe-bluetooth-nghe-do-hon-185261217111956416.htm",
@@ -4245,7 +5089,7 @@
       "tags": [
         "ChinhSachMoi"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/17/duong-thanh-cuong-1797495741-9991-1797496100.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=cuDZfLQzrnDIn5L1X-Naaw"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/17/duong-thanh-cuong-1797495741-9991-1797496100.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=cuDZfLQzrnDIn5L1X-Naaw"
     },
     {
       "id": "https://vnexpress.net/toa-chua-tuyen-an-tiep-tuc-truy-hoi-shark-thuy-hon-8-400-ty-dong-da-di-dau-5157245.html",
@@ -4258,7 +5102,7 @@
       "tags": [
         "ChinhSachMoi"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/17/wm1-wm1-37d4875478c8f896a1d9-17974-4549-3440-1797494479.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=rgFpO7n5EV_b9QiwD85ZGQ"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/17/wm1-wm1-37d4875478c8f896a1d9-17974-4549-3440-1797494479.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=rgFpO7n5EV_b9QiwD85ZGQ"
     },
     {
       "id": "https://thanhnien.vn/ram-ddr5-giam-gia-gan-40-con-sot-bo-nho-dang-dan-ha-nhiet-185261217143106921.htm",
@@ -4308,7 +5152,7 @@
       "tags": [
         "ChinhSachMoi"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/17/z8608287669875e1871bd6628c7105-7525-8457-1797492066.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=aRu9kQLclEPHmqQ864LdNg"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/17/z8608287669875e1871bd6628c7105-7525-8457-1797492066.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=aRu9kQLclEPHmqQ864LdNg"
     },
     {
       "id": "https://thanhnien.vn/ba-thach-thuc-co-the-khien-galaxy-s27-ultra-mat-suc-hut-185261217125429843.htm",
@@ -4359,7 +5203,7 @@
       "tags": [
         "ChinhSachMoi"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/17/116-1797486568-4739-1797486645.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=xfpYKV3KcL5qX9BpYfnpaw"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/17/116-1797486568-4739-1797486645.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=xfpYKV3KcL5qX9BpYfnpaw"
     },
     {
       "id": "https://thanhnien.vn/cong-an-gia-lai-truy-bat-bi-can-no-sung-giet-nguoi-roi-tron-vao-rung-185261217111331249.htm",
@@ -4387,7 +5231,7 @@
         "LuatMoi",
         "ChinhSachMoi"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/17/2aobork4a3dclktpf1bumfdgp2yzb9-4562-3470-1797486570.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=ZzWPE724svSuv5Cz6fbZUw"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/17/2aobork4a3dclktpf1bumfdgp2yzb9-4562-3470-1797486570.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=ZzWPE724svSuv5Cz6fbZUw"
     },
     {
       "id": "https://vnexpress.net/nguoi-mau-du-tinh-sugar-daddy-de-vao-nha-trom-tai-san-5157164.html",
@@ -4400,7 +5244,7 @@
       "tags": [
         "ChinhSachMoi"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/17/httpsaffmedia-zenfs-1797481552-8972-1797481756.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=GpreJr0_dmeGaeYibHaRCw"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/17/httpsaffmedia-zenfs-1797481552-8972-1797481756.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=GpreJr0_dmeGaeYibHaRCw"
     },
     {
       "id": "https://thanhnien.vn/cong-an-tphcm-triet-pha-duong-day-mua-ban-trai-phep-hoa-don-hon-665-ti-dong-18526121712061339.htm",
@@ -4426,7 +5270,7 @@
       "tags": [
         "ChinhSachMoi"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/17/caovanvinh-1797484333-9104-1797484593.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=zBQ1IrlDPfZORpdkZh5B4Q"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/17/caovanvinh-1797484333-9104-1797484593.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=zBQ1IrlDPfZORpdkZh5B4Q"
     },
     {
       "id": "https://vnexpress.net/duoc-canh-sat-dua-di-tiem-phong-dai-bi-can-mo-cua-xe-bo-tron-5157172.html",
@@ -4439,7 +5283,7 @@
       "tags": [
         "ChinhSachMoi"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/17/58aa9be5655de503bc4c-179748413-3314-7499-1797484170.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Z-h_lMU3Cm-oo8q2s-z15A"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/17/58aa9be5655de503bc4c-179748413-3314-7499-1797484170.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Z-h_lMU3Cm-oo8q2s-z15A"
     },
     {
       "id": "https://thanhnien.vn/bat-dung-bau-o-phu-quoc-lam-gia-giay-to-va-lua-dao-chiem-doat-tai-san-185261217101004311.htm",
@@ -4481,7 +5325,7 @@
         "DatDai",
         "ChinhSachMoi"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/17/d1-1797475870-2678-1797475888.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=JisPJY6XPdgc9Wvzqf69tQ"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/17/d1-1797475870-2678-1797475888.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=JisPJY6XPdgc9Wvzqf69tQ"
     },
     {
       "id": "https://thanhnien.vn/can-than-khi-su-dung-tinh-nang-ghi-am-cuoc-goi-tren-dien-thoai-samsung-galaxy-185261217095748578.htm",
@@ -4507,7 +5351,7 @@
       "tags": [
         "ChinhSachMoi"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/17/1-1797475795-4817-1797475806.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=crp04Dy5GjASdeRKdiQQpA"
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/17/1-1797475795-4817-1797475806.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=crp04Dy5GjASdeRKdiQQpA"
     },
     {
       "id": "https://thanhnien.vn/nvidia-bat-ngo-dung-ban-nhieu-chip-sang-trung-quoc-185261217060823884.htm",
@@ -5839,6 +6683,119 @@
         "ChinhSachMoi"
       ],
       "image": "https://bcp.cdnchinhphu.vn/334894974524682240/2026/12/21/vnf-can-can-can-bang-thanh-toan-la-gi-1797841962187949603396-25-0-405-608-crop-17978422530621552414306.jpg"
+    },
+    {
+      "id": "https://baochinhphu.vn/cham-dut-hieu-luc-quyet-dinh-so-84-qd-ttg-phe-duyet-ke-hoach-phat-trien-do-thi-tang-truong-xanh-viet-nam-102261222094155289.htm",
+      "title": "Chấm dứt hiệu lực Quyết định số 84/QĐ-TTg phê duyệt Kế hoạch phát triển đô thị tăng trưởng xanh Việt Nam",
+      "summary": "(Chinhphu.vn) - Phó Thủ tướng Thường trực Phạm Gia Túc ký Quyết định số 2492/QĐ-TTg ngày 18/12/2026 chấm dứt hiệu lực thi hành của Quyết định số 84/QĐ-TTg ngày 19/01/2018 của Thủ tướng Chính phủ phê duyệt Kế hoạch phát triển đô thị tăng trưởng xanh Việt Nam đến năm 2030.",
+      "link": "https://baochinhphu.vn/cham-dut-hieu-luc-quyet-dinh-so-84-qd-ttg-phe-duyet-ke-hoach-phat-trien-do-thi-tang-truong-xanh-viet-nam-102261222094155289.htm",
+      "source": "Báo Điện tử Chính phủ",
+      "publishedAt": null,
+      "category": "law",
+      "tags": [
+        "ChinhSachMoi"
+      ],
+      "image": "https://bcp.cdnchinhphu.vn/334894974524682240/2026/12/22/dothixanh-17979069163122094774752-0-0-437-700-crop-17979070346852050455284.jpg"
+    },
+    {
+      "id": "https://baochinhphu.vn/thu-tuong-du-hoi-nghi-trien-khai-nhiem-vu-nam-2027-nganh-noi-vu-102261222082152654.htm",
+      "title": "Thủ tướng dự Hội nghị triển khai nhiệm vụ năm 2027 ngành Nội vụ",
+      "summary": "(Chinhphu.vn) - Theo thông cáo báo chí của Văn phòng Chính phủ, ngày 21/12, tại Hà Nội, Thủ tướng Chính phủ Lê Minh Hưng dự và phát biểu tại Hội nghị tổng kết công tác năm 2026 và triển khai nhiệm vụ công tác năm 2027 của ngành Nội vụ.",
+      "link": "https://baochinhphu.vn/thu-tuong-du-hoi-nghi-trien-khai-nhiem-vu-nam-2027-nganh-noi-vu-102261222082152654.htm",
+      "source": "Báo Điện tử Chính phủ",
+      "publishedAt": null,
+      "category": "law",
+      "tags": [
+        "CongNghe",
+        "ChinhSachMoi"
+      ],
+      "image": "https://bcp.cdnchinhphu.vn/334894974524682240/2026/12/22/edit-img9574-17978290868821971305020-1797902474498957437239-0-0-486-777-crop-1797902486673585395446.png"
+    },
+    {
+      "id": "https://baochinhphu.vn/thu-tuong-du-hoi-nghi-trien-khai-nhiem-vu-nam-2027-nganh-cong-thuong-102261222082642662.htm",
+      "title": "Thủ tướng dự Hội nghị triển khai nhiệm vụ năm 2027 ngành Công Thương",
+      "summary": "(Chinhphu.vn) - Văn phòng Chính phủ vừa có thông cáo báo chí: Thủ tướng dự Hội nghị triển khai nhiệm vụ năm 2027 ngành Công Thương.",
+      "link": "https://baochinhphu.vn/thu-tuong-du-hoi-nghi-trien-khai-nhiem-vu-nam-2027-nganh-cong-thuong-102261222082642662.htm",
+      "source": "Báo Điện tử Chính phủ",
+      "publishedAt": null,
+      "category": "law",
+      "tags": [
+        "CongNghe",
+        "ChinhSachMoi"
+      ],
+      "image": "https://bcp.cdnchinhphu.vn/334894974524682240/2026/12/22/base64-1797852790991354670160-17979027488271793312694-30-0-516-777-crop-1797902778557962986462.png"
+    },
+    {
+      "id": "https://baochinhphu.vn/tham-quyen-thanh-lap-phong-chuyen-mon-cap-xa-102261217114133584.htm",
+      "title": "Thẩm quyền thành lập phòng chuyên môn cấp xã",
+      "summary": "(Chinhphu.vn) - Theo quy định, việc thành lập các phòng chuyên môn do chính quyền địa phương cấp xã quyết định. Trường hợp các đơn vị hành chính cấp xã không thành lập phòng chuyên môn thì bố trí các công chức chuyên môn để tham mưu, giúp Ủy ban nhân dân cấp xã quản lý nhà nước đối với ngành, lĩnh vực theo quy định.",
+      "link": "https://baochinhphu.vn/tham-quyen-thanh-lap-phong-chuyen-mon-cap-xa-102261217114133584.htm",
+      "source": "Báo Điện tử Chính phủ",
+      "publishedAt": null,
+      "category": "law",
+      "tags": [
+        "ChinhSachMoi"
+      ],
+      "image": "https://bcp.cdnchinhphu.vn/334894974524682240/2026/12/17/chinhquyencapxa-1797482405258606479639-0-28-345-580-crop-17974824107931463084319.png"
+    },
+    {
+      "id": "https://baochinhphu.vn/nhan-dat-o-thay-tien-boi-thuong-dat-nong-nghiep-co-duoc-ho-tro-chuyen-doi-nghe-102261221170159504.htm",
+      "title": "Nhận đất ở thay tiền bồi thường đất nông nghiệp, có được hỗ trợ chuyển đổi nghề?",
+      "summary": "(Chinhphu.vn) - Gia đình ông Hoàng Văn Vỹ (Nghệ An) có 3 thửa đất nông nghiệp (LUC) với tổng diện tích thu hồi là 3.175,1 m2, tỷ lệ thu hồi là 85,5984%.",
+      "link": "https://baochinhphu.vn/nhan-dat-o-thay-tien-boi-thuong-dat-nong-nghiep-co-duoc-ho-tro-chuyen-doi-nghe-102261221170159504.htm",
+      "source": "Báo Điện tử Chính phủ",
+      "publishedAt": null,
+      "category": "society",
+      "tags": [],
+      "image": "https://bcp.cdnchinhphu.vn/334894974524682240/2026/12/21/hoangvanvy-17978472100031962344206-0-0-437-700-crop-1797847212712853190974.jpg"
+    },
+    {
+      "id": "https://baochinhphu.vn/greenvet-viet-nam-sau-25-nam-mo-rong-nang-luc-san-xuat-lam-chu-cong-nghe-vuon-tam-trong-giai-doan-moi-102261222075116568.htm",
+      "title": "Greenvet Việt Nam sau 25 năm: Mở rộng năng lực sản xuất, làm chủ công nghệ, vươn tầm trong giai đoạn mới",
+      "summary": "(Chinhphu.vn) - Sau 25 năm hoạt động trong lĩnh vực thú y, Greenvet Việt Nam đang bước vào giai đoạn phát triển mới với việc mở rộng năng lực sản xuất, đầu tư công nghệ, củng cố hệ sinh thái và đổi mới nhận diện thương hiệu. Dấu mốc này thể hiện rõ qua việc ra mắt Nhà máy Medion Animal Health tại Hưng Yên – tổ hợp sản xuất vaccine và thuốc thú y có diện tích hơn 21.450 m².",
+      "link": "https://baochinhphu.vn/greenvet-viet-nam-sau-25-nam-mo-rong-nang-luc-san-xuat-lam-chu-cong-nghe-vuon-tam-trong-giai-doan-moi-102261222075116568.htm",
+      "source": "Báo Điện tử Chính phủ",
+      "publishedAt": null,
+      "category": "society",
+      "tags": [
+        "CongNghe"
+      ],
+      "image": "https://bcp.cdnchinhphu.vn/334894974524682240/2026/12/22/7-17979004685021181696157-0-0-941-1506-crop-17979004971722024737716.jpg"
+    },
+    {
+      "id": "https://baochinhphu.vn/lap-quy-hoach-tong-mat-bang-co-bat-buoc-lay-y-kien-so-nganh-102261221164644993.htm",
+      "title": "Lập quy hoạch tổng mặt bằng có bắt buộc lấy ý kiến sở, ngành?",
+      "summary": "(Chinhphu.vn) - Cơ quan có thẩm quyền chấp thuận tổng mặt bằng thực hiện lấy ý kiến các cơ quan, tổ chức, cá nhân có liên quan về hồ sơ quy hoạch tổng mặt bằng, nếu thấy cần thiết, trong quá trình xem xét để ban hành văn bản chấp thuận quy hoạch tổng mặt bằng.",
+      "link": "https://baochinhphu.vn/lap-quy-hoach-tong-mat-bang-co-bat-buoc-lay-y-kien-so-nganh-102261221164644993.htm",
+      "source": "Báo Điện tử Chính phủ",
+      "publishedAt": null,
+      "category": "society",
+      "tags": [],
+      "image": "https://bcp.cdnchinhphu.vn/334894974524682240/2026/12/21/tuanhai-17978463162191754381628-0-122-1080-1850-crop-17978463203882064971995.jpg"
+    },
+    {
+      "id": "https://baochinhphu.vn/nam-2026-nam-dac-biet-cua-quan-he-viet-nga-102261221224503084.htm",
+      "title": "Năm 2026 - năm đặc biệt của quan hệ Việt-Nga",
+      "summary": "Chinhphu.vn - Năm 2026 là một năm đặc biệt sôi động của quan hệ Đối tác chiến lược toàn diện Việt Nam - LB Nga, nổi bật là hai nước đã ký kết hàng loạt văn kiện hợp tác quan trọng và thống nhất lộ trình cụ thể hiện thực hóa các dự án kinh tế, nhân văn quy mô lớn.",
+      "link": "https://baochinhphu.vn/nam-2026-nam-dac-biet-cua-quan-he-viet-nga-102261221224503084.htm",
+      "source": "Báo Điện tử Chính phủ",
+      "publishedAt": null,
+      "category": "society",
+      "tags": [
+        "CongNghe"
+      ],
+      "image": "https://bcp.cdnchinhphu.vn/334894974524682240/2026/12/21/3untitled-17889955834801025376820-1797867290418468768088-0-0-513-820-crop-17978677272791821296787.png"
+    },
+    {
+      "id": "https://baochinhphu.vn/phat-huy-truyen-thong-giu-nuoc-trong-xay-dung-quan-doi-nhan-dan-tinh-nhue-hien-dai-102261221155521712.htm",
+      "title": "Phát huy truyền thống giữ nước trong xây dựng Quân đội nhân dân tinh nhuệ, hiện đại",
+      "summary": "(Chinhphu.vn) - 80 năm sau ngày Toàn quốc kháng chiến, ý chí bảo vệ độc lập, chủ quyền, sức mạnh đại đoàn kết toàn dân tộc và tinh thần tự lực, tự cường vẫn vẹn nguyên giá trị. Những truyền thống và bài học lịch sử đó tiếp tục là nền tảng quan trọng trong sự nghiệp xây dựng Quân đội nhân dân cách mạng, chính quy, tinh nhuệ, hiện đại, bảo vệ vững chắc Tổ quốc Việt Nam xã hội chủ nghĩa.",
+      "link": "https://baochinhphu.vn/phat-huy-truyen-thong-giu-nuoc-trong-xay-dung-quan-doi-nhan-dan-tinh-nhue-hien-dai-102261221155521712.htm",
+      "source": "Báo Điện tử Chính phủ",
+      "publishedAt": null,
+      "category": "society",
+      "tags": [],
+      "image": "https://bcp.cdnchinhphu.vn/334894974524682240/2026/12/21/3-17978429119902145721634-138-0-1388-2000-crop-179784313534182546417.jpg"
     }
   ],
   "sourcesChecked": 11,
