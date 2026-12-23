@@ -1,6 +1,295 @@
 {
-  "updatedAt": "2026-12-22T17:49:17.977948+00:00",
+  "updatedAt": "2026-12-23T02:58:52.562407+00:00",
   "items": [
+    {
+      "id": "https://bnews.vn/thuc-day-hop-tac-viet-nam-ao-trong-linh-vuc-cong-nghe-va-doi-moi-sang-tao/468292.html",
+      "title": "Thúc đẩy hợp tác Việt Nam - Áo trong lĩnh vực công nghệ và đổi mới sáng tạo",
+      "summary": "Đại sứ Việt Nam tại Áo Vũ Lê Thái Hoàng đã tiếp ông Sebastian Kurz, cựu Thủ tướng Cộng hòa Áo, Chủ tịch sáng lập Tập đoàn Dream chuyên về an ninh mạng và giải pháp trí tuệ nhân tạo (AI).",
+      "link": "https://bnews.vn/thuc-day-hop-tac-viet-nam-ao-trong-linh-vuc-cong-nghe-va-doi-moi-sang-tao/468292.html",
+      "source": "Bnews – Kinh tế Việt Nam",
+      "publishedAt": "2026-12-23T02:52:03+00:00",
+      "category": "economy",
+      "tags": [
+        "CongNghe"
+      ],
+      "image": null
+    },
+    {
+      "id": "https://thanhnien.vn/vu-huy-ket-qua-dau-gia-21-lo-dat-nguoi-trung-11-lo-bi-cam-dau-gia-5-nam-185261223091949303.htm",
+      "title": "Vụ hủy kết quả đấu giá 21 lô đất: Người trúng 11 lô bị cấm đấu giá 5 năm",
+      "summary": "Trúng đấu giá 11 lô đất tại tổ dân phố Hòa Trung (phường Tiên Sơn, Ninh Bình) nhưng không nộp tiền, ông Hoàng Văn Toàn bị cấm tham gia hoạt động đấu giá quyền sử dụng đất trong thời gian 5 năm.",
+      "link": "https://thanhnien.vn/vu-huy-ket-qua-dau-gia-21-lo-dat-nguoi-trung-11-lo-bi-cam-dau-gia-5-nam-185261223091949303.htm",
+      "source": "Thanh Niên – Thời sự",
+      "publishedAt": "2026-12-23T02:52:00+00:00",
+      "category": "society",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "https://thanhnien.vn/di-doi-lang-ca-be-dong-nai-dan-duoc-uu-tien-mua-nha-o-xa-hoi-185261223080812281.htm",
+      "title": "Di dời làng cá bè Đồng Nai, dân được ưu tiên mua nhà ở xã hội",
+      "summary": "Những hộ dân ở làng cá bè tại trung tâm thành phố Đồng Nai bị giải tỏa, nếu không có nhà trên bờ sẽ được ưu tiên mua nhà ở xã hội, đồng thời được hỗ trợ tiếp cận nguồn vốn vay ưu đãi của ngân hàng.",
+      "link": "https://thanhnien.vn/di-doi-lang-ca-be-dong-nai-dan-duoc-uu-tien-mua-nha-o-xa-hoi-185261223080812281.htm",
+      "source": "Thanh Niên – Thời sự",
+      "publishedAt": "2026-12-23T02:37:00+00:00",
+      "category": "society",
+      "tags": [
+        "DatDai",
+        "CongNghe"
+      ],
+      "image": null
+    },
+    {
+      "id": "https://thanhnien.vn/quyen-nao-tren-android-co-the-doc-ca-thong-bao-ngan-hang-cua-ban-185261222134235902.htm",
+      "title": "Quyền nào trên Android có thể đọc cả thông báo ngân hàng của bạn?",
+      "summary": "Dù không mở tài khoản ngân hàng hay hộp thư, quyền nằm ngoài trình quản lý thông thường này vẫn có thể lộ nhiều thông tin riêng tư.",
+      "link": "https://thanhnien.vn/quyen-nao-tren-android-co-the-doc-ca-thong-bao-ngan-hang-cua-ban-185261222134235902.htm",
+      "source": "Thanh Niên – Công nghệ",
+      "publishedAt": "2026-12-23T02:34:00+00:00",
+      "category": "technology",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "https://thanhnien.vn/vu-tien-thuong-chien-si-thi-dua-co-so-co-noi-chi-thuong-300000-dong-185261222223715809.htm",
+      "title": "Vụ tiền thưởng Chiến sĩ thi đua cơ sở: Có nơi chỉ thưởng 300.000 đồng",
+      "summary": "Theo quy định mức tiền thưởng cho người đạt danh hiệu Chiến sĩ thi đua cơ sở là 1 lần lương cơ sở (lương cơ sở hiện tại là 2.530.000 đồng), nhưng nhiều địa phương ở tỉnh Thanh Hóa chỉ trả 759.000 đồng, thậm chí có nơi chỉ thưởng 300.000 đồng/người.",
+      "link": "https://thanhnien.vn/vu-tien-thuong-chien-si-thi-dua-co-so-co-noi-chi-thuong-300000-dong-185261222223715809.htm",
+      "source": "Thanh Niên – Thời sự",
+      "publishedAt": "2026-12-23T02:24:00+00:00",
+      "category": "society",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "https://thanhnien.vn/ba-pham-khanh-phong-lan-lam-pho-giam-doc-so-y-te-tphcm-185261223091447094.htm",
+      "title": "Bà Phạm Khánh Phong Lan làm Phó giám đốc Sở Y tế TP.HCM",
+      "summary": "Bà Phạm Khánh Phong Lan, 56 tuổi, Giám đốc Sở An toàn thực phẩm được bổ nhiệm làm Phó giám đốc Sở Y tế TP.HCM cho đến tuổi nghỉ hưu.",
+      "link": "https://thanhnien.vn/ba-pham-khanh-phong-lan-lam-pho-giam-doc-so-y-te-tphcm-185261223091447094.htm",
+      "source": "Thanh Niên – Thời sự",
+      "publishedAt": "2026-12-23T02:21:00+00:00",
+      "category": "society",
+      "tags": [
+        "YTe"
+      ],
+      "image": null
+    },
+    {
+      "id": "https://thanhnien.vn/dien-thoai-samsung-galaxy-bat-ngo-phat-nhac-du-khong-mo-ung-dung-185261222230419226.htm",
+      "title": "Điện thoại Samsung Galaxy bất ngờ phát nhạc dù không mở ứng dụng",
+      "summary": "Một số điện thoại Samsung Galaxy bất ngờ phát nhạc hoặc âm thanh lạ dù không mở ứng dụng, khiến người dùng khó chịu.",
+      "link": "https://thanhnien.vn/dien-thoai-samsung-galaxy-bat-ngo-phat-nhac-du-khong-mo-ung-dung-185261222230419226.htm",
+      "source": "Thanh Niên – Công nghệ",
+      "publishedAt": "2026-12-23T02:00:00+00:00",
+      "category": "technology",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "https://vnexpress.net/cuu-pho-chu-tich-phuong-o-tp-hcm-bi-bat-5159134.html",
+      "title": "Cựu Phó chủ tịch phường ở TP HCM bị bắt",
+      "summary": "Ông Lê Minh Tuấn Anh, cựu Phó chủ tịch UBND phường Xuân Hòa, bị cáo buộc liên quan khoản tiền hối lộ 122 tỷ đồng và 500.000 USD để giải quyết hồ sơ đất đai.",
+      "link": "https://vnexpress.net/cuu-pho-chu-tich-phuong-o-tp-hcm-bi-bat-5159134.html",
+      "source": "VnExpress – Pháp luật",
+      "publishedAt": "2026-12-23T01:55:14+00:00",
+      "category": "law",
+      "tags": [
+        "DatDai",
+        "CongNghe",
+        "ChinhSachMoi"
+      ],
+      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/23/tutraisangtuananhminhtuandung-9734-5521-1797990608.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=3DgoFzTya24bhiLP0CMWVg"
+    },
+    {
+      "id": "https://thanhnien.vn/sat-lo-tuyen-kenh-thuy-dien-song-lien-1-khac-phuc-nhu-the-nao-185261223071103675.htm",
+      "title": "Sạt lở tuyến kênh thủy điện Sông Liên 1: Khắc phục như thế nào?",
+      "summary": "Chủ đầu tư đang triển khai gia cố cầu dân sinh, mái taluy tuyến kênh dẫn nước thủy điện Sông Liên 1, đoạn qua xã Ba Động (Quảng Ngãi).",
+      "link": "https://thanhnien.vn/sat-lo-tuyen-kenh-thuy-dien-song-lien-1-khac-phuc-nhu-the-nao-185261223071103675.htm",
+      "source": "Thanh Niên – Thời sự",
+      "publishedAt": "2026-12-23T01:50:00+00:00",
+      "category": "society",
+      "tags": [
+        "CongNghe"
+      ],
+      "image": null
+    },
+    {
+      "id": "https://thanhnien.vn/cong-an-tphcm-bat-cuu-pho-chu-tich-ubnd-phuong-xuan-hoa-vi-nhan-hoi-lo-185261223083341347.htm",
+      "title": "Công an TP.HCM bắt cựu Phó chủ tịch UBND phường Xuân Hòa vì nhận hối lộ",
+      "summary": "Để làm nhanh hồ sơ cấp giấy chứng nhận quyền sử dụng đất trái quy định, Trần Thị Dung đã móc nối, đưa hối lộ hơn 122 tỉ đồng và 500.000 USD cho cựu Phó chủ tịch UBND phường Xuân Hòa (TP.HCM) cùng đồng phạm.",
+      "link": "https://thanhnien.vn/cong-an-tphcm-bat-cuu-pho-chu-tich-ubnd-phuong-xuan-hoa-vi-nhan-hoi-lo-185261223083341347.htm",
+      "source": "Thanh Niên – Thời sự",
+      "publishedAt": "2026-12-23T01:45:00+00:00",
+      "category": "society",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "https://thanhnien.vn/ong-le-huynh-minh-tu-lam-chanh-van-phong-ubnd-tphcm-185261222172204425.htm",
+      "title": "Ông Lê Huỳnh Minh Tú làm Chánh văn phòng UBND TP.HCM",
+      "summary": "Ông Lê Huỳnh Minh Tú, 45 tuổi, Phó giám đốc Sở Công thương được bổ nhiệm làm Chánh văn phòng UBND TP.HCM.",
+      "link": "https://thanhnien.vn/ong-le-huynh-minh-tu-lam-chanh-van-phong-ubnd-tphcm-185261222172204425.htm",
+      "source": "Thanh Niên – Thời sự",
+      "publishedAt": "2026-12-23T01:28:00+00:00",
+      "category": "society",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "https://thanhnien.vn/ong-duong-hong-thang-lam-giam-doc-so-cong-thuong-tphcm-185261222171623708.htm",
+      "title": "Ông Dương Hồng Thắng làm Giám đốc Sở Công thương TP.HCM",
+      "summary": "Ông Dương Hồng Thắng, 48 tuổi, Chánh văn phòng UBND TP.HCM được điều động, bổ nhiệm giữ chức Giám đốc Sở Công thương TP.HCM.",
+      "link": "https://thanhnien.vn/ong-duong-hong-thang-lam-giam-doc-so-cong-thuong-tphcm-185261222171623708.htm",
+      "source": "Thanh Niên – Thời sự",
+      "publishedAt": "2026-12-23T01:21:00+00:00",
+      "category": "society",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "https://thanhnien.vn/ong-bui-ta-hoang-vu-lam-giam-doc-so-van-hoa-the-thao-va-du-lich-tphcm-185261222173533184.htm",
+      "title": "Ông Bùi Tá Hoàng Vũ làm Giám đốc Sở Văn hóa - Thể thao và Du lịch TP.HCM",
+      "summary": "Ông Bùi Tá Hoàng Vũ, 52 tuổi, Giám đốc Sở Công thương được điều động, bổ nhiệm giữ chức Giám đốc Sở Văn hóa - Thể thao và Du lịch TP.HCM.",
+      "link": "https://thanhnien.vn/ong-bui-ta-hoang-vu-lam-giam-doc-so-van-hoa-the-thao-va-du-lich-tphcm-185261222173533184.htm",
+      "source": "Thanh Niên – Thời sự",
+      "publishedAt": "2026-12-23T01:12:00+00:00",
+      "category": "society",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "https://thanhnien.vn/phuong-thanh-my-tay-du-kien-boi-thuong-cao-nhat-gan-281-trieu-m-lam-metro-so-2-tphcm-185261223000821196.htm",
+      "title": "Phường Thạnh Mỹ Tây dự kiến bồi thường cao nhất gần 281 triệu/m² làm metro số 2 TP.HCM",
+      "summary": "Giá đất bồi thường làm metro số 2 (thành phố Thủ Dầu Một - TP.HCM) tại phường Thạnh Mỹ Tây, dự kiến cao nhất gần 281 triệu đồng/m². Có 163 trường hợp bị ảnh hưởng.",
+      "link": "https://thanhnien.vn/phuong-thanh-my-tay-du-kien-boi-thuong-cao-nhat-gan-281-trieu-m-lam-metro-so-2-tphcm-185261223000821196.htm",
+      "source": "Thanh Niên – Thời sự",
+      "publishedAt": "2026-12-23T01:10:00+00:00",
+      "category": "society",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "https://thanhnien.vn/cong-an-tphcm-tiep-nhan-26-cong-dan-viet-nam-bi-my-truc-xuat-185261223004159177.htm",
+      "title": "Công an TP.HCM tiếp nhận 26 công dân Việt Nam bị Mỹ trục xuất",
+      "summary": "Ngày 23.12, Phòng Quản lý xuất nhập cảnh Công an TP.HCM cho biết đã phối hợp các đơn vị chức năng tiếp nhận 26 công dân Việt Nam bị Mỹ trục xuất, đồng thời triển khai các biện pháp hỗ trợ tái hòa nhập cộng đồng.",
+      "link": "https://thanhnien.vn/cong-an-tphcm-tiep-nhan-26-cong-dan-viet-nam-bi-my-truc-xuat-185261223004159177.htm",
+      "source": "Thanh Niên – Thời sự",
+      "publishedAt": "2026-12-23T01:03:00+00:00",
+      "category": "society",
+      "tags": [
+        "CongNghe"
+      ],
+      "image": null
+    },
+    {
+      "id": "https://vnexpress.net/26-nguoi-duoc-tiep-nhan-o-tp-hcm-sau-khi-bi-my-truc-xuat-5159081.html",
+      "title": "26 người được tiếp nhận ở TP HCM sau khi bị Mỹ trục xuất",
+      "summary": "26 người bị Mỹ trục xuất đã được Công an TP HCM tiếp nhận, hỗ trợ liên hệ thân nhân, làm giấy tờ và bố trí nơi ở đối với trường hợp khó khăn.",
+      "link": "https://vnexpress.net/26-nguoi-duoc-tiep-nhan-o-tp-hcm-sau-khi-bi-my-truc-xuat-5159081.html",
+      "source": "VnExpress – Pháp luật",
+      "publishedAt": "2026-12-23T00:53:30+00:00",
+      "category": "law",
+      "tags": [
+        "ChinhSachMoi"
+      ],
+      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/23/1797958922499-e537873f8b66f00b-5273-7064-1797987184.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=PbdrBKayE5SsEHKnHg-qPA"
+    },
+    {
+      "id": "https://thanhnien.vn/danh-sach-ban-chap-hanh-hoi-nha-bao-viet-nam-khoa-xii-185261223072318441.htm",
+      "title": "Danh sách Ban Chấp hành Hội Nhà báo Việt Nam khóa XII",
+      "summary": "Tại phiên thứ nhất Đại hội đại biểu toàn quốc Hội Nhà báo Việt Nam lần thứ XII, nhiệm kỳ 2026 - 2031, diễn ra ngày 22.12, các đại biểu đã bầu Ban Chấp hành Hội Nhà báo Việt Nam khóa XII.",
+      "link": "https://thanhnien.vn/danh-sach-ban-chap-hanh-hoi-nha-bao-viet-nam-khoa-xii-185261223072318441.htm",
+      "source": "Thanh Niên – Thời sự",
+      "publishedAt": "2026-12-23T00:51:00+00:00",
+      "category": "law",
+      "tags": [
+        "ChinhSachMoi"
+      ],
+      "image": null
+    },
+    {
+      "id": "https://thanhnien.vn/nvidia-bi-sp-ha-xep-hang-tin-nhiem-do-that-bai-trong-quan-tri-185261223043002075.htm",
+      "title": "Nvidia bị S&P hạ xếp hạng tín nhiệm do thất bại trong quản trị",
+      "summary": "Sau bê bối ngoại tình của CEO Jensen Huang và các vấn đề trong điều hành, công ty chip Nvidia vừa bị S&P Global Ratings hạ xếp hạng tín nhiệm đầu tư của Nvidia xuống 1 bậc.",
+      "link": "https://thanhnien.vn/nvidia-bi-sp-ha-xep-hang-tin-nhiem-do-that-bai-trong-quan-tri-185261223043002075.htm",
+      "source": "Thanh Niên – Công nghệ",
+      "publishedAt": "2026-12-23T00:48:00+00:00",
+      "category": "technology",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "https://thanhnien.vn/du-bao-thoi-tiet-3-ngay-toi-mien-bac-don-khong-khi-lanh-manh-gay-ret-dam-185261223064710384.htm",
+      "title": "Dự báo thời tiết 3 ngày tới: Miền Bắc đón không khí lạnh mạnh gây rét đậm",
+      "summary": "Dự báo thời tiết 3 ngày tới, miền Bắc sẽ đón không khí lạnh cường độ mạnh gây ra rét đậm, còn miền Trung sẽ có mưa giông.",
+      "link": "https://thanhnien.vn/du-bao-thoi-tiet-3-ngay-toi-mien-bac-don-khong-khi-lanh-manh-gay-ret-dam-185261223064710384.htm",
+      "source": "Thanh Niên – Thời sự",
+      "publishedAt": "2026-12-23T00:34:00+00:00",
+      "category": "society",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "https://thanhnien.vn/nhung-nha-tho-ky-la-o-guatemala-bao-dom-ngu-dinh-mai-chua-cha-dat-lech-185261221190057748.htm",
+      "title": "Nhà thờ kỳ lạ ở Guatemala: Báo đốm ngự đỉnh mái, Chúa cha đặt lệch",
+      "summary": "Nhà thờ San Andrés Xecul ở Guatemala có màu vàng rực với cặp báo đốm ngự đỉnh mái là nơi 'cộng sinh' kỳ lạ giữa Công giáo và tín ngưỡng Maya suốt hàng trăm năm.",
+      "link": "https://thanhnien.vn/nhung-nha-tho-ky-la-o-guatemala-bao-dom-ngu-dinh-mai-chua-cha-dat-lech-185261221190057748.htm",
+      "source": "Thanh Niên – Thời sự",
+      "publishedAt": "2026-12-23T00:17:00+00:00",
+      "category": "society",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "https://vnexpress.net/gs-nguyen-dinh-cu-muon-tang-muc-sinh-can-giam-ap-luc-nuoi-con-5158175.html",
+      "title": "GS Nguyễn Đình Cử: Muốn tăng mức sinh cần giảm áp lực nuôi con",
+      "summary": "Theo nguyên Viện trưởng Viện Dân số và các vấn đề xã hội, chính sách khuyến sinh cần đủ mạnh, lâu dài, giúp người trẻ giảm gánh nặng tài chính và có thêm thời gian chăm sóc con.",
+      "link": "https://vnexpress.net/gs-nguyen-dinh-cu-muon-tang-muc-sinh-can-giam-ap-luc-nuoi-con-5158175.html",
+      "source": "VnExpress – Thời sự",
+      "publishedAt": "2026-12-22T23:00:00+00:00",
+      "category": "law",
+      "tags": [
+        "ChinhSachMoi"
+      ],
+      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/21/img-1797853535-9393-1797854416.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=q5hprYw1nCU-fgzJCsuZew"
+    },
+    {
+      "id": "https://thanhnien.vn/xay-dung-nen-bao-chi-chuyen-nghiep-nhan-van-hien-dai-185261222205525536.htm",
+      "title": "Xây dựng nền báo chí chuyên nghiệp, nhân văn, hiện đại",
+      "summary": "Hôm nay (23.12), phiên chính thức Đại hội đại biểu toàn quốc Hội Nhà báo Việt Nam lần thứ XII, nhiệm kỳ 2026 - 2031 diễn ra tại Hội trường Bộ Quốc phòng (Hà Nội), với sự tham dự của 540 đại biểu chính thức và 100 đại biểu khách mời.",
+      "link": "https://thanhnien.vn/xay-dung-nen-bao-chi-chuyen-nghiep-nhan-van-hien-dai-185261222205525536.htm",
+      "source": "Thanh Niên – Thời sự",
+      "publishedAt": "2026-12-22T22:59:00+00:00",
+      "category": "law",
+      "tags": [
+        "ChinhSachMoi"
+      ],
+      "image": null
+    },
+    {
+      "id": "https://thanhnien.vn/tphcm-giai-bai-toan-nha-dat-cong-bo-trong-185261222204231101.htm",
+      "title": "TP.HCM giải bài toán nhà đất công bỏ trống",
+      "summary": "Để xử lý nhà đất công bỏ trống, sử dụng chưa hiệu quả, TP.HCM đang tính phương án khai thác, chuyển đổi công năng và phân cấp quản lý, ưu tiên làm trường học, công trình công cộng.",
+      "link": "https://thanhnien.vn/tphcm-giai-bai-toan-nha-dat-cong-bo-trong-185261222204231101.htm",
+      "source": "Thanh Niên – Thời sự",
+      "publishedAt": "2026-12-22T22:55:00+00:00",
+      "category": "society",
+      "tags": [
+        "CongNghe"
+      ],
+      "image": null
+    },
+    {
+      "id": "https://vnexpress.net/gs-tran-van-tho-viet-nam-co-the-tao-ky-tich-5157388.html",
+      "title": "GS Trần Văn Thọ: Việt Nam có thể tạo kỳ tích",
+      "summary": "GS Trần Văn Thọ nhìn thấy cơ hội để Việt Nam trở thành nước phát triển, thu nhập cao vào năm 2045 nếu khơi dậy được nội lực và chuyển hóa những quyết sách lớn thành động lực tăng trưởng.",
+      "link": "https://vnexpress.net/gs-tran-van-tho-viet-nam-co-the-tao-ky-tich-5157388.html",
+      "source": "VnExpress – Thời sự",
+      "publishedAt": "2026-12-22T22:00:00+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/22/ThumbGSTho5x3-1797951153-5051-1797953447.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=nDkk55MwMn1VIDiIjCf8RQ"
+    },
     {
       "id": "https://vnexpress.net/loi-cuoi-cua-nu-sinh-16-tuoi-vach-mat-co-ban-cuong-ghen-5159030.html",
       "title": "Lời cuối của nữ sinh 16 tuổi vạch mặt cô bạn cuồng ghen",
@@ -1100,10 +1389,12 @@
       "title": "Xét xử vụ nam sinh lớp 12 tử vong ở Đắk Lắk: Cựu cán bộ CSGT bị đề nghị 2 - 2,5 năm tù",
       "summary": "Tại phiên tòa sơ thẩm liên quan vụ nam sinh lớp 12 tử vong, Viện KSND khu vực 8 tỉnh Đắk Lắk đề nghị HĐXX tuyên phạt bị cáo Nguyễn Quang Hoàng (cựu cán bộ CSGT) từ 2 năm đến 2 năm 6 tháng tù.",
       "link": "https://thanhnien.vn/xet-xu-vu-nam-sinh-lop-12-tu-vong-o-dak-lak-cuu-can-bo-csgt-bi-de-nghi-2-25-nam-tu-185261222124619691.htm",
-      "source": "Thanh Niên – Thời sự",
+      "source": "Thanh Niên – Pháp luật",
       "publishedAt": "2026-12-22T06:24:00+00:00",
-      "category": "society",
-      "tags": [],
+      "category": "law",
+      "tags": [
+        "ChinhSachMoi"
+      ],
       "image": null
     },
     {
@@ -1667,10 +1958,12 @@
       "title": "13 người bị phạt hơn 400 triệu đồng vì vi phạm quy định xuất nhập cảnh, lưu trú",
       "summary": "Công an xã Cồn Tiên (Quảng Trị) vừa phối hợp xử phạt 13 người vi phạm quy định về thủ tục xuất nhập cảnh và thông báo lưu trú.",
       "link": "https://thanhnien.vn/13-nguoi-bi-phat-hon-400-trieu-dong-vi-vi-pham-quy-dinh-xuat-nhap-canh-luu-tru-185261222082403155.htm",
-      "source": "Thanh Niên – Thời sự",
+      "source": "Thanh Niên – Pháp luật",
       "publishedAt": "2026-12-22T02:33:00+00:00",
-      "category": "society",
-      "tags": [],
+      "category": "law",
+      "tags": [
+        "ChinhSachMoi"
+      ],
       "image": null
     },
     {
@@ -1678,10 +1971,12 @@
       "title": "Thực nghiệm hiện trường vụ giết người rồi hiếp dâm trên núi ở An Giang",
       "summary": "Sau khi sát hại một phụ nữ, bị can Chau Sem thực hiện hành vi hiếp dâm rồi che giấu thi thể nạn nhân. Công an tỉnh An Giang đã tổ chức thực nghiệm hiện trường nhằm phục vụ công tác truy tố, xét xử đúng người, đúng tội.",
       "link": "https://thanhnien.vn/thuc-nghiem-hien-truong-vu-giet-nguoi-roi-hiep-dam-tren-nui-o-an-giang-185261222082932186.htm",
-      "source": "Thanh Niên – Thời sự",
+      "source": "Thanh Niên – Pháp luật",
       "publishedAt": "2026-12-22T02:17:00+00:00",
-      "category": "society",
-      "tags": [],
+      "category": "law",
+      "tags": [
+        "ChinhSachMoi"
+      ],
       "image": null
     },
     {
@@ -9077,6 +9372,10 @@
     {
       "source": "Công báo Chính phủ – Số công báo mới",
       "error": "not well-formed (invalid token): line 108, column 92"
+    },
+    {
+      "source": "Báo Điện tử Chính phủ",
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
     }
   ],
   "archiveDays": null
