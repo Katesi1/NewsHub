@@ -1,6 +1,953 @@
 {
-  "updatedAt": "2027-01-02T02:58:21.382597+00:00",
+  "updatedAt": "2027-01-02T11:59:28.350742+00:00",
   "items": [
+    {
+      "id": "https://thanhnien.vn/dot-rac-khong-trong-coi-khien-lua-chay-lan-sang-do-dac-hang-xom-185270102171920517.htm",
+      "title": "Đốt rác không trông coi khiến lửa cháy lan sang đồ đạc hàng xóm",
+      "summary": "Ngày 2.1, lực lượng chức năng cho biết, Công an phường Trung Mỹ Tây (TP.HCM) đang xác minh, xử lý vụ người đàn ông đốt rác không trông coi khiến lửa cháy lan sang đồ của hàng xóm.",
+      "link": "https://thanhnien.vn/dot-rac-khong-trong-coi-khien-lua-chay-lan-sang-do-dac-hang-xom-185270102171920517.htm",
+      "source": "Thanh Niên – Thời sự",
+      "publishedAt": "2027-01-02T11:11:00+00:00",
+      "category": "society",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "https://vnexpress.net/dung-cu-nau-bep-da-hong-toi-muon-mua-cung-phai-duoc-vo-dong-y-5162785.html",
+      "title": "Dụng cụ nấu bếp đã hỏng, tôi muốn mua cũng phải được vợ đồng ý",
+      "summary": "Vợ bảo từ nay bất cứ thứ gì tôi muốn mua, dù giá trị lớn hay nhỏ, cũng phải được cô ấy đồng ý đã.",
+      "link": "https://vnexpress.net/dung-cu-nau-bep-da-hong-toi-muon-mua-cung-phai-duoc-vo-dong-y-5162785.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2027-01-02T11:00:00+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://vcdn1-vnexpress.vnecdn.net/2027/01/02/gemini-generated-image-1798861-4064-5576-1798861334.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=h-x-H2RjOIjluF-Prfk6bw"
+    },
+    {
+      "id": "https://thanhnien.vn/vu-di-nham-vao-cao-toc-bi-tai-nan-tu-vong-khoi-mu-che-khuat-tam-nhin-o-to-185270102165641975.htm",
+      "title": "Vụ đi nhầm vào cao tốc bị tai nạn tử vong: Khói mù che khuất tầm nhìn ô tô?",
+      "summary": "Liên quan vụ xe máy đi nhầm vào cao tốc Vân Phong - Nha Trang khiến một người tử vong, đơn vị quản lý tuyến cho biết đã nhắc nhở nhưng người này vẫn vượt chốt. Camera ô tô thì ghi nhận khói đốt đồng mù mịt cản trở tầm nhìn.",
+      "link": "https://thanhnien.vn/vu-di-nham-vao-cao-toc-bi-tai-nan-tu-vong-khoi-mu-che-khuat-tam-nhin-o-to-185270102165641975.htm",
+      "source": "Thanh Niên – Thời sự",
+      "publishedAt": "2027-01-02T10:50:00+00:00",
+      "category": "society",
+      "tags": [
+        "CongNghe"
+      ],
+      "image": null
+    },
+    {
+      "id": "https://thanhnien.vn/nhung-sai-lam-khien-dan-am-thanh-dat-tien-van-cho-chat-luong-kem-185270102111132894.htm",
+      "title": "Những sai lầm khiến dàn âm thanh đắt tiền vẫn cho chất lượng kém",
+      "summary": "Chất lượng âm thanh không chỉ phụ thuộc thiết bị mà còn chịu ảnh hưởng từ cách bố trí và lắp đặt trong ngôi nhà.",
+      "link": "https://thanhnien.vn/nhung-sai-lam-khien-dan-am-thanh-dat-tien-van-cho-chat-luong-kem-185270102111132894.htm",
+      "source": "Thanh Niên – Công nghệ",
+      "publishedAt": "2027-01-02T10:43:00+00:00",
+      "category": "technology",
+      "tags": [
+        "CongNghe"
+      ],
+      "image": null
+    },
+    {
+      "id": "https://vnexpress.net/diem-tin-17h-84-giao-vien-ha-noi-tu-do-thanh-truot-thang-hang-my-israel-khong-kich-nhieu-noi-o-iran-tehran-dap-tra-5162859.html",
+      "title": "Điểm tin 17h: 84 giáo viên Hà Nội từ đỗ thành trượt thăng hạng | Mỹ - Israel không kích nhiều nơi ở Iran, Tehran đáp trả",
+      "summary": "Miền Bắc rét sâu, Mẫu Sơn xuống 4,5 độ C; Bốn chuyến bay Việt Nam - Dubai bị hủy do xung đột Trung Đông...",
+      "link": "https://vnexpress.net/diem-tin-17h-84-giao-vien-ha-noi-tu-do-thanh-truot-thang-hang-my-israel-khong-kich-nhieu-noi-o-iran-tehran-dap-tra-5162859.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2027-01-02T10:25:36+00:00",
+      "category": "society",
+      "tags": [
+        "CongNghe"
+      ],
+      "image": "https://vcdn1-vnexpress.vnecdn.net/2027/01/02/179888419328421479483505191090-9324-5573-1798884240.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=NZsHDb0DN-x9LPU_P05oLA"
+    },
+    {
+      "id": "https://vnexpress.net/dai-nhac-hoi-don-nam-moi-toan-nhan-vat-ai-tren-truyen-hinh-trung-quoc-5162855.html",
+      "title": "Đại nhạc hội đón năm mới toàn nhân vật AI trên truyền hình Trung Quốc",
+      "summary": "Chương trình đón năm mới do đài An Huy và nền tảng iQIYI phối hợp sản xuất bằng AI từ MC, nghệ sĩ tới khán giả, gây tranh cãi trên mạng xã hội.",
+      "link": "https://vnexpress.net/dai-nhac-hoi-don-nam-moi-toan-nhan-vat-ai-tren-truyen-hinh-trung-quoc-5162855.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2027-01-02T10:22:33+00:00",
+      "category": "society",
+      "tags": [
+        "CongNghe"
+      ],
+      "image": "https://vcdn1-vnexpress.vnecdn.net/2027/01/02/VNEGala-1798881660-7917-1798881739.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=7uv6JJt40lNnbB2QwFzCkQ"
+    },
+    {
+      "id": "https://vnexpress.net/khach-hang-quay-lung-voi-gucci-sau-phat-ngon-vat-sua-bo-5162314.html",
+      "title": "Khách hàng quay lưng với Gucci sau phát ngôn 'vắt sữa bò'",
+      "summary": "Khách lâu năm tuyên bố ngừng mua sắm dù lãnh đạo Gucci xin lỗi khi ví việc khai thác khách VIP như \"vắt sữa bò\".",
+      "link": "https://vnexpress.net/khach-hang-quay-lung-voi-gucci-sau-phat-ngon-vat-sua-bo-5162314.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2027-01-02T10:09:54+00:00",
+      "category": "society",
+      "tags": [
+        "CongNghe"
+      ],
+      "image": "https://vcdn1-giaitri.vnecdn.net/2026/12/31/gucci-1798702828-2355-1798702995.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=qTdRbzmZoOfTH0DjryYoVA"
+    },
+    {
+      "id": "https://bnews.vn/apec-2027-niem-tu-hao-va-trach-nhiem-tu-cuong/469678.html",
+      "title": "APEC 2027: Niềm tự hào và trách nhiệm tự cường",
+      "summary": "Năm 2027, Việt Nam lần thứ ba đảm nhiệm vai trò chủ nhà Diễn đàn Hợp tác kinh tế châu Á - Thái Bình Dương (APEC).",
+      "link": "https://bnews.vn/apec-2027-niem-tu-hao-va-trach-nhiem-tu-cuong/469678.html",
+      "source": "Bnews – Kinh tế Việt Nam",
+      "publishedAt": "2027-01-02T10:02:07+00:00",
+      "category": "economy",
+      "tags": [
+        "CongNghe"
+      ],
+      "image": null
+    },
+    {
+      "id": "https://vnexpress.net/nguoi-ke-chuyen-duoi-day-bien-bang-anh-5162604.html",
+      "title": "Người kể chuyện dưới đáy biển bằng ảnh",
+      "summary": "Mang theo bộ máy ảnh nặng gần 4 kg, có khi phải nín thở lặn xuống 10 lần để chụp một sinh vật nhỏ, Đào Đặng Công Trung mong vẻ đẹp dưới đáy biển sẽ khiến người trên bờ bớt xả rác.",
+      "link": "https://vnexpress.net/nguoi-ke-chuyen-duoi-day-bien-bang-anh-5162604.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2027-01-02T10:00:00+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://vcdn1-vnexpress.vnecdn.net/2027/01/02/wm1-wm1-anh-man-hinh-luc-179888327-6324-2345-1798883336.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=QDqumvIWXz8C2tlCjhLM1w"
+    },
+    {
+      "id": "https://thanhnien.vn/di-giai-quyet-mau-thuan-tinh-cam-danh-nguoi-roi-cuop-dien-thoai-185270102154804958.htm",
+      "title": "Đi giải quyết mâu thuẫn tình cảm, đánh người rồi cướp điện thoại",
+      "summary": "Cự cãi khi giải quyết mâu thuẫn tình cảm, Liêu Minh Phụng và Trần Minh Lưng đã dùng chai thủy tinh tấn công nạn nhân rồi cướp tài sản.",
+      "link": "https://thanhnien.vn/di-giai-quyet-mau-thuan-tinh-cam-danh-nguoi-roi-cuop-dien-thoai-185270102154804958.htm",
+      "source": "Thanh Niên – Thời sự",
+      "publishedAt": "2027-01-02T09:56:00+00:00",
+      "category": "society",
+      "tags": [
+        "CongNghe"
+      ],
+      "image": null
+    },
+    {
+      "id": "https://vnexpress.net/toa-nha-noi-lanh-tu-iran-du-hop-bi-pha-huy-hoan-toan-5162845.html",
+      "title": "Tòa nhà nơi lãnh tụ Iran dự họp 'bị phá hủy hoàn toàn'",
+      "summary": "Hình ảnh được công bố cho thấy tòa nhà tại thành phố Mashhad, nơi Lãnh tụ Tối cao Iran được cho là đã dự họp, bị phá hủy hoàn toàn.",
+      "link": "https://vnexpress.net/toa-nha-noi-lanh-tu-iran-du-hop-bi-pha-huy-hoan-toan-5162845.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2027-01-02T09:53:20+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://vcdn1-vnexpress.vnecdn.net/2027/01/02/iran-1798883594-1225-1798883600.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=BXn3Y2Xxuz4oaR9978LWvw"
+    },
+    {
+      "id": "https://thanhnien.vn/cac-nha-san-xuat-pc-dua-nhau-gom-linh-kien-truoc-nguy-co-tang-gia-18527010215250581.htm",
+      "title": "Các nhà sản xuất PC đua nhau gom linh kiện trước nguy cơ tăng giá",
+      "summary": "Giá trị linh kiện tồn kho của ba thương hiệu PC lớn tại Đài Loan tăng gần 140%, trong khi nhu cầu mua máy tính đang có dấu hiệu suy yếu.",
+      "link": "https://thanhnien.vn/cac-nha-san-xuat-pc-dua-nhau-gom-linh-kien-truoc-nguy-co-tang-gia-18527010215250581.htm",
+      "source": "Thanh Niên – Công nghệ",
+      "publishedAt": "2027-01-02T09:51:00+00:00",
+      "category": "technology",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "https://vnexpress.net/hai-phong-giam-gia-dat-o-do-thi-binh-quan-20-tu-2027-5162846.html",
+      "title": "Hải Phòng giảm giá đất ở đô thị bình quân 20% từ 2027",
+      "summary": "Từ 2027, giá đất ở đô thị trên bảng giá đất tại Hải Phòng giảm bình quân khoảng 20%, trong đó mức giá cao nhất chỉ 128 triệu mỗi m2.",
+      "link": "https://vnexpress.net/hai-phong-giam-gia-dat-o-do-thi-binh-quan-20-tu-2027-5162846.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2027-01-02T09:40:09+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://vcdn1-vnexpress.vnecdn.net/2027/01/02/DJI202506221620050222D1-179888-3099-5436-1798882490.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=47ovUal2CSLk3Ll1vtMU9Q"
+    },
+    {
+      "id": "https://thanhnien.vn/thue-3-o-to-tu-lai-roi-dem-cam-co-hon-13-ti-dong-de-tra-no-185270102155733782.htm",
+      "title": "Thuê 3 ô tô tự lái rồi đem cầm cố hơn 1,3 tỉ đồng để trả nợ",
+      "summary": "Cơ quan CSĐT Công an tỉnh Vĩnh Long vừa khởi tố, bắt tạm giam người đàn ông thuê 3 ô tô tự lái rồi đem cầm cố lấy hơn 1,3 tỉ đồng để trả nợ.",
+      "link": "https://thanhnien.vn/thue-3-o-to-tu-lai-roi-dem-cam-co-hon-13-ti-dong-de-tra-no-185270102155733782.htm",
+      "source": "Thanh Niên – Thời sự",
+      "publishedAt": "2027-01-02T09:30:00+00:00",
+      "category": "society",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "https://vnexpress.net/thao-cam-vien-sai-gon-dong-khach-dip-dau-nam-moi-5162823.html",
+      "title": "Thảo Cầm Viên Sài Gòn đông khách dịp đầu năm mới",
+      "summary": "Nhiều gia đình, nhóm bạn đổ về Thảo Cầm Viên Sài Gòn vui chơi, tham quan trong kỳ nghỉ Tết Dương lịch kéo dài ba ngày.",
+      "link": "https://vnexpress.net/thao-cam-vien-sai-gon-dong-khach-dip-dau-nam-moi-5162823.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2027-01-02T09:08:14+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://vcdn1-vnexpress.vnecdn.net/2027/01/02/0dfe2efc4f9b40748bebea480595d1-9393-7695-1798879938.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=M5OEyxaPRBAyFjhpvwd64A"
+    },
+    {
+      "id": "https://thanhnien.vn/macintosh-thap-nien-1990-de-tren-mai-nha-2-nam-van-chay-duoc-185270102102927042.htm",
+      "title": "Macintosh thập niên 1990 để trên mái nhà 2 năm vẫn chạy được",
+      "summary": "Thử nghiệm của một YouTuber gây ấn tượng về độ bền của máy tính Apple Macintosh đời cũ.",
+      "link": "https://thanhnien.vn/macintosh-thap-nien-1990-de-tren-mai-nha-2-nam-van-chay-duoc-185270102102927042.htm",
+      "source": "Thanh Niên – Công nghệ",
+      "publishedAt": "2027-01-02T08:53:00+00:00",
+      "category": "technology",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "https://vnexpress.net/cau-iran-dut-nhip-sau-cuoc-tap-kich-cua-my-israel-5162837.html",
+      "title": "Cầu Iran đứt nhịp sau cuộc tập kích của Mỹ, Israel",
+      "summary": "Cây cầu ở tỉnh Đông Azerbaijan của Iran gãy cả hai nhịp và rơi xuống nước, sau khi chịu đợt tấn công mới từ Mỹ - Israel.",
+      "link": "https://vnexpress.net/cau-iran-dut-nhip-sau-cuoc-tap-kich-cua-my-israel-5162837.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2027-01-02T08:51:25+00:00",
+      "category": "society",
+      "tags": [
+        "CongNghe"
+      ],
+      "image": "https://vcdn1-vnexpress.vnecdn.net/2027/01/02/capturepng-1798877931-2399-1798877988.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=UjrR_g4MT78syAcFX2KMBg"
+    },
+    {
+      "id": "https://vnexpress.net/bon-chuyen-bay-viet-nam-dubai-bi-huy-do-xung-dot-trung-dong-5162836.html",
+      "title": "Bốn chuyến bay Việt Nam - Dubai bị hủy do xung đột Trung Đông",
+      "summary": "Emirates hủy các chuyến khứ hồi nối Dubai với Hà Nội, TP HCM ngày 2/1, sau khi UAE đóng một phần không phận vì xung đột ở Trung Đông.",
+      "link": "https://vnexpress.net/bon-chuyen-bay-viet-nam-dubai-bi-huy-do-xung-dot-trung-dong-5162836.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2027-01-02T08:50:01+00:00",
+      "category": "society",
+      "tags": [
+        "CongNghe"
+      ],
+      "image": "https://vcdn1-dulich.vnecdn.net/2027/01/02/samolotyemiratesprzyterminalu3-4967-2427-1798877254.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=C187LUCR61YBgaQFFzGA3g"
+    },
+    {
+      "id": "https://thanhnien.vn/phan-mem-doc-hai-dao-tien-ao-an-minh-hai-nam-tren-windows-11-185270102112429558.htm",
+      "title": "Phần mềm độc hại đào tiền ảo ẩn mình hai năm trên Windows 11",
+      "summary": "Đội lốt tiến trình WindowsService.exe, phần mềm độc hại còn 'sống sót' qua cả lần cài lại hệ điều hành Windows 11.",
+      "link": "https://thanhnien.vn/phan-mem-doc-hai-dao-tien-ao-an-minh-hai-nam-tren-windows-11-185270102112429558.htm",
+      "source": "Thanh Niên – Công nghệ",
+      "publishedAt": "2027-01-02T08:36:00+00:00",
+      "category": "technology",
+      "tags": [
+        "CongNghe"
+      ],
+      "image": null
+    },
+    {
+      "id": "https://vnexpress.net/tranh-dem-day-sao-cua-van-gogh-bi-tat-son-5162828.html",
+      "title": "Tranh 'Đêm đầy sao' của Van Gogh bị tạt sơn",
+      "summary": "Một người đàn ông 27 tuổi tạt sơn đỏ lên kiệt tác \"Đêm đầy sao\" của danh họa Van Gogh tại Bảo tàng Hiện đại (MoMA) ở New York.",
+      "link": "https://vnexpress.net/tranh-dem-day-sao-cua-van-gogh-bi-tat-son-5162828.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2027-01-02T08:28:40+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://vcdn1-giaitri.vnecdn.net/2027/01/02/a-nh-ma-n-hi-nh-lu-c-179887616-7593-6266-1798877065.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=Jh1fD7nq-FFalPRBmmUwlg"
+    },
+    {
+      "id": "https://vnexpress.net/quan-tai-bay-bang-drone-gay-sot-o-trung-quoc-5161717.html",
+      "title": "'Quan tài bay' bằng drone gây sốt ở Trung Quốc",
+      "summary": "Bốn máy bay không người lái thay người khiêng, đưa quan tài nặng 450 kg vượt núi tuyết đến nghĩa trang ở tỉnh Thiểm Tây.",
+      "link": "https://vnexpress.net/quan-tai-bay-bang-drone-gay-sot-o-trung-quoc-5161717.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2027-01-02T08:28:21+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://vcdn1-giadinh.vnecdn.net/2026/12/30/2030610db72045ab812892dbade200-9970-8809-1798598594.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=tTjvfMs2GfllogiWg1Kf4Q&t=image"
+    },
+    {
+      "id": "https://vnexpress.net/chong-thuong-phan-nan-ve-bo-me-nhung-muon-chung-toi-se-o-cung-5162796.html",
+      "title": "Chồng thường phàn nàn về bố mẹ nhưng muốn chúng tôi sẽ ở cùng",
+      "summary": "Chồng lại cho rằng tôi ích kỷ, không biết nghĩ cho gia đình và chỉ muốn sống sung sướng nên mới không ở cùng nhà chồng.",
+      "link": "https://vnexpress.net/chong-thuong-phan-nan-ve-bo-me-nhung-muon-chung-toi-se-o-cung-5162796.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2027-01-02T08:19:45+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://vcdn1-vnexpress.vnecdn.net/2027/01/02/gemini-generated-image-1798862-7670-2664-1798863004.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=EfvVl4CbqF75BHcDv-aQvA"
+    },
+    {
+      "id": "https://vnexpress.net/vu-cap-sai-1-851-so-do-tai-khu-du-lich-6-000-ty-dong-kien-nghi-bao-ve-ben-ngay-tinh-5162831.html",
+      "title": "Vụ cấp sai 1.851 sổ đỏ tại khu du lịch 6.000 tỷ đồng: Kiến nghị bảo vệ 'bên ngay tình'",
+      "summary": "Thanh tra Chính phủ kiến nghị rà soát 1.851 sổ đỏ cấp sai tại khu du lịch Sông Lô ở Nha Trang, bảo đảm quyền lợi hợp pháp của bên thứ ba ngay tình khi xử lý.",
+      "link": "https://vnexpress.net/vu-cap-sai-1-851-so-do-tai-khu-du-lich-6-000-ty-dong-kien-nghi-bao-ve-ben-ngay-tinh-5162831.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2027-01-02T08:18:44+00:00",
+      "category": "law",
+      "tags": [
+        "DatDai",
+        "CongNghe",
+        "ChinhSachMoi"
+      ],
+      "image": "https://vcdn1-vnexpress.vnecdn.net/2027/01/02/wm1hoancau18179863629417986372-4319-1252-1798877924.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=H7HPEwh7fytYUxvyBU9Myg"
+    },
+    {
+      "id": "https://vnexpress.net/nghi-si-my-doi-luan-toi-tong-thong-trump-vi-tap-kich-iran-cuba-5162834.html",
+      "title": "Nghị sĩ Mỹ đòi luận tội Tổng thống Trump vì tập kích Iran, Cuba",
+      "summary": "Nghị sĩ Dân chủ Ro Khanna cho biết sẽ phối hợp với đồng nghiệp trình điều khoản luận tội Tổng thống Trump trong ngày làm việc đầu tiên.",
+      "link": "https://vnexpress.net/nghi-si-my-doi-luan-toi-tong-thong-trump-vi-tap-kich-iran-cuba-5162834.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2027-01-02T08:18:20+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://vcdn1-vnexpress.vnecdn.net/2027/01/02/ap26358862978609-1798876169-8949-1798876257.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=5IONYiPOAjBq76H0UzxLcA"
+    },
+    {
+      "id": "https://vnexpress.net/cuoc-cai-cach-lon-nhat-cua-fifa-ve-chuyen-nhuong-trong-25-nam-5162722.html",
+      "title": "Cuộc cải cách lớn nhất của FIFA về chuyển nhượng trong 25 năm",
+      "summary": "Được hưởng một phần phí chuyển nhượng, bảo vệ trước sức ép của CLB và có thêm quyền tự quyết tương lai là những thay đổi đáng chú ý trong bộ quy định mới của FIFA, có hiệu lực từ ngày 1/1/2027.",
+      "link": "https://vnexpress.net/cuoc-cai-cach-lon-nhat-cua-fifa-ve-chuyen-nhuong-trong-25-nam-5162722.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2027-01-02T08:16:25+00:00",
+      "category": "law",
+      "tags": [
+        "CongNghe",
+        "ChinhSachMoi"
+      ],
+      "image": "https://vcdn1-thethao.vnecdn.net/2027/01/02/A-nh-ma-n-hi-nh-2027-01-02-lu-2880-6944-1798877738.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=5LPS-8weDBRBi4LqiIyV5w"
+    },
+    {
+      "id": "https://thanhnien.vn/trung-quoc-phat-trien-card-do-hoa-co-vram-gap-3-lan-rtx-5090-185270102141309122.htm",
+      "title": "Trung Quốc phát triển card đồ họa có VRAM gấp 3 lần RTX 5090",
+      "summary": "Với dung lượng bộ nhớ gấp ba lần dòng card đồ họa GeForce cao cấp nhất của Nvidia, Moore Threads đang hướng đến cả game thủ lẫn người dùng AI.",
+      "link": "https://thanhnien.vn/trung-quoc-phat-trien-card-do-hoa-co-vram-gap-3-lan-rtx-5090-185270102141309122.htm",
+      "source": "Thanh Niên – Công nghệ",
+      "publishedAt": "2027-01-02T08:11:00+00:00",
+      "category": "technology",
+      "tags": [
+        "CongNghe"
+      ],
+      "image": null
+    },
+    {
+      "id": "https://vnexpress.net/cong-ty-bat-dong-san-chu-luc-cua-evergrande-bi-tuyen-bo-pha-san-5162824.html",
+      "title": "Công ty bất động sản chủ lực của Evergrande bị tuyên bố phá sản",
+      "summary": "Hengda Real Estate Group bị tuyên phá sản sau khi tòa án xác định công ty mất khả năng thanh toán khoản nợ gần 180 tỷ USD.",
+      "link": "https://vnexpress.net/cong-ty-bat-dong-san-chu-luc-cua-evergrande-bi-tuyen-bo-pha-san-5162824.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2027-01-02T08:03:04+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://vcdn1-vnexpress.vnecdn.net/2027/01/02/mwrmhjrbpjnahlzccjict4akqq-179-9427-1581-1798874617.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=6jOzOOxkNnLsT6_9bH_W9g"
+    },
+    {
+      "id": "https://vnexpress.net/hai-nguoi-tu-vong-nghi-do-ngat-khi-tai-xuong-nhuom-o-tp-hcm-5162832.html",
+      "title": "Hai người tử vong nghi do ngạt khí tại xưởng nhuộm ở TP HCM",
+      "summary": "Một công nhân rơi xuống hầm chứa nước thải sâu hơn 3 m tại xưởng nhuộm ở xã Bình Lợi, chủ cơ sở cùng nhóm lao động xuống cứu, khiến hai người tử vong.",
+      "link": "https://vnexpress.net/hai-nguoi-tu-vong-nghi-do-ngat-khi-tai-xuong-nhuom-o-tp-hcm-5162832.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2027-01-02T08:00:11+00:00",
+      "category": "society",
+      "tags": [
+        "LaoDong",
+        "CongNghe"
+      ],
+      "image": "https://vcdn1-vnexpress.vnecdn.net/2027/01/02/982237398122278097246141327602-6694-4760-1798875642.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=XNf-E5-Ezj0VA18A4kSg_Q"
+    },
+    {
+      "id": "https://vnexpress.net/tien-dao-brazil-qua-doi-o-tuoi-24-sau-tai-nan-tren-san-tap-5162835.html",
+      "title": "Tiền đạo Brazil qua đời ở tuổi 24 sau tai nạn trên sân tập",
+      "summary": "Arthur Sales, người mới cùng Mamelodi Sundowns đối đầu PSG ở Cup Liên lục địa, qua đời ở tuổi 24 sau gần hai tuần điều trị chấn thương đầu nghiêm trọng gặp phải trên sân tập.",
+      "link": "https://vnexpress.net/tien-dao-brazil-qua-doi-o-tuoi-24-sau-tai-nan-tren-san-tap-5162835.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2027-01-02T07:56:41+00:00",
+      "category": "society",
+      "tags": [
+        "CongNghe"
+      ],
+      "image": "https://vcdn1-thethao.vnecdn.net/2027/01/02/3449ed90f2fe8b740ebf2-17988765-3464-6158-1798876516.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=5RAErE0TNV1Fyv9JLTHJjw"
+    },
+    {
+      "id": "https://vnexpress.net/iran-ra-toi-hau-thu-cho-cac-tau-dau-tai-vinh-ba-tu-5162827.html",
+      "title": "Iran ra tối hậu thư cho các tàu dầu tại vịnh Ba Tư",
+      "summary": "Iran tuyên bố bất kỳ tàu dầu nào cập cảng tại vịnh Ba Tư và vịnh Oman sau 17h đều trở thành mục tiêu tấn công để đáp trả đợt không kích mới từ Mỹ và Israel.",
+      "link": "https://vnexpress.net/iran-ra-toi-hau-thu-cho-cac-tau-dau-tai-vinh-ba-tu-5162827.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2027-01-02T07:42:35+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://vcdn1-vnexpress.vnecdn.net/2027/01/02/afp20240430nikoubazliranirgc24-2117-9300-1798873870.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=orxXYD1UCd1amVHQ9uNDEA"
+    },
+    {
+      "id": "https://vnexpress.net/84-giao-vien-ha-noi-tu-do-thanh-truot-thang-hang-5162822.html",
+      "title": "84 giáo viên Hà Nội từ đỗ thành trượt thăng hạng",
+      "summary": "Sở Nội vụ Hà Nội đổi kết quả xét thăng hạng của 158 giáo viên, 84 người từ đỗ thành trượt, 74 người ngược lại.",
+      "link": "https://vnexpress.net/84-giao-vien-ha-noi-tu-do-thanh-truot-thang-hang-5162822.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2027-01-02T07:19:52+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://vcdn1-vnexpress.vnecdn.net/2027/01/02/wm1-wm1-thi-toa-n-kim-lie-n-179887-6186-5809-1798873328.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=gfqbvEOGRM5EnroxsU6N9Q"
+    },
+    {
+      "id": "https://vnexpress.net/ngay-chao-lua-trung-dong-bung-chay-tro-lai-5162801.html",
+      "title": "Ngày chảo lửa Trung Đông bùng cháy trở lại",
+      "summary": "Sau nhiều tháng im ắng, Mỹ và Israel nối lại chiến dịch tập kích vào 27 tỉnh của Iran, châm ngòi đòn đáp trả từ Tehran vào loạt quốc gia Trung Đông.",
+      "link": "https://vnexpress.net/ngay-chao-lua-trung-dong-bung-chay-tro-lai-5162801.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2027-01-02T07:00:46+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://vcdn1-vnexpress.vnecdn.net/2027/01/02/2027-01-02T031557Z-1981640476-RC23KPADWVYN-RTRMADP-3-IRAN-CRISIS-1-JPG-1798864860.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=NKacbgLpOZcAlr6-kjh6Sg"
+    },
+    {
+      "id": "https://bnews.vn/dot-pha-moi-truong-kinh-doanh-tao-dong-luc-tang-truong-cho-nam-2027/469658.html",
+      "title": "Đột phá môi trường kinh doanh, tạo động lực tăng trưởng cho năm 2027",
+      "summary": "Theo khảo sát EuroCham quý III/2026, 60% doanh nghiệp được khảo sát phản ánh khó khăn về thủ tục hành chính và giấy tờ; 53% gặp vấn đề do quy định chưa rõ ràng hoặc được áp dụng thiếu nhất quán.",
+      "link": "https://bnews.vn/dot-pha-moi-truong-kinh-doanh-tao-dong-luc-tang-truong-cho-nam-2027/469658.html",
+      "source": "Bnews – Kinh tế Việt Nam",
+      "publishedAt": "2027-01-02T07:00:23+00:00",
+      "category": "economy",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "https://vnexpress.net/luc-binh-bua-vay-song-rach-mien-tay-5158655.html",
+      "title": "Lục bình bủa vây sông rạch miền Tây",
+      "summary": "Hàng nghìn km sông rạch miền Tây bị lục bình bao phủ, cản trở giao thông, ảnh hưởng sinh kế người dân dù các địa phương đã chi hàng chục tỷ đồng trục vớt.",
+      "link": "https://vnexpress.net/luc-binh-bua-vay-song-rach-mien-tay-5158655.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2027-01-02T07:00:00+00:00",
+      "category": "society",
+      "tags": [
+        "GiaoThong"
+      ],
+      "image": "https://vcdn1-vnexpress.vnecdn.net/2027/01/02/wm1-dji-d-jpg-1798872676.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Pvo2jZ5HQn5CMySX2CaaEQ"
+    },
+    {
+      "id": "https://vnexpress.net/he-thong-dien-gio-cua-trung-quoc-bay-thu-tai-do-cao-10-000-m-5162800.html",
+      "title": "Hệ thống điện gió của Trung Quốc bay thử tại độ cao 10.000 m",
+      "summary": "Công ty Linyi Yunchuan bay thử thành công hệ thống sản xuất năng lượng gió trên không tại Tây Tạng, chứng minh tính khả dụng của thiết kế.",
+      "link": "https://vnexpress.net/he-thong-dien-gio-cua-trung-quoc-bay-thu-tai-do-cao-10-000-m-5162800.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2027-01-02T07:00:00+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://vcdn1-vnexpress.vnecdn.net/2027/01/02/vne-wind-1798882762-4764-1798882767.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=nzQZPFIt76XRPomeBkeWpQ"
+    },
+    {
+      "id": "https://vnexpress.net/90-nguoi-deu-doan-sai-chiec-ly-day-nuoc-dau-tien-con-ban-5162814.html",
+      "title": "90% người đều đoán sai chiếc ly đầy nước đầu tiên, còn bạn?",
+      "summary": "Chỉ một chi tiết nhỏ ở vị trí ống dẫn sẽ đánh lừa thị giác của bạn. Liệu bạn có đủ tinh mắt để tìm ra đáp án chuẩn?",
+      "link": "https://vnexpress.net/90-nguoi-deu-doan-sai-chiec-ly-day-nuoc-dau-tien-con-ban-5162814.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2027-01-02T07:00:00+00:00",
+      "category": "society",
+      "tags": [
+        "CongNghe"
+      ],
+      "image": "https://vcdn1-vnexpress.vnecdn.net/2027/01/02/Document-1798866395-5288-1798867055.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=_lIIJA1raimyXGOYqStb0g"
+    },
+    {
+      "id": "https://bnews.vn/phe-duyet-chien-luoc-phat-trien-dich-vu-van-tai-den-nam-2035-dinh-huong-den-nam-2050/469653.html",
+      "title": "Phê duyệt Chiến lược phát triển dịch vụ vận tải đến năm 2035, định hướng đến năm 2050",
+      "summary": "Phó Thủ tướng Thường trực Chính phủ Phạm Gia Túc ký Quyết định số 2668/QĐ-TTg ngày 31/12/2026 phê duyệt Chiến lược phát triển dịch vụ vận tải đến năm 2035, định hướng đến năm 2050.",
+      "link": "https://bnews.vn/phe-duyet-chien-luoc-phat-trien-dich-vu-van-tai-den-nam-2035-dinh-huong-den-nam-2050/469653.html",
+      "source": "Bnews – Truyền thông chính sách",
+      "publishedAt": "2027-01-02T06:59:50+00:00",
+      "category": "law",
+      "tags": [
+        "ChinhSachMoi"
+      ],
+      "image": null
+    },
+    {
+      "id": "https://vnexpress.net/loat-oto-moi-vua-ra-mat-khach-viet-truoc-tet-am-5162727.html",
+      "title": "Loạt ôtô mới vừa ra mắt khách Việt trước Tết âm",
+      "summary": "Tám mẫu xe chủ yếu gầm cao từ phân khúc A cho đến cỡ E, đủ các hệ truyền động, ICE, BEV hay EREV, giá 869-3.038 triệu đồng.",
+      "link": "https://vnexpress.net/loat-oto-moi-vua-ra-mat-khach-viet-truoc-tet-am-5162727.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2027-01-02T06:59:21+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://vcdn1-vnexpress.vnecdn.net/2027/01/02/XeramatT12-1798822100-1543-1798822974.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=9aaM33AWdKTPl0y1ud7a9w"
+    },
+    {
+      "id": "https://bnews.vn/hang-chuc-nghin-lao-dong-tang-toc-tren-dai-cong-truong-apec-phu-quoc/469654.html",
+      "title": "Hàng chục nghìn lao động \"tăng tốc\" trên đại công trường APEC Phú Quốc",
+      "summary": "Các dự án hạ tầng trọng điểm đang được đẩy nhanh tiến độ, hướng tới mục tiêu hoàn thành đúng kế hoạch, sẵn sàng phục vụ sự kiện đối ngoại quan trọng của đất nước.",
+      "link": "https://bnews.vn/hang-chuc-nghin-lao-dong-tang-toc-tren-dai-cong-truong-apec-phu-quoc/469654.html",
+      "source": "Bnews – Kinh tế Việt Nam",
+      "publishedAt": "2027-01-02T06:59:19+00:00",
+      "category": "economy",
+      "tags": [
+        "LaoDong"
+      ],
+      "image": null
+    },
+    {
+      "id": "https://bnews.vn/tu-dau-moc-giai-ngan-ky-luc-den-bai-toan-nang-cao-hieu-qua-von-dau-tu-cong-nam-2027/469662.html",
+      "title": "Từ dấu mốc giải ngân kỷ lục đến bài toán nâng cao hiệu quả vốn đầu tư công năm 2027",
+      "summary": "Bước sang năm 2027, bài toán đặt ra với Thành phố không còn dừng ở mục tiêu giải ngân 100%, mà là làm sao phân bổ vốn đúng trọng tâm, đưa dự án về đích đúng tiến độ và phát huy hiệu quả đầu tư.",
+      "link": "https://bnews.vn/tu-dau-moc-giai-ngan-ky-luc-den-bai-toan-nang-cao-hieu-qua-von-dau-tu-cong-nam-2027/469662.html",
+      "source": "Bnews – Kinh tế Việt Nam",
+      "publishedAt": "2027-01-02T06:57:59+00:00",
+      "category": "economy",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "https://thanhnien.vn/gan-12-trieu-thi-sinh-thi-bang-lai-xe-o-tphcm-khoang-62-thi-dau-185270102130753815.htm",
+      "title": "Gần 1,2 triệu thí sinh thi bằng lái xe ở TP.HCM: Khoảng 62% thi đậu",
+      "summary": "Năm 2026, Phòng CSGT Công an TP.HCM phối hợp tổ chức 1.676 kỳ sát hạch bằng lái xe cho gần 1,2 triệu thí sinh, với tỷ lệ đạt chung khoảng 62%.",
+      "link": "https://thanhnien.vn/gan-12-trieu-thi-sinh-thi-bang-lai-xe-o-tphcm-khoang-62-thi-dau-185270102130753815.htm",
+      "source": "Thanh Niên – Thời sự",
+      "publishedAt": "2027-01-02T06:30:00+00:00",
+      "category": "society",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "https://thanhnien.vn/350-trieu-iphone-gap-rui-ro-vi-lo-hong-tren-safari-185270102123123698.htm",
+      "title": "350 triệu iPhone gặp rủi ro vì lỗ hổng trên Safari",
+      "summary": "Được thử nghiệm trên web thật, bộ công cụ khai thác lỗ hổng Safari nhắm tới cookie đăng nhập, đe dọa tài khoản người dùng iPhone chưa cập nhật iOS.",
+      "link": "https://thanhnien.vn/350-trieu-iphone-gap-rui-ro-vi-lo-hong-tren-safari-185270102123123698.htm",
+      "source": "Thanh Niên – Công nghệ",
+      "publishedAt": "2027-01-02T06:30:00+00:00",
+      "category": "technology",
+      "tags": [
+        "CongNghe"
+      ],
+      "image": null
+    },
+    {
+      "id": "https://vnexpress.net/chong-cu-jessica-alba-huong-mot-phan-luong-huu-cua-co-tron-doi-5162758.html",
+      "title": "Chồng cũ Jessica Alba hưởng một phần lương hưu của cô trọn đời",
+      "summary": "Diễn viên Jessica Alba sẽ chia 50% lương hưu tích lũy trong thời gian kết hôn cho chồng cũ - nhà sản xuất Cash Warren - đến khi anh qua đời.",
+      "link": "https://vnexpress.net/chong-cu-jessica-alba-huong-mot-phan-luong-huu-cua-co-tron-doi-5162758.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2027-01-02T06:29:10+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://vcdn1-giaitri.vnecdn.net/2027/01/02/jessica-alba-va-cho-ng-cu-1798-3423-2862-1798861741.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=4a3KOkkNnIX9xZKy-5YMDg"
+    },
+    {
+      "id": "https://vnexpress.net/hang-nem-thinh-15-nam-hut-khach-o-cho-an-vat-hai-phong-5160583.html",
+      "title": "Hàng nem thính 15 năm hút khách ở chợ ăn vặt Hải Phòng",
+      "summary": "Mở từ 14h30, hàng nem thính của cô Cầm ở chợ Lương Văn Can nhiều hôm hết hàng trước 18h, thu hút cả khách Hà Nội đi food tour.",
+      "link": "https://vnexpress.net/hang-nem-thinh-15-nam-hut-khach-o-cho-an-vat-hai-phong-5160583.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2027-01-02T06:16:01+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://vcdn1-dulich.vnecdn.net/2027/01/01/f94c20262075a32bfa64-1798815439.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=EJCq5KpLD6BI7o4G6Qyqqw"
+    },
+    {
+      "id": "https://vnexpress.net/dan-dien-vien-dong-tham-tu-kien-2-cua-victor-vu-5162816.html",
+      "title": "Dàn diễn viên đóng 'Thám tử Kiên 2' của Victor Vũ",
+      "summary": "Quốc Huy, Đinh Ngọc Diệp tái xuất trong \"Thám tử Kiên\" phần 2 - phim Tết Đinh Mùi của Victor Vũ, bên cạnh dàn diễn viên Gen Z.",
+      "link": "https://vnexpress.net/dan-dien-vien-dong-tham-tu-kien-2-cua-victor-vu-5162816.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2027-01-02T06:13:36+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://vcdn1-giaitri.vnecdn.net/2027/01/02/2-tham-tu-kien-dinh-ngoc-diep-1798869585.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=j_ZrXiy38_eH-Sq5sHjCpg"
+    },
+    {
+      "id": "https://vnexpress.net/nhung-dau-hieu-ung-thu-de-bi-bo-qua-5151534.html",
+      "title": "Những dấu hiệu ung thư dễ bị bỏ qua",
+      "summary": "Ung thư đôi khi biểu hiện qua những dấu hiệu ít ngờ tới như đau sau khi uống rượu, dễ gãy xương hoặc tăng canxi máu.",
+      "link": "https://vnexpress.net/nhung-dau-hieu-ung-thu-de-bi-bo-qua-5151534.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2027-01-02T06:00:00+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/03/aacbf976-b546ddfbf886328e8b-17-4155-4890-1796289042.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=DtoBRMlafF5zBAJFd6RUlQ"
+    },
+    {
+      "id": "https://vnexpress.net/tien-man-kinh-co-gay-mat-ngu-keo-dai-5162489.html",
+      "title": "Tiền mãn kinh có gây mất ngủ kéo dài?",
+      "summary": "Tôi 43 tuổi, tỉnh giấc lúc 2h-3h khó ngủ lại, có hôm trằn trọc đến gần sáng. Đây có phải dấu hiệu tiền mãn kinh không? (Kim Ngân, Cần Thơ)",
+      "link": "https://vnexpress.net/tien-man-kinh-co-gay-mat-ngu-keo-dai-5162489.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2027-01-02T06:00:00+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/31/ba-c-si-be-nh-vie-n-da-khoa-ta-9065-5174-1798730038.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=-xbQIu4vOyijb8D-9aGP5w"
+    },
+    {
+      "id": "https://thanhnien.vn/giai-toa-87-ngoi-mo-gia-xi-cho-trong-nghia-trang-o-ha-noi-185270102124449931.htm",
+      "title": "Giải tỏa 87 ngôi mộ giả 'xí chỗ' trong nghĩa trang ở Hà Nội",
+      "summary": "Chính quyền sở tại đã tổ chức giải tỏa 87 ngôi mộ giả không có hài cốt được xây để 'xí chỗ' tại nghĩa trang quy hoạch trên địa bàn, đồng thời giao cơ quan công an xác minh chủ nhân của những ngôi mộ này.",
+      "link": "https://thanhnien.vn/giai-toa-87-ngoi-mo-gia-xi-cho-trong-nghia-trang-o-ha-noi-185270102124449931.htm",
+      "source": "Thanh Niên – Thời sự",
+      "publishedAt": "2027-01-02T05:58:00+00:00",
+      "category": "society",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "https://thanhnien.vn/lao-xuong-ham-cuu-cong-nhan-gap-nan-2-nguoi-tu-vong-185270102120537774.htm",
+      "title": "Lao xuống hầm cứu công nhân gặp nạn, 2 người tử vong",
+      "summary": "Hai người bị ngạt khí độc tại một nhà máy nhuộm ở xã Bình Lợi (TP.HCM) đã tử vong sau khi xuống hầm cứu công nhân gặp nạn.",
+      "link": "https://thanhnien.vn/lao-xuong-ham-cuu-cong-nhan-gap-nan-2-nguoi-tu-vong-185270102120537774.htm",
+      "source": "Thanh Niên – Thời sự",
+      "publishedAt": "2027-01-02T05:57:00+00:00",
+      "category": "society",
+      "tags": [
+        "CongNghe"
+      ],
+      "image": null
+    },
+    {
+      "id": "https://bnews.vn/dong-bo-ha-tang-do-thi-kien-tao-khong-gian-phat-trien-thu-do/469648.html",
+      "title": "Đồng bộ hạ tầng đô thị, kiến tạo không gian phát triển Thủ đô",
+      "summary": "Hà Nội đặt mục tiêu tăng tốc hoàn thiện các dự án hạ tầng trọng điểm nhằm kiến tạo không gian phát triển đa cực, hiện đại, xanh và bền vững.",
+      "link": "https://bnews.vn/dong-bo-ha-tang-do-thi-kien-tao-khong-gian-phat-trien-thu-do/469648.html",
+      "source": "Bnews – Kinh tế Việt Nam",
+      "publishedAt": "2027-01-02T05:54:11+00:00",
+      "category": "economy",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "https://vnexpress.net/khoanh-khac-me-cua-cac-loai-bom-kich-no-tren-dao-tien-tieu-iran-5162794.html",
+      "title": "Khoảnh khắc 'Mẹ của các loại bom' kích nổ trên đảo tiền tiêu Iran",
+      "summary": "Mỹ công bố video vận tải cơ MC-130J thả bom nhiệt áp GBU-43/B MOAB xuống đảo tiền tiêu nghi được Vệ binh Iran sử dụng.",
+      "link": "https://vnexpress.net/khoanh-khac-me-cua-cac-loai-bom-kich-no-tren-dao-tien-tieu-iran-5162794.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2027-01-02T05:43:51+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://vcdn1-vnexpress.vnecdn.net/2027/01/02/n3mQVc6mcRcF3MuW3-1798864202-5787-1798864299.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=JH7f8XzZlOLvuiW4N5FWEQ&t=image"
+    },
+    {
+      "id": "https://thanhnien.vn/tai-thiet-chung-cu-ngo-gia-tu-nguoi-dan-mong-an-cu-lo-sinh-ke-185270102113343565.htm",
+      "title": "Tái thiết chung cư Ngô Gia Tự: Người dân mong an cư, lo sinh kế",
+      "summary": "Trước kế hoạch tái thiết chung cư Ngô Gia Tự (phường Vườn Lài, TP.HCM), người dân kỳ vọng có nơi ở an toàn, khang trang hơn nhưng vẫn còn băn khoăn về sinh kế sau tái định cư.",
+      "link": "https://thanhnien.vn/tai-thiet-chung-cu-ngo-gia-tu-nguoi-dan-mong-an-cu-lo-sinh-ke-185270102113343565.htm",
+      "source": "Thanh Niên – Thời sự",
+      "publishedAt": "2027-01-02T05:42:00+00:00",
+      "category": "society",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "https://vnexpress.net/toi-bo-14-trieu-di-du-lich-thai-lan-thay-vi-phu-quoc-5162802.html",
+      "title": "Tôi bỏ 14 triệu đi du lịch Thái Lan thay vì Phú Quốc",
+      "summary": "Cùng một số tiền có thể mua được trải nghiệm tốt hơn ở nước ngoài, tôi chẳng có lý do gì phải cố chọn điểm đến trong nước đắt đỏ.",
+      "link": "https://vnexpress.net/toi-bo-14-trieu-di-du-lich-thai-lan-thay-vi-phu-quoc-5162802.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2027-01-02T05:28:14+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://vcdn1-vnexpress.vnecdn.net/2027/01/02/capturejpg-1798864027-3983-1798864304.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=cWeZO9PEQkDD-RL1FtSt0Q"
+    },
+    {
+      "id": "https://vnexpress.net/ban-gai-nhu-nguoi-mau-thich-chup-anh-sexy-va-dang-mang-xa-hoi-5162769.html",
+      "title": "Bạn gái như người mẫu, thích chụp ảnh sexy và đăng mạng xã hội",
+      "summary": "Theo bạn gái, cơ thể là của cô ấy, chụp ảnh nghệ thuật là sở thích cá nhân, cô ấy có quyền quyết định mình mặc gì, chụp thế nào.",
+      "link": "https://vnexpress.net/ban-gai-nhu-nguoi-mau-thich-chup-anh-sexy-va-dang-mang-xa-hoi-5162769.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2027-01-02T05:28:06+00:00",
+      "category": "law",
+      "tags": [
+        "ChinhSachMoi"
+      ],
+      "image": "https://vcdn1-vnexpress.vnecdn.net/2027/01/02/gemini-generated-image-1798858-6166-6452-1798859062.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=vF3L24SZYxp9sTYb-UB-4Q"
+    },
+    {
+      "id": "https://vnexpress.net/co-nen-dung-lai-dau-an-da-chien-ran-khi-van-trong-5162105.html",
+      "title": "Có nên dùng lại dầu ăn đã chiên rán khi vẫn trong?",
+      "summary": "Sau khi chiên rán, tôi thấy dầu vẫn còn vàng trong, không có mùi khét nên thường lọc cặn, để dành lần sau dùng tiếp, song nhiều người nói dầu đã qua chiên rán có thể sinh ra chất độc, gây hại sức khỏe. Vậy có nên dùng lại dầu đã rán? (Hạnh, 40 tuổi, Hà Nội)",
+      "link": "https://vnexpress.net/co-nen-dung-lai-dau-an-da-chien-ran-khi-van-trong-5162105.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2027-01-02T05:16:50+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/31/Buoc-6-1960-1642852742-1798682-1915-9422-1798682623.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=NGYzYFgRO-CWZE368EZfMA"
+    },
+    {
+      "id": "https://vnexpress.net/thoi-trang-don-nam-moi-cua-sao-viet-5162803.html",
+      "title": "Thời trang đón năm mới của sao Việt",
+      "summary": "Hoa hậu Phương Khánh chọn áo dài, Phương Trinh Jolie diện jumpsuit hở ngực trong khoảnh khắc đón năm 2027.",
+      "link": "https://vnexpress.net/thoi-trang-don-nam-moi-cua-sao-viet-5162803.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2027-01-02T05:16:08+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://vcdn1-giaitri.vnecdn.net/2027/01/02/sao-png-1798864243.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=1TPTQ4hYYszh5rCkwe2k7g"
+    },
+    {
+      "id": "https://thanhnien.vn/thi-truong-tien-so-se-ra-sao-trong-nam-2027-185270102084918358.htm",
+      "title": "Thị trường tiền số sẽ ra sao trong năm 2027?",
+      "summary": "Năm 2027, ngành công nghiệp tiền mã hóa cần chuẩn bị cho bảo mật hậu lượng tử, đưa stablecoin vào đời sống thường nhật và tuân thủ các quy định nghiêm ngặt của luật pháp.",
+      "link": "https://thanhnien.vn/thi-truong-tien-so-se-ra-sao-trong-nam-2027-185270102084918358.htm",
+      "source": "Thanh Niên – Công nghệ",
+      "publishedAt": "2027-01-02T05:05:00+00:00",
+      "category": "law",
+      "tags": [
+        "LuatMoi",
+        "ChinhSachMoi"
+      ],
+      "image": null
+    },
+    {
+      "id": "https://vnexpress.net/tin-tac-tim-cach-khai-thac-lo-hong-ios-de-doa-350-trieu-iphone-5162766.html",
+      "title": "Tin tặc tìm cách khai thác lỗ hổng iOS, đe dọa 350 triệu iPhone",
+      "summary": "Các nhà nghiên cứu bảo mật cảnh báo tin tặc đang cấp tốc phát triển một công cụ khai thác lỗ hổng mới có khả năng đe dọa hàng trăm triệu điện thoại iPhone.",
+      "link": "https://vnexpress.net/tin-tac-tim-cach-khai-thac-lo-hong-ios-de-doa-350-trieu-iphone-5162766.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2027-01-02T05:00:00+00:00",
+      "category": "society",
+      "tags": [
+        "CongNghe",
+        "CanhBao"
+      ],
+      "image": "https://vcdn1-vnexpress.vnecdn.net/2027/01/02/Apple-Store-TQ-53-3291-1798858261.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=4xm2WYfsfGqicS8NYOi2ZQ"
+    },
+    {
+      "id": "https://vnexpress.net/kinh-do-cua-hai-trieu-dinh-va-tien-le-nam-o-tinh-nao-ngay-nay-5160942.html",
+      "title": "Kinh đô của hai triều Đinh và Tiền Lê nằm ở tỉnh nào ngày nay?",
+      "summary": "Từng là trung tâm chính trị của Đại Cồ Việt trong thế kỷ X, vùng đất này gắn với hai triều đại đầu tiên sau thời kỳ Bắc thuộc.",
+      "link": "https://vnexpress.net/kinh-do-cua-hai-trieu-dinh-va-tien-le-nam-o-tinh-nao-ngay-nay-5160942.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2027-01-02T05:00:00+00:00",
+      "category": "society",
+      "tags": [
+        "CongNghe"
+      ],
+      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/28/Document-1798429886-9780-1798430137.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=ZkVQRo5adXv7UJ51RrWb5Q"
+    },
+    {
+      "id": "https://vnexpress.net/sa-tang-chau-khi-nao-can-phau-thuat-5162531.html",
+      "title": "Sa tạng chậu khi nào cần phẫu thuật?",
+      "summary": "Phụ nữ bị sa tạng chậu được phẫu thuật khi triệu chứng nặng, ảnh hưởng sinh hoạt hoặc không cải thiện sau các phương pháp điều trị bảo tồn.",
+      "link": "https://vnexpress.net/sa-tang-chau-khi-nao-can-phau-thuat-5162531.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2027-01-02T05:00:00+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://vcdn1-suckhoe.vnecdn.net/2027/01/01/image001-1798764953-4522-1798765009.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=gz67kmbCPOyRc1FNqDPlcg"
+    },
+    {
+      "id": "https://vnexpress.net/vi-sao-chay-bo-thuong-xuyen-giup-giam-can-5162480.html",
+      "title": "Vì sao chạy bộ thường xuyên giúp giảm cân?",
+      "summary": "Chạy bộ giúp đốt cháy lượng calo lớn trong thời gian ngắn, thúc đẩy giảm mỡ nội tạng và duy trì hiệu quả trao đổi chất sau khi tập luyện.",
+      "link": "https://vnexpress.net/vi-sao-chay-bo-thuong-xuyen-giup-giam-can-5162480.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2027-01-02T05:00:00+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/31/chaythu-1798729022-9120-1798729046.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=8iqc-jSBypHT8BCkSGIinQ"
+    },
+    {
+      "id": "https://vnexpress.net/booking-com-ngung-nhan-dat-phong-noi-dia-o-trung-quoc-5162797.html",
+      "title": "Booking.com ngừng nhận đặt phòng nội địa ở Trung Quốc",
+      "summary": "Từ 1/1, người dùng ở Trung Quốc đại lục không thể đặt mới khách sạn trong nước trên Booking.com, khi nền tảng điều chỉnh chiến lược kinh doanh.",
+      "link": "https://vnexpress.net/booking-com-ngung-nhan-dat-phong-noi-dia-o-trung-quoc-5162797.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2027-01-02T04:44:09+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://vcdn1-dulich.vnecdn.net/2027/01/02/ben-thuong-hai-trung-quoc-1798-1925-9350-1798865049.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=HTC7pIW6H1wQLYz0iY_bKQ"
+    },
+    {
+      "id": "https://bnews.vn/cac-hang-hang-khong-viet-khong-khai-thac-duong-bay-qua-khong-phan-israel-va-iran/469647.html",
+      "title": "Các hãng hàng không Việt không khai thác đường bay qua không phận Israel và Iran",
+      "summary": "Đại diện Hãng hàng không quốc gia Việt Nam (Vietnam Airlines) cho hay, hiện các chuyến bay đến châu Âu của Vietnam Airlines khai thác bình thường, không bị ảnh hưởng bởi khu vực có chiến sự.",
+      "link": "https://bnews.vn/cac-hang-hang-khong-viet-khong-khai-thac-duong-bay-qua-khong-phan-israel-va-iran/469647.html",
+      "source": "Bnews – Kinh tế Việt Nam",
+      "publishedAt": "2027-01-02T04:34:24+00:00",
+      "category": "economy",
+      "tags": [
+        "CongNghe"
+      ],
+      "image": null
+    },
+    {
+      "id": "https://vnexpress.net/mobifone-lai-ky-luc-sau-khi-ve-voi-bo-cong-an-5162788.html",
+      "title": "MobiFone lãi kỷ lục sau khi về với Bộ Công an",
+      "summary": "Năm 2026, công ty mẹ MobiFone lãi trước thuế hơn 7.500 tỷ đồng - cao nhất từ khi thành lập và sau một năm về với Bộ Công an.",
+      "link": "https://vnexpress.net/mobifone-lai-ky-luc-sau-khi-ve-voi-bo-cong-an-5162788.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2027-01-02T04:31:39+00:00",
+      "category": "society",
+      "tags": [
+        "Thue"
+      ],
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2027/01/02/mobi-1798862668-3000-1798862775.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=5JgJDMuaacv21pU0SKMQQg"
+    },
+    {
+      "id": "https://vnexpress.net/ly-do-ong-trump-tan-cong-iran-ngay-truoc-gio-dang-dan-chu-kiem-soat-quoc-hoi-5162749.html",
+      "title": "Lý do ông Trump tấn công Iran ngay trước giờ đảng Dân chủ kiểm soát quốc hội",
+      "summary": "Quyết định không kích Iran ngay trước khi đảng Dân chủ kiểm soát quốc hội được xem là ván cược chiến lược giúp ông Trump tranh thủ khoảng trống quyền lực cuối cùng.",
+      "link": "https://vnexpress.net/ly-do-ong-trump-tan-cong-iran-ngay-truoc-gio-dang-dan-chu-kiem-soat-quoc-hoi-5162749.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2027-01-02T04:31:03+00:00",
+      "category": "law",
+      "tags": [
+        "ChinhSachMoi"
+      ],
+      "image": "https://vcdn1-vnexpress.vnecdn.net/2027/01/02/AFP-20261230-E3M637Z-v1-HighRe-5450-3154-1798859259.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=6wWMizDVBUaIFFKBn1wmSQ"
+    },
+    {
+      "id": "https://vnexpress.net/hon-2-000-nguoi-sap-bay-lua-nhan-qua-trung-thuong-duoc-trieu-tap-den-toa-5162781.html",
+      "title": "Hơn 2.000 người sập bẫy lừa 'nhận quà trúng thưởng' được triệu tập đến tòa",
+      "summary": "Hơn 2.000 bị hại, chủ yếu là người già, được triệu tập đến phiên xét xử Trần Quang Đạo và đồng phạm mua 1,1 tỷ dữ liệu cá nhân, lừa tặng sản phẩm sức khỏe, chiếm đoạt 40 tỷ.",
+      "link": "https://vnexpress.net/hon-2-000-nguoi-sap-bay-lua-nhan-qua-trung-thuong-duoc-trieu-tap-den-toa-5162781.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2027-01-02T04:20:47+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://vcdn1-vnexpress.vnecdn.net/2027/01/02/1-jpeg-1798862508-7672-1798862993.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=RWOUBn7rRAKm031ygqIQ2g"
+    },
+    {
+      "id": "https://thanhnien.vn/canh-sat-bien-cuu-16-ngu-dan-tren-tau-ca-bi-chay-o-truong-sa-18527010210474677.htm",
+      "title": "Cảnh sát biển cứu 16 ngư dân trên tàu cá bị cháy ở Trường Sa",
+      "summary": "Tàu Cảnh sát biển phối hợp cùng lực lượng chức năng cứu nạn thành công 16 ngư dân trên tàu cá bị bốc cháy trong lúc đang đánh bắt hải sản trên vùng biển thuộc đặc khu Trường Sa.",
+      "link": "https://thanhnien.vn/canh-sat-bien-cuu-16-ngu-dan-tren-tau-ca-bi-chay-o-truong-sa-18527010210474677.htm",
+      "source": "Thanh Niên – Thời sự",
+      "publishedAt": "2027-01-02T04:20:00+00:00",
+      "category": "society",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "https://thanhnien.vn/csgt-tphcm-xu-ly-xe-tron-be-tong-dung-do-tuy-tien-tren-duong-185270102105054509.htm",
+      "title": "CSGT TP.HCM xử lý xe trộn bê tông dừng, đỗ tùy tiện trên đường",
+      "summary": "CSGT TP.HCM tăng cường kiểm tra, xử lý xe trộn bê tông dừng, đỗ sai quy định, gây cản trở lưu thông, tiềm ẩn nguy cơ tai nạn giao thông.",
+      "link": "https://thanhnien.vn/csgt-tphcm-xu-ly-xe-tron-be-tong-dung-do-tuy-tien-tren-duong-185270102105054509.htm",
+      "source": "Thanh Niên – Thời sự",
+      "publishedAt": "2027-01-02T04:18:00+00:00",
+      "category": "society",
+      "tags": [
+        "GiaoThong",
+        "CongNghe"
+      ],
+      "image": null
+    },
+    {
+      "id": "https://thanhnien.vn/hmd-sap-ra-mat-smartphone-giong-iphone-air-nhung-pin-lon-gap-doi-185270102100436934.htm",
+      "title": "HMD sắp ra mắt smartphone giống iPhone Air nhưng pin lớn gấp đôi",
+      "summary": "HMD G55 Pro vừa lộ diện với thiết kế gợi nhớ iPhone Air, nhưng sở hữu viên pin 7.000 mAh lớn hơn đáng kể.",
+      "link": "https://thanhnien.vn/hmd-sap-ra-mat-smartphone-giong-iphone-air-nhung-pin-lon-gap-doi-185270102100436934.htm",
+      "source": "Thanh Niên – Công nghệ",
+      "publishedAt": "2027-01-02T04:11:00+00:00",
+      "category": "technology",
+      "tags": [
+        "CongNghe"
+      ],
+      "image": null
+    },
+    {
+      "id": "https://vnexpress.net/nam-lao-cong-doi-doi-nho-ngoai-hinh-nhu-tai-tu-dien-anh-5161954.html",
+      "title": "Nam lao công đổi đời nhờ ngoại hình 'như tài tử điện ảnh'",
+      "summary": "Hai tháng sau khi nổi tiếng từ một video lái máy lau sàn tại trung tâm thương mại ở Thẩm Dương, ông Chen Jingfu, 54 tuổi, ước tính kiếm được 300.000-450.000 tệ (45.000-67.000 USD) nhờ loạt hợp đồng quảng cáo.",
+      "link": "https://vnexpress.net/nam-lao-cong-doi-doi-nho-ngoai-hinh-nhu-tai-tu-dien-anh-5161954.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2027-01-02T04:08:14+00:00",
+      "category": "society",
+      "tags": [
+        "CongNghe"
+      ],
+      "image": "https://vcdn1-giadinh.vnecdn.net/2026/12/30/a-nh-ma-n-hi-nh-lu-c-179862479-6465-2867-1798624918.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=6pwXS7Vjnw-krMulVlH0MQ"
+    },
+    {
+      "id": "https://bnews.vn/doi-ngoai-viet-nam-2026-chuyen-vi-the-thanh-nguon-luc-phat-trien/469637.html",
+      "title": "Đối ngoại Việt Nam 2026: Chuyển vị thế thành nguồn lực phát triển",
+      "summary": "Muốn đi đến đích, đối ngoại không thể chỉ mở cửa, mà góp phần đưa vào đúng nguồn lực đất nước đang cần; không chỉ tạo cơ hội, mà còn giúp bộ, ngành, địa phương và doanh nghiệp đủ sức nắm lấy cơ hội.",
+      "link": "https://bnews.vn/doi-ngoai-viet-nam-2026-chuyen-vi-the-thanh-nguon-luc-phat-trien/469637.html",
+      "source": "Bnews – Kinh tế Việt Nam",
+      "publishedAt": "2027-01-02T04:08:05+00:00",
+      "category": "economy",
+      "tags": [],
+      "image": null
+    },
+    {
+      "id": "https://vnexpress.net/dai-hoc-kinh-te-luat-quy-doi-ielts-tu-5-0-5162453.html",
+      "title": "Đại học Kinh tế - Luật quy đổi IELTS từ 5.0",
+      "summary": "Năm 2027, Trường Đại học Kinh tế - Luật (UEL) không còn cộng điểm khuyến khích với chứng chỉ ngoại ngữ như IELTS mà chỉ quy đổi sang điểm thi môn Tiếng Anh.",
+      "link": "https://vnexpress.net/dai-hoc-kinh-te-luat-quy-doi-ielts-tu-5-0-5162453.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2027-01-02T04:01:00+00:00",
+      "category": "law",
+      "tags": [
+        "LuatMoi",
+        "ChinhSachMoi"
+      ],
+      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/31/831184361178992117887321035314-9538-1848-1798723561.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=4vvY_CaRw1A16OPsaiNH0A"
+    },
+    {
+      "id": "https://vnexpress.net/canh-tranh-gay-gat-keo-tut-tang-truong-cua-byd-5162743.html",
+      "title": "Cạnh tranh gay gắt kéo tụt tăng trưởng của BYD",
+      "summary": "Chịu sức ép từ cả thị trường nội địa lẫn nước ngoài, BYD năm ngoái chỉ bán được số xe tương đương năm trước đó.",
+      "link": "https://vnexpress.net/canh-tranh-gay-gat-keo-tut-tang-truong-cua-byd-5162743.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2027-01-02T04:00:00+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2027/01/02/2025t160607z-rc2q7habdbow-rtrm-9729-4745-1798853362.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=uCmYwz30sE2vZX-3KCAoZg"
+    },
+    {
+      "id": "https://vnexpress.net/nuoi-phoi-bang-tri-tue-nhan-tao-co-hieu-qua-5162625.html",
+      "title": "Nuôi phôi bằng trí tuệ nhân tạo có hiệu quả?",
+      "summary": "Tôi 40 tuổi, chuẩn bị thụ tinh ống nghiệm. Nuôi phôi bằng công nghệ tích hợp trí tuệ nhân tạo (AI) tăng cơ hội có phôi chất lượng cao không? (Hằng, TP HCM)",
+      "link": "https://vnexpress.net/nuoi-phoi-bang-tri-tue-nhan-tao-co-hieu-qua-5162625.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2027-01-02T04:00:00+00:00",
+      "category": "society",
+      "tags": [
+        "CongNghe"
+      ],
+      "image": "https://vcdn1-suckhoe.vnecdn.net/2027/01/01/time-lapse-1798785169-7562-1798785309.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=MAA1OqtYSyKQ4FhjJsZOKw"
+    },
+    {
+      "id": "https://thanhnien.vn/5-chi-em-gai-la-lao-dong-pho-thong-10-nam-gop-tien-thien-nguyen-o-tphcm-185270101120739593.htm",
+      "title": "5 chị em gái lao động phổ thông 10 năm góp tiền thiện nguyện ở TP.HCM",
+      "summary": "5 thành viên trong gia đình bà Nguyễn Ngọc Liên ở 766 Xô Viết Nghệ Tĩnh, phường Thạnh Mỹ Tây, TP.HCM, tự đóng góp kinh phí, lập nhóm làm thiện nguyện mỗi tháng ít nhất 1 lần.",
+      "link": "https://thanhnien.vn/5-chi-em-gai-la-lao-dong-pho-thong-10-nam-gop-tien-thien-nguyen-o-tphcm-185270101120739593.htm",
+      "source": "Thanh Niên – Thời sự",
+      "publishedAt": "2027-01-02T04:00:00+00:00",
+      "category": "society",
+      "tags": [
+        "LaoDong"
+      ],
+      "image": null
+    },
+    {
+      "id": "https://vnexpress.net/my-israel-tan-cong-27-tinh-cua-iran-5162789-tong-thuat.html",
+      "title": "Mỹ - Israel tiến hành 4 đợt tập kích Iran trong ngày",
+      "summary": "Không quân Israel và Mỹ thực hiện ít nhất 4 đợt không kích vào loạt mục tiêu ở Iran trong ngày đầu tiên nối lại chiến dịch tấn công.",
+      "link": "https://vnexpress.net/my-israel-tan-cong-27-tinh-cua-iran-5162789-tong-thuat.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2027-01-02T03:58:58+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://vcdn1-vnexpress.vnecdn.net/2027/01/02/iSRAEL-1798878499-9393-1798878706.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=rt3zu1We4NT8-xfNvaM_dA&t=image"
+    },
+    {
+      "id": "https://vnexpress.net/ong-trump-my-nham-vao-noi-hop-cua-lanh-tu-toi-cao-iran-5162774.html",
+      "title": "Ông Trump: Mỹ nhắm vào nơi họp của Lãnh tụ Tối cao Iran",
+      "summary": "Tổng thống Trump cho biết Mỹ không kích nhắm vào nơi Lãnh tụ Tối cao Iran đang họp và có 50-70% khả năng ông Mojtaba Khamenei đã thiệt mạng.",
+      "link": "https://vnexpress.net/ong-trump-my-nham-vao-noi-hop-cua-lanh-tu-toi-cao-iran-5162774.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2027-01-02T03:45:03+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://vcdn1-vnexpress.vnecdn.net/2027/01/02/mojtaba-khamenei-jpeg-17988603-8827-6161-1798860760.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=S0_QyZ0QHpGZzWYWjuvqmA"
+    },
+    {
+      "id": "https://vnexpress.net/bi-bat-sau-khi-ban-chet-hang-xom-mo-cua-nham-nha-5162777.html",
+      "title": "Bị bắt sau khi bắn chết hàng xóm 'mở cửa nhầm nhà'",
+      "summary": "Christopher Penn, 64 tuổi, bị bắt vì cáo buộc bắn chết người hàng xóm vô tình tìm cách mở cửa nhà ông ta vì nhầm đó là nhà mình.",
+      "link": "https://vnexpress.net/bi-bat-sau-khi-ban-chet-hang-xom-mo-cua-nham-nha-5162777.html",
+      "source": "VnExpress – Tin mới",
+      "publishedAt": "2027-01-02T03:35:51+00:00",
+      "category": "society",
+      "tags": [],
+      "image": "https://vcdn1-vnexpress.vnecdn.net/2027/01/02/christopher-penn-richard-thoma-6627-4127-1798859752.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Mnldz5iO4pD9GUt5X43GHw"
+    },
+    {
+      "id": "https://vnexpress.net/ke-trom-6-tien-an-sa-luoi-tu-manh-moi-cut-dot-ngon-tro-5162772.html",
+      "title": "Kẻ trộm 6 tiền án sa lưới từ manh mối 'cụt đốt ngón trỏ'",
+      "summary": "Từ lời kể của người bán tạp hóa về khách mua túi xách bị cụt đốt ngón tay trỏ bên trái, cảnh sát lần ra Nguyễn Văn Hiền - nghi phạm trộm két sắt có 270 triệu đồng.",
+      "link": "https://vnexpress.net/ke-trom-6-tien-an-sa-luoi-tu-manh-moi-cut-dot-ngon-tro-5162772.html",
+      "source": "VnExpress – Pháp luật",
+      "publishedAt": "2027-01-02T03:29:36+00:00",
+      "category": "law",
+      "tags": [
+        "ChinhSachMoi"
+      ],
+      "image": "https://vcdn1-vnexpress.vnecdn.net/2027/01/02/sieu-trom-bi-bat-1798860476-5969-1798860576.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=x4p-SKFmllAjUUDEcToJdg"
+    },
     {
       "id": "https://vnexpress.net/mien-bac-ret-sau-mau-son-xuong-4-5-do-c-5162761.html",
       "title": "Miền Bắc rét sâu, Mẫu Sơn xuống 4,5 độ C",
@@ -15,7 +962,7 @@
     {
       "id": "https://thanhnien.vn/xom-nha-giau-tram-nam-o-mien-tay-vang-son-va-dot-nat-185270101110555441.htm",
       "title": "'Xóm nhà giàu' trăm năm ở miền Tây: Vàng son và dột nát",
-      "summary": "Giữa vườn chuối, vườn dừa ở xã Thuận Mỹ (Tây Ninh), có những mái ngói âm dương trầm mặc trên những ngôi nhà đã đứng đó thế hơn một thế kỷ. Người dân gọi nơi đây là 'xóm nhà giàu' Thanh Phú Long.",
+      "summary": "Giữa vườn chuối, vườn dừa ở xã Thuận Mỹ (Tây Ninh), có những mái ngói âm dương trầm mặc trên những ngôi nhà đã đứng đó hơn một thế kỷ. Người dân gọi nơi đây là 'xóm nhà giàu' Thanh Phú Long.",
       "link": "https://thanhnien.vn/xom-nha-giau-tram-nam-o-mien-tay-vang-son-va-dot-nat-185270101110555441.htm",
       "source": "Thanh Niên – Thời sự",
       "publishedAt": "2027-01-02T02:27:00+00:00",
@@ -51,7 +998,7 @@
     },
     {
       "id": "https://vnexpress.net/duong-vao-cang-cat-lai-lot-xac-sau-mo-rong-gap-ba-5161846.html",
-      "title": "Đường vào cảng Cát Lái lột xác sau mở rộng gấp ba",
+      "title": "Đường vào cảng Cát Lái 'lột xác' sau mở rộng gấp ba",
       "summary": "Đoạn đường Nguyễn Thị Định được mở rộng 30 m, tổng vốn hơn 2.000 tỷ đồng giúp giảm ùn tắc khu đông, sẽ khánh thành đầu tháng 1.",
       "link": "https://vnexpress.net/duong-vao-cang-cat-lai-lot-xac-sau-mo-rong-gap-ba-5161846.html",
       "source": "VnExpress – Thời sự",
@@ -105,6 +1052,20 @@
       "category": "society",
       "tags": [],
       "image": null
+    },
+    {
+      "id": "https://vnexpress.net/sep-dang-kiem-nhan-hoi-lo-tron-lenh-truy-na-do-cua-interpol-5162202.html",
+      "title": "Sếp đăng kiểm nhận hối lộ, trốn lệnh truy nã đỏ của Interpol",
+      "summary": "Vũ Xuân Chiến bị cáo buộc khi là Trưởng Chi nhánh đăng kiểm Hà Bắc đã nhận hối lộ để bỏ qua lỗi tàu thủy, sau đó xuất cảnh, bỏ trốn và bị Interpol truy nã đỏ.",
+      "link": "https://vnexpress.net/sep-dang-kiem-nhan-hoi-lo-tron-lenh-truy-na-do-cua-interpol-5162202.html",
+      "source": "VnExpress – Pháp luật",
+      "publishedAt": "2027-01-02T01:00:00+00:00",
+      "category": "law",
+      "tags": [
+        "GiaoThong",
+        "ChinhSachMoi"
+      ],
+      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/31/2aoborn3lv06ovs4h1ac7bnspif2mt-4221-9249-1798693653.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=KidA03azl0kZSGjehNDheA"
     },
     {
       "id": "https://thanhnien.vn/khong-can-may-euv-trung-quoc-thu-nghiem-cong-nghe-che-tao-chip-4-nm-185270101212714311.htm",
@@ -350,13 +1311,13 @@
       "title": "Chặn điều hướng xe xăng vào vùng phát thải thấp",
       "summary": "Các nền tảng gọi xe, giao hàng công nghệ như Grab, Be, GSM, Lalamove... phải tắt tính năng nhận chuyến và điều hướng tránh khu vực vùng phát thải thấp tại Hà Nội đối với xe máy xăng và ôtô không đạt chuẩn.",
       "link": "https://vnexpress.net/chan-dieu-huong-xe-xang-vao-vung-phat-thai-thap-5162671.html",
-      "source": "VnExpress – Tin mới",
+      "source": "VnExpress – Thời sự",
       "publishedAt": "2027-01-01T10:47:20+00:00",
       "category": "society",
       "tags": [
         "CongNghe"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2027/01/01/1U0A5553JPG-1798797345-3224-1798797351.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=uFUycMffGlSz_FITWCW0oA"
+      "image": "https://vcdn1-vnexpress.vnecdn.net/2027/01/01/anh01-1798811933-2892-1798811939.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=2fMe1K1syth8GtaEaxPjsg"
     },
     {
       "id": "https://thanhnien.vn/ban-do-so-made-in-viet-nam-co-canh-bao-giao-thong-canh-tranh-google-maps-185270101152015553.htm",
@@ -377,13 +1338,13 @@
       "title": "Cầu vượt đầu tiên trên vành đai 1 Hà Nội thông xe",
       "summary": "Cầu vượt Láng Hạ - Giảng Võ được đưa vào khai thác hôm nay, trong khi cầu vượt Nguyễn Chí Thanh dự kiến thông xe trước Tết Nguyên đán.",
       "link": "https://vnexpress.net/cau-vuot-dau-tien-tren-vanh-dai-1-ha-noi-thong-xe-5162665.html",
-      "source": "VnExpress – Tin mới",
+      "source": "VnExpress – Thời sự",
       "publishedAt": "2027-01-01T10:31:07+00:00",
       "category": "society",
       "tags": [
         "CongNghe"
       ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2027/01/01/C91R9974JPG-1798795766-1531-1798795862.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=HHxmw-kAAdrpH8xGXqSgag"
+      "image": "https://vcdn1-vnexpress.vnecdn.net/2027/01/01/xe-jfif-1798815457-8007-1798815463.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=lQceq8huS1KsvlH23L_BFQ"
     },
     {
       "id": "https://vnexpress.net/nu-hacker-nga-bi-truy-na-vi-cao-buoc-tan-cong-tu-lanh-sieu-thi-chau-au-5162668.html",
@@ -579,7 +1540,7 @@
       "title": "Loạt ôtô bị ném đá trên cao tốc Cần Thơ - Cà Mau",
       "summary": "Nhiều ôtô chạy trên cao tốc qua khu vực xã Vĩnh Thuận Đông (Hậu Giang cũ, nay là Cần Thơ) bị trúng đá, chai khiến vỡ kính, trầy xước, một tài xế bị thương.",
       "link": "https://vnexpress.net/loat-oto-bi-nem-da-tren-cao-toc-can-tho-ca-mau-5162653.html",
-      "source": "VnExpress – Tin mới",
+      "source": "VnExpress – Thời sự",
       "publishedAt": "2027-01-01T09:24:39+00:00",
       "category": "society",
       "tags": [
@@ -605,11 +1566,12 @@
       "title": "Hai hướng dẫn viên Hàn Quốc bị khởi tố vì buôn lậu thuốc lá điện tử",
       "summary": "Hai hướng dẫn viên du lịch Hàn Quốc bị khởi tố với cáo buộc buôn lậu 4.300 gói dung dịch và 424 cây thuốc lá nung nóng qua sân bay.",
       "link": "https://vnexpress.net/hai-huong-dan-vien-han-quoc-bi-khoi-to-vi-buon-lau-thuoc-la-dien-tu-5162639.html",
-      "source": "VnExpress – Tin mới",
+      "source": "VnExpress – Pháp luật",
       "publishedAt": "2027-01-01T09:18:26+00:00",
-      "category": "society",
+      "category": "law",
       "tags": [
-        "CongNghe"
+        "CongNghe",
+        "ChinhSachMoi"
       ],
       "image": "https://vcdn1-vnexpress.vnecdn.net/2027/01/01/anh-man-hinh-luc-1798787269-4174-1798787284.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=zeoJR0bpGBDZusohVmpwNg"
     },
@@ -629,10 +1591,12 @@
       "title": "Bịa tin '21 người nhiễm HIV dùng hung khí lây bệnh' để câu view",
       "summary": "Trần Hoàng Vũ bị cáo buộc đăng tin về nhóm 21 thanh niên nhiễm HIV dùng hung khí tấn công người dân để lây bệnh nhằm câu view.",
       "link": "https://vnexpress.net/bia-tin-21-nguoi-nhiem-hiv-dung-hung-khi-lay-benh-de-cau-view-5162659.html",
-      "source": "VnExpress – Tin mới",
+      "source": "VnExpress – Pháp luật",
       "publishedAt": "2027-01-01T09:11:12+00:00",
-      "category": "society",
-      "tags": [],
+      "category": "law",
+      "tags": [
+        "ChinhSachMoi"
+      ],
       "image": "https://vcdn1-vnexpress.vnecdn.net/2027/01/01/tranhoangvu-1798793769-7795-1798793966.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=2VuUH_ulPG5pwpjqtHxcbw"
     },
     {
@@ -872,7 +1836,7 @@
       "title": "Thủ tướng muốn quản lý nguyên liệu đến từng bữa ăn người dân",
       "summary": "Thủ tướng yêu cầu quản lý an toàn thực phẩm và chất độc hại phải xuyên suốt từ gốc, nguồn nguyên liệu, hộ sản xuất đến từng bữa ăn của người dân.",
       "link": "https://vnexpress.net/thu-tuong-muon-quan-ly-nguyen-lieu-den-tung-bua-an-nguoi-dan-5162630.html",
-      "source": "VnExpress – Tin mới",
+      "source": "VnExpress – Thời sự",
       "publishedAt": "2027-01-01T07:48:42+00:00",
       "category": "society",
       "tags": [],
@@ -894,7 +1858,7 @@
       "title": "Hơn 1.000 người Phú Thọ trở thành công dân Thủ đô",
       "summary": "TP Hà Nội tổ chức thành lập thôn, các tổ chức chính trị - xã hội tại hai thôn Mom và Bu Chằm (xã Thịnh Minh, tỉnh Phú Thọ) và chào đón hơn 1.000 nhân khẩu trở thành công dân Thủ đô.",
       "link": "https://vnexpress.net/hon-1-000-nguoi-phu-tho-tro-thanh-cong-dan-thu-do-5162637.html",
-      "source": "VnExpress – Tin mới",
+      "source": "VnExpress – Thời sự",
       "publishedAt": "2027-01-01T07:34:48+00:00",
       "category": "society",
       "tags": [
@@ -946,7 +1910,7 @@
       "title": "Phú Quốc được xếp loại đặc khu cao nhất",
       "summary": "Bộ Nội vụ xếp Phú Quốc vào nhóm đặc khu loại đặc biệt, mức cao nhất trong hệ thống phân loại đơn vị hành chính cấp xã.",
       "link": "https://vnexpress.net/phu-quoc-duoc-xep-loai-dac-khu-cao-nhat-5162632.html",
-      "source": "VnExpress – Tin mới",
+      "source": "VnExpress – Thời sự",
       "publishedAt": "2027-01-01T07:12:27+00:00",
       "category": "society",
       "tags": [],
@@ -1041,7 +2005,7 @@
       "title": "Cán bộ đổi mới gặp rủi ro có thể được miễn kỷ luật",
       "summary": "Cán bộ nghiên cứu khoa học, phát triển công nghệ và đổi mới, sáng tạo, chuyển đổi số gặp rủi ro, thiệt hại có thể được loại trừ trách nhiệm kỷ luật.",
       "link": "https://vnexpress.net/can-bo-doi-moi-gap-rui-ro-co-the-duoc-mien-ky-luat-5162617.html",
-      "source": "VnExpress – Tin mới",
+      "source": "VnExpress – Thời sự",
       "publishedAt": "2027-01-01T06:47:24+00:00",
       "category": "law",
       "tags": [
@@ -11222,968 +12186,6 @@
         "CongNghe"
       ],
       "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/26/a-nh-ma-n-hi-nh-lu-c-179830196-2977-1250-1798302080.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=bKWVTErbO69iiXRrzHqaIA"
-    },
-    {
-      "id": "https://vnexpress.net/tim-thay-sung-than-cong-hon-300-tuoi-duoi-pha-tam-giang-5160599.html",
-      "title": "Tìm thấy súng thần công hơn 300 tuổi dưới phá Tam Giang",
-      "summary": "Khẩu súng thần công bằng đồng, đúc khoảng giữa thế kỷ XVII, vừa được ngư dân phát hiện dưới đáy phá Tam Giang và tự nguyện giao nộp cho bảo tàng.",
-      "link": "https://vnexpress.net/tim-thay-sung-than-cong-hon-300-tuoi-duoi-pha-tam-giang-5160599.html",
-      "source": "VnExpress – Thời sự",
-      "publishedAt": "2026-12-26T16:48:48+00:00",
-      "category": "society",
-      "tags": [],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/26/2-1798302755-6651-1798303109.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Bbuijxfc-GjO-oj5S39LJg"
-    },
-    {
-      "id": "https://thanhnien.vn/bo-ngoai-giao-ra-cong-dien-ve-pho-bien-chinh-sach-go-vuong-thue-toi-kieu-bao-185261226212220417.htm",
-      "title": "Bộ Ngoại giao ra công điện về phổ biến chính sách gỡ vướng thuế tới kiều bào",
-      "summary": "Thực hiện chỉ đạo của Thủ tướng Lê Minh Hưng sau khi Chính phủ ban hành Nghị quyết số 51/2026 tháo gỡ vướng mắc về tạm hoãn xuất cảnh do nghĩa vụ thuế, Bộ Ngoại giao đã có công điện yêu cầu các cơ quan đại diện Việt Nam ở nước ngoài khẩn trương phổ biến chính sách tới kiều bào.",
-      "link": "https://thanhnien.vn/bo-ngoai-giao-ra-cong-dien-ve-pho-bien-chinh-sach-go-vuong-thue-toi-kieu-bao-185261226212220417.htm",
-      "source": "Thanh Niên – Thời sự",
-      "publishedAt": "2026-12-26T14:58:00+00:00",
-      "category": "law",
-      "tags": [
-        "ChinhSachMoi",
-        "Thue"
-      ],
-      "image": null
-    },
-    {
-      "id": "https://bnews.vn/chuyen-bo-cong-an-ho-so-cac-sai-pham-tai-du-an-khu-du-lich-va-giai-tri-song-lo-o-khanh-hoa/468799.html",
-      "title": "Chuyển Bộ Công an hồ sơ các sai phạm tại dự án Khu du lịch và giải trí Sông Lô ở Khánh Hòa",
-      "summary": "Thanh tra Chính phủ công bố thông báo kết luận thanh tra dự án khu du lịch và giải trí Sông Lô (khu du lịch và giải trí Nha Trang) tại tỉnh Khánh Hòa, do Công ty cổ phần Hoàn Cầu Nha Trang làm chủ đầu tư.",
-      "link": "https://bnews.vn/chuyen-bo-cong-an-ho-so-cac-sai-pham-tai-du-an-khu-du-lich-va-giai-tri-song-lo-o-khanh-hoa/468799.html",
-      "source": "Bnews – Kinh tế Việt Nam",
-      "publishedAt": "2026-12-26T14:34:21+00:00",
-      "category": "law",
-      "tags": [
-        "CongNghe",
-        "ChinhSachMoi"
-      ],
-      "image": null
-    },
-    {
-      "id": "https://vnexpress.net/ca-sau-25-kg-xuat-hien-trong-khu-dan-cu-o-dong-thap-5160582.html",
-      "title": "Cá sấu 25 kg xuất hiện trong khu dân cư ở Đồng Tháp",
-      "summary": "Cá sấu dài 1,5 m, nặng 25 kg bị người dân xã Mỹ An Hưng bắt giữ khi bò lên bờ sông Mương Kinh, nghi sổng chuồng từ nơi khác.",
-      "link": "https://vnexpress.net/ca-sau-25-kg-xuat-hien-trong-khu-dan-cu-o-dong-thap-5160582.html",
-      "source": "VnExpress – Thời sự",
-      "publishedAt": "2026-12-26T14:23:03+00:00",
-      "category": "society",
-      "tags": [],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/26/1798267449399-fec445a83a351bff-8811-3457-1798294202.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=ZIJLjFxm3Unti7w8-WBUGA"
-    },
-    {
-      "id": "https://thanhnien.vn/thang-may-khach-san-o-tphcm-roi-tu-tang-9-khien-6-nguoi-bi-gay-xuong-chan-185261226210259666.htm",
-      "title": "Thang máy khách sạn ở TP.HCM rơi từ tầng 9 khiến 6 người bị gãy xương chân",
-      "summary": "Nhóm 8 du khách đang di chuyển trong thang máy của một khách sạn ở khu vực Bãi Sau, phường Vũng Tàu thì bất ngờ gặp sự cố rơi thang máy từ tầng 9 xuống tầng G.",
-      "link": "https://thanhnien.vn/thang-may-khach-san-o-tphcm-roi-tu-tang-9-khien-6-nguoi-bi-gay-xuong-chan-185261226210259666.htm",
-      "source": "Thanh Niên – Thời sự",
-      "publishedAt": "2026-12-26T14:23:00+00:00",
-      "category": "society",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "https://vnexpress.net/khu-vuc-bien-gioi-la-khong-gian-phat-trien-va-ket-noi-chien-luoc-cua-dat-nuoc-5160577.html",
-      "title": "'Khu vực biên giới là không gian phát triển và kết nối chiến lược của đất nước'",
-      "summary": "Đại tướng Phan Văn Giang, Phó thủ tướng, Bộ trưởng Quốc phòng nhấn mạnh cần nhìn biên giới đất liền là không gian phát triển và kết nối chiến lược của đất nước.",
-      "link": "https://vnexpress.net/khu-vuc-bien-gioi-la-khong-gian-phat-trien-va-ket-noi-chien-luoc-cua-dat-nuoc-5160577.html",
-      "source": "VnExpress – Thời sự",
-      "publishedAt": "2026-12-26T14:17:33+00:00",
-      "category": "society",
-      "tags": [],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/26/wm1-wm1-btt-1798292182-6623-1798292561.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=wTiK9pTJqLMMLtqrH2L0uw"
-    },
-    {
-      "id": "https://vnexpress.net/thang-may-khach-san-bach-duong-vung-tau-roi-tu-tang-9-5160580.html",
-      "title": "Thang máy khách sạn ở Vũng Tàu rơi từ tầng 9, 7 người bị thương",
-      "summary": "Thang máy chở 8 du khách tại khách sạn trên đường La Văn Cầu, phường Vũng Tàu, bất ngờ rơi từ tầng 9 xuống tầng trệt, khiến 7 người bị thương, chiều 26/12.",
-      "link": "https://vnexpress.net/thang-may-khach-san-bach-duong-vung-tau-roi-tu-tang-9-5160580.html",
-      "source": "VnExpress – Thời sự",
-      "publishedAt": "2026-12-26T13:50:47+00:00",
-      "category": "society",
-      "tags": [],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/26/KhachsanBachDuongVungTau-17982-4758-6438-1798292543.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Od2JkIbmbzO-lAASmHgI0g"
-    },
-    {
-      "id": "https://thanhnien.vn/bang-gia-day-dac-doc-duong-len-dinh-fansipan-185261226203631648.htm",
-      "title": "Băng giá dày đặc dọc đường lên đỉnh Fansipan",
-      "summary": "Băng giá xuất hiện dày đặc dọc đường lên đỉnh Fansipan vào chiều 26.12. Dự báo thời tiết đêm nay và đêm mai 27.12 sẽ là thời điểm rét đạt cường độ mạnh nhất, sẽ còn tiếp tục xuất hiện băng giá, sương muối.",
-      "link": "https://thanhnien.vn/bang-gia-day-dac-doc-duong-len-dinh-fansipan-185261226203631648.htm",
-      "source": "Thanh Niên – Thời sự",
-      "publishedAt": "2026-12-26T13:43:00+00:00",
-      "category": "society",
-      "tags": [
-        "CongNghe"
-      ],
-      "image": null
-    },
-    {
-      "id": "https://vnexpress.net/tra-gop-hai-thang-luong-huu-truoc-tet-dinh-mui-5160570.html",
-      "title": "Trả gộp hai tháng lương hưu trước Tết Đinh Mùi",
-      "summary": "Thủ tướng Lê Minh Hưng yêu cầu Bảo hiểm xã hội Việt Nam chi trả gộp lương hưu và trợ cấp bảo hiểm xã hội tháng 1 và 2 vào kỳ chi trả tháng 1/2027.",
-      "link": "https://vnexpress.net/tra-gop-hai-thang-luong-huu-truoc-tet-dinh-mui-5160570.html",
-      "source": "VnExpress – Thời sự",
-      "publishedAt": "2026-12-26T13:28:35+00:00",
-      "category": "society",
-      "tags": [
-        "BaoHiem",
-        "CongNghe"
-      ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/26/233a2331-1798291674-2074-1798291689.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=wepuPSWoCYJieqIuHZ75EA"
-    },
-    {
-      "id": "https://thanhnien.vn/dien-thoai-hien-dai-lieu-con-can-den-op-lung-185261226164006853.htm",
-      "title": "Điện thoại hiện đại liệu còn cần đến ốp lưng?",
-      "summary": "Điện thoại hiện đại có khả năng chống chịu tốt hơn trước, nhưng liệu những cải tiến này đã đủ để người dùng tự tin bỏ ốp lưng?",
-      "link": "https://thanhnien.vn/dien-thoai-hien-dai-lieu-con-can-den-op-lung-185261226164006853.htm",
-      "source": "Thanh Niên – Công nghệ",
-      "publishedAt": "2026-12-26T13:16:00+00:00",
-      "category": "technology",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "https://bnews.vn/chi-thi-cua-thu-tuong-ve-to-chuc-tet-nguyen-dan-dinh-mui-2027/468793.html",
-      "title": "Chỉ thị của Thủ tướng về tổ chức Tết Nguyên đán Đinh Mùi 2027",
-      "summary": "Thủ tướng Chính phủ Lê Minh Hưng vừa ký Chỉ thị số 43/CT-TTg ngày 26/12/2026 về việc tổ chức Tết Nguyên đán Đinh Mùi năm 2027 vui tươi, lành mạnh, an toàn, tiết kiệm.",
-      "link": "https://bnews.vn/chi-thi-cua-thu-tuong-ve-to-chuc-tet-nguyen-dan-dinh-mui-2027/468793.html",
-      "source": "Bnews – Truyền thông chính sách",
-      "publishedAt": "2026-12-26T13:09:38+00:00",
-      "category": "law",
-      "tags": [
-        "ChinhSachMoi"
-      ],
-      "image": null
-    },
-    {
-      "id": "https://thanhnien.vn/cong-an-tphcm-nam-2026-danh-trung-goc-re-toi-pham-tien-phong-chuyen-doi-so-185261226190404885.htm",
-      "title": "Công an TP.HCM năm 2026: Đánh trúng gốc rễ tội phạm, tiên phong chuyển đổi số",
-      "summary": "Không chỉ giữ vững vai trò 'lá chắn thép' bảo vệ cuộc sống bình yên cho người dân, Công an TP.HCM đã có bước chuyển mình mạnh mẽ từ tư duy quản lý sang an ninh chủ động, toàn diện và kiến tạo phát triển.",
-      "link": "https://thanhnien.vn/cong-an-tphcm-nam-2026-danh-trung-goc-re-toi-pham-tien-phong-chuyen-doi-so-185261226190404885.htm",
-      "source": "Thanh Niên – Pháp luật",
-      "publishedAt": "2026-12-26T12:26:00+00:00",
-      "category": "law",
-      "tags": [
-        "CongNghe",
-        "ChinhSachMoi"
-      ],
-      "image": null
-    },
-    {
-      "id": "https://thanhnien.vn/ninh-binh-phat-4-phu-huynh-giao-xe-cho-con-chua-du-dieu-kien-dieu-khien-18526122618311796.htm",
-      "title": "Ninh Bình phạt 4 phụ huynh giao xe cho con chưa đủ điều kiện điều khiển",
-      "summary": "Trong đêm Noel, Công an tỉnh Ninh Bình phát hiện 12 thanh, thiếu niên từ 15 - 18 tuổi có hành vi tụ tập, điều khiển phương tiện gây rối trật tự công cộng, có biểu hiện đua xe trái phép.",
-      "link": "https://thanhnien.vn/ninh-binh-phat-4-phu-huynh-giao-xe-cho-con-chua-du-dieu-kien-dieu-khien-18526122618311796.htm",
-      "source": "Thanh Niên – Pháp luật",
-      "publishedAt": "2026-12-26T12:09:00+00:00",
-      "category": "law",
-      "tags": [
-        "ChinhSachMoi"
-      ],
-      "image": null
-    },
-    {
-      "id": "https://thanhnien.vn/chi-tra-gop-2-thang-luong-huu-tro-cap-bhxh-truoc-tet-dinh-mui-2027-185261226184102874.htm",
-      "title": "Chi trả gộp 2 tháng lương hưu, trợ cấp BHXH trước tết Đinh Mùi 2027",
-      "summary": "Người hưởng lương hưu và trợ cấp bảo hiểm xã hội hằng tháng sẽ được chi trả gộp 2 tháng (tháng 1 và tháng 2.2027) vào kỳ chi trả tháng 1.2027, tạo điều kiện vui xuân, đón tết Đinh Mùi.",
-      "link": "https://thanhnien.vn/chi-tra-gop-2-thang-luong-huu-tro-cap-bhxh-truoc-tet-dinh-mui-2027-185261226184102874.htm",
-      "source": "Thanh Niên – Thời sự",
-      "publishedAt": "2026-12-26T12:01:00+00:00",
-      "category": "society",
-      "tags": [
-        "BaoHiem"
-      ],
-      "image": null
-    },
-    {
-      "id": "https://vnexpress.net/bang-phu-kin-dinh-fansipan-5160551.html",
-      "title": "Băng phủ kín đỉnh Fansipan",
-      "summary": "Băng phủ từ độ cao 2.400 lên đỉnh Fansipan trong đợt không khí lạnh mạnh, nhiệt độ tại đây xuống 0 độ C, Sa Pa xuống 5,4 độ, Mẫu Sơn 3,4 độ.",
-      "link": "https://vnexpress.net/bang-phu-kin-dinh-fansipan-5160551.html",
-      "source": "VnExpress – Thời sự",
-      "publishedAt": "2026-12-26T11:24:49+00:00",
-      "category": "society",
-      "tags": [],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/26/980796556-n-1798278632-5354-1798278641.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=zLxovvenvtO4Bd1ovIyssA"
-    },
-    {
-      "id": "https://thanhnien.vn/phuong-o-ninh-binh-huy-ket-qua-dau-gia-41-lo-dat-trong-nua-thang-185261226180241761.htm",
-      "title": "Phường ở Ninh Bình hủy kết quả đấu giá 41 lô đất trong nửa tháng",
-      "summary": "UBND phường Tiên Sơn (Ninh Bình) vừa hủy kết quả trúng đấu giá 20 lô đất trị giá hơn 66 tỉ đồng do 14 người trúng đấu giá không nộp đủ tiền. Đây là lần thứ 2 trong nửa tháng phường này hủy kết quả đấu giá đất với tổng cộng 41 lô.",
-      "link": "https://thanhnien.vn/phuong-o-ninh-binh-huy-ket-qua-dau-gia-41-lo-dat-trong-nua-thang-185261226180241761.htm",
-      "source": "Thanh Niên – Thời sự",
-      "publishedAt": "2026-12-26T11:21:00+00:00",
-      "category": "society",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "https://thanhnien.vn/chinh-thuc-bo-tem-kiem-dinh-tren-kinh-o-to-tu-112027-185261226180522665.htm",
-      "title": "Chính thức bỏ tem kiểm định trên kính ô tô từ 1.1.2027",
-      "summary": "Cục Đăng kiểm cho biết, bắt đầu từ ngày 1.1.2027, các đơn vị đăng kiểm không tiếp tục in và dán tem kiểm định trên kính lái phương tiện.",
-      "link": "https://thanhnien.vn/chinh-thuc-bo-tem-kiem-dinh-tren-kinh-o-to-tu-112027-185261226180522665.htm",
-      "source": "Thanh Niên – Thời sự",
-      "publishedAt": "2026-12-26T11:16:00+00:00",
-      "category": "society",
-      "tags": [
-        "GiaoThong"
-      ],
-      "image": null
-    },
-    {
-      "id": "https://thanhnien.vn/chay-lon-tai-kho-vai-o-tphcm-185261226174638562.htm",
-      "title": "Cháy lớn tại kho vải ở TP.HCM",
-      "summary": "Chiều 26.12, lực lượng Cảnh sát PCCC và Cứu nạn cứu hộ Công an TP.HCM huy động nhiều phương tiện cùng máy bơm công suất lớn dập tắt vụ cháy kho vải trên địa bàn xã Xuân Thới Sơn.",
-      "link": "https://thanhnien.vn/chay-lon-tai-kho-vai-o-tphcm-185261226174638562.htm",
-      "source": "Thanh Niên – Thời sự",
-      "publishedAt": "2026-12-26T11:15:00+00:00",
-      "category": "society",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "https://thanhnien.vn/thanh-tra-chinh-phu-diem-mat-dau-hieu-vi-pham-loat-cong-trinh-tram-ti-tai-phu-tho-185261226160118162.htm",
-      "title": "Thanh tra Chính phủ 'điểm mặt' dấu hiệu vi phạm loạt công trình trăm tỉ tại Phú Thọ",
-      "summary": "Thanh tra Chính phủ kiến nghị tỉnh Phú Thọ tiếp nhận hồ sơ, chỉ đạo kiểm tra, điều tra để xử lý nghiêm vi phạm liên quan loạt công trình trị giá hàng trăm tỉ đồng.",
-      "link": "https://thanhnien.vn/thanh-tra-chinh-phu-diem-mat-dau-hieu-vi-pham-loat-cong-trinh-tram-ti-tai-phu-tho-185261226160118162.htm",
-      "source": "Thanh Niên – Thời sự",
-      "publishedAt": "2026-12-26T11:13:00+00:00",
-      "category": "law",
-      "tags": [
-        "ChinhSachMoi"
-      ],
-      "image": null
-    },
-    {
-      "id": "https://thanhnien.vn/san-tien-so-lon-nhat-nuoc-my-coinbase-bi-hack-vao-ngay-giang-sinh-185261226171326395.htm",
-      "title": "Sàn tiền số lớn nhất nước Mỹ Coinbase bị hack vào ngày Giáng sinh",
-      "summary": "Coinbase, sàn tiền số lớn nhất nước Mỹ, xác nhận bị tấn công ngay trong Giáng sinh. Một số công ty phân tích ước tính thiệt hại khoảng 80 triệu USD.",
-      "link": "https://thanhnien.vn/san-tien-so-lon-nhat-nuoc-my-coinbase-bi-hack-vao-ngay-giang-sinh-185261226171326395.htm",
-      "source": "Thanh Niên – Công nghệ",
-      "publishedAt": "2026-12-26T10:54:00+00:00",
-      "category": "technology",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "https://bnews.vn/khai-thac-du-dia-mo-thi-truong-xuat-khau-ngay-tu-dau-nam-2027/468768.html",
-      "title": "Khai thác dư địa, mở thị trường xuất khẩu ngay từ đầu năm 2027",
-      "summary": "Năm 2027, tỉnh Vĩnh Long đặt mục tiêu tăng trưởng tổng sản phẩm trên địa bàn (GRDP) đạt 10,2%.",
-      "link": "https://bnews.vn/khai-thac-du-dia-mo-thi-truong-xuat-khau-ngay-tu-dau-nam-2027/468768.html",
-      "source": "Bnews – Kinh tế Việt Nam",
-      "publishedAt": "2026-12-26T10:42:34+00:00",
-      "category": "economy",
-      "tags": [
-        "CongNghe"
-      ],
-      "image": null
-    },
-    {
-      "id": "https://vnexpress.net/cong-an-tp-hcm-bat-455-nghi-pham-ma-tuy-12-nguoi-nuoc-ngoai-mang-lenh-truy-na-5160498.html",
-      "title": "Công an TP HCM bắt 455 nghi phạm ma túy, 12 người nước ngoài mang lệnh truy nã",
-      "summary": "Trong 11 ngày cao điểm trấn áp tội phạm, cảnh sát làm việc với 455 người liên quan ma túy, trong đó 15 người bị truy nã, thu hơn 40 kg ma túy trị giá trên 10 tỷ đồng.",
-      "link": "https://vnexpress.net/cong-an-tp-hcm-bat-455-nghi-pham-ma-tuy-12-nguoi-nuoc-ngoai-mang-lenh-truy-na-5160498.html",
-      "source": "VnExpress – Pháp luật",
-      "publishedAt": "2026-12-26T10:34:26+00:00",
-      "category": "law",
-      "tags": [
-        "ChinhSachMoi"
-      ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/26/179826782477964895783762391287-8061-4973-1798279555.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=P25km6MteNEvk3psgjsLZg"
-    },
-    {
-      "id": "https://thanhnien.vn/cong-an-tphcm-bat-455-nguoi-co-15-nguoi-bi-truy-na-185261226171133226.htm",
-      "title": "Công an TP.HCM bắt 455 người liên quan ma túy, có 15 người bị truy nã",
-      "summary": "Công an TP.HCM bắt giữ, làm việc với 455 người liên quan ma túy, trong đó có 12 người bị truy nã ở nước ngoài, thu giữ số ma túy trị giá hơn 10 tỉ đồng.",
-      "link": "https://thanhnien.vn/cong-an-tphcm-bat-455-nguoi-co-15-nguoi-bi-truy-na-185261226171133226.htm",
-      "source": "Thanh Niên – Thời sự",
-      "publishedAt": "2026-12-26T10:19:00+00:00",
-      "category": "society",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "https://bnews.vn/quy-hoach-khoang-san-nhom-i-thoi-ky-2021-2030-tam-nhin-den-nam-2050/468767.html",
-      "title": "Quy hoạch khoáng sản nhóm I thời kỳ 2021 - 2030, tầm nhìn đến năm 2050",
-      "summary": "Phó Thủ tướng Thường trực Phạm Gia Túc vừa ký Quyết định số 2599/QĐ-TTg ngày 25/12/2026 của Thủ tướng Chính phủ phê duyệt Quy hoạch khoáng sản nhóm I thời kỳ 2021 - 2030, tầm nhìn đến năm 2050 (Quy hoạch).",
-      "link": "https://bnews.vn/quy-hoach-khoang-san-nhom-i-thoi-ky-2021-2030-tam-nhin-den-nam-2050/468767.html",
-      "source": "Bnews – Truyền thông chính sách",
-      "publishedAt": "2026-12-26T10:16:19+00:00",
-      "category": "law",
-      "tags": [
-        "ChinhSachMoi"
-      ],
-      "image": null
-    },
-    {
-      "id": "https://thanhnien.vn/can-tho-ky-ket-hop-tac-tap-doan-phuong-trang-va-kim-long-motor-185261226165201327.htm",
-      "title": "Cần Thơ ký kết hợp tác Tập đoàn Phương Trang và Kim Long Motor",
-      "summary": "Hợp tác 3 bên hướng tới việc phát huy năng lực của các doanh nghiệp 'đầu tàu' trong lĩnh vực thế mạnh, góp phần kiến tạo động lực tăng trưởng mới cho Cần Thơ.",
-      "link": "https://thanhnien.vn/can-tho-ky-ket-hop-tac-tap-doan-phuong-trang-va-kim-long-motor-185261226165201327.htm",
-      "source": "Thanh Niên – Thời sự",
-      "publishedAt": "2026-12-26T10:14:00+00:00",
-      "category": "society",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "https://bnews.vn/xuat-khau-thuy-san-can-tho-tang-manh-dong-gop-hon-2-4-ty-usd/468760.html",
-      "title": "Xuất khẩu thủy sản Cần Thơ tăng mạnh, đóng góp hơn 2,4 tỷ USD",
-      "summary": "Lĩnh vực thủy sản được xác định là nhiệm vụ đột phá trong tăng trưởng kinh tế khu vực I. Cần Thơ đặt mục tiêu tăng trưởng thủy sản năm 2027 gần 8%.",
-      "link": "https://bnews.vn/xuat-khau-thuy-san-can-tho-tang-manh-dong-gop-hon-2-4-ty-usd/468760.html",
-      "source": "Bnews – Kinh tế Việt Nam",
-      "publishedAt": "2026-12-26T09:51:37+00:00",
-      "category": "economy",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "https://vnexpress.net/thu-tuong-yeu-cau-giam-chi-phi-logistics-tang-toc-giai-ngan-dau-tu-cong-5160499.html",
-      "title": "Thủ tướng yêu cầu giảm chi phí logistics, tăng tốc giải ngân đầu tư công",
-      "summary": "Thủ tướng Lê Minh Hưng yêu cầu một trong các nhiệm vụ của Bộ Xây dựng trong năm 2027 là phải giảm chi phí logistics để tăng sức cạnh tranh cho nền kinh tế.",
-      "link": "https://vnexpress.net/thu-tuong-yeu-cau-giam-chi-phi-logistics-tang-toc-giai-ngan-dau-tu-cong-5160499.html",
-      "source": "VnExpress – Thời sự",
-      "publishedAt": "2026-12-26T09:07:33+00:00",
-      "category": "society",
-      "tags": [],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/26/179825582085138967446807756935-5423-2044-1798291824.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=0-iqbHoMBeBeu2U82FUUIA"
-    },
-    {
-      "id": "https://thanhnien.vn/cong-an-phuong-binh-tan-bac-bo-thong-tin-sai-su-that-tren-mang-xa-hoi-185261226150822937.htm",
-      "title": "Công an phường Bình Tân bác bỏ thông tin sai sự thật trên mạng xã hội",
-      "summary": "Công an phường Bình Tân (TP.HCM) chính thức bác bỏ thông tin sai sự thật lan truyền trên mạng xã hội về việc xuất hiện nhóm đối tượng cầm dao, xâm hại người đi đường gây hoang mang dư luận.",
-      "link": "https://thanhnien.vn/cong-an-phuong-binh-tan-bac-bo-thong-tin-sai-su-that-tren-mang-xa-hoi-185261226150822937.htm",
-      "source": "Thanh Niên – Pháp luật",
-      "publishedAt": "2026-12-26T08:22:00+00:00",
-      "category": "law",
-      "tags": [
-        "CongNghe",
-        "ChinhSachMoi"
-      ],
-      "image": null
-    },
-    {
-      "id": "https://thanhnien.vn/tphcm-du-kien-boi-thuong-gan-73-trieu-m-mo-duong-lien-cang-cat-lai-185261226140837108.htm",
-      "title": "TP.HCM dự kiến bồi thường gần 73 triệu/m² mở đường liên cảng Cát Lái",
-      "summary": "Phường Long Trường (TP.HCM) dự kiến thu hồi hơn 286.000 m² đất để làm đường liên cảng Cát Lái, giá bồi thường cao nhất gần 73 triệu đồng/m².",
-      "link": "https://thanhnien.vn/tphcm-du-kien-boi-thuong-gan-73-trieu-m-mo-duong-lien-cang-cat-lai-185261226140837108.htm",
-      "source": "Thanh Niên – Thời sự",
-      "publishedAt": "2026-12-26T08:19:00+00:00",
-      "category": "society",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "https://thanhnien.vn/thu-doan-cuu-chu-tich-bat-dong-san-phu-hong-thinh-chiem-doat-214-ti-185261226143013957.htm",
-      "title": "Thủ đoạn cựu chủ tịch Bất động sản Phú Hồng Thịnh chiếm đoạt 214 tỉ",
-      "summary": "Theo kết luận điều tra, sau khi nhận 1.206 tỉ đồng đi mua đất giúp đối tác, cựu Chủ tịch HĐQT Công ty cổ phần Bất động sản Phú Hồng Thịnh đã bưng bít thông tin, kê khống giá giao dịch thực tế nhằm chiếm đoạt hơn 214 tỉ đồng.",
-      "link": "https://thanhnien.vn/thu-doan-cuu-chu-tich-bat-dong-san-phu-hong-thinh-chiem-doat-214-ti-185261226143013957.htm",
-      "source": "Thanh Niên – Pháp luật",
-      "publishedAt": "2026-12-26T08:17:00+00:00",
-      "category": "law",
-      "tags": [
-        "ChinhSachMoi"
-      ],
-      "image": null
-    },
-    {
-      "id": "https://thanhnien.vn/ly-do-may-in-cu-la-muc-tieu-hang-dau-cua-tin-tac-18526122613461939.htm",
-      "title": "Lý do máy in cũ là mục tiêu hàng đầu của tin tặc",
-      "summary": "Nếu rơi vào tay kẻ xấu, một chiếc máy in kết nối internet có thể trở thành lối vào toàn bộ mạng lưới cùng nhiều thông tin riêng tư của người dùng.",
-      "link": "https://thanhnien.vn/ly-do-may-in-cu-la-muc-tieu-hang-dau-cua-tin-tac-18526122613461939.htm",
-      "source": "Thanh Niên – Công nghệ",
-      "publishedAt": "2026-12-26T08:13:00+00:00",
-      "category": "technology",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "https://thanhnien.vn/tphcm-ra-mat-san-pham-du-lich-bay-du-luon-ngam-canh-nui-dinh-185261226141317613.htm",
-      "title": "TP.HCM ra mắt sản phẩm du lịch bay dù lượn ngắm cảnh núi Dinh",
-      "summary": "Với sản phẩm du lịch bay dù lượn và dù lượn có động cơ vừa được ra mắt tại phường Tân Hải (TP.HCM), du khách sẽ có thêm cơ hội khám phá vẻ đẹp của núi Dinh từ trên cao.",
-      "link": "https://thanhnien.vn/tphcm-ra-mat-san-pham-du-lich-bay-du-luon-ngam-canh-nui-dinh-185261226141317613.htm",
-      "source": "Thanh Niên – Thời sự",
-      "publishedAt": "2026-12-26T07:59:00+00:00",
-      "category": "society",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "https://thanhnien.vn/giu-gin-ban-sac-van-hoa-viet-nam-truoc-suc-ep-cua-cong-nghe-so-185261226135233203.htm",
-      "title": "Giữ gìn bản sắc văn hóa Việt Nam trước sức ép của công nghệ số",
-      "summary": "Chuyên gia nhận định, sự phát triển mạnh mẽ của công nghệ số và trí tuệ nhân tạo đặt ra nhiều thách thức trong giữ gìn bản sắc văn hóa, xây dựng con người Việt Nam thời đại mới.",
-      "link": "https://thanhnien.vn/giu-gin-ban-sac-van-hoa-viet-nam-truoc-suc-ep-cua-cong-nghe-so-185261226135233203.htm",
-      "source": "Thanh Niên – Thời sự",
-      "publishedAt": "2026-12-26T07:43:00+00:00",
-      "category": "society",
-      "tags": [
-        "CongNghe"
-      ],
-      "image": null
-    },
-    {
-      "id": "https://vnexpress.net/oto-5-cho-bi-tau-hoa-tong-khi-di-vao-duong-cam-5160518.html",
-      "title": "Ôtô 5 chỗ bị tàu hỏa tông khi đi vào đường cấm",
-      "summary": "Ôtô 5 chỗ đi vào đường cấm ở khu gian Cầu Giát - Yên Lý, bị tàu hàng tông văng vài mét, một người bị thương nhẹ, tài xế thoát nạn.",
-      "link": "https://vnexpress.net/oto-5-cho-bi-tau-hoa-tong-khi-di-vao-duong-cam-5160518.html",
-      "source": "VnExpress – Thời sự",
-      "publishedAt": "2026-12-26T07:41:59+00:00",
-      "category": "society",
-      "tags": [],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/26/hien-truong-tai-nan-duong-sat-7247-1617-1798269531.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=2THwR-iBRH3QOctpZ5UfgA"
-    },
-    {
-      "id": "https://vnexpress.net/dien-mao-cua-real-sau-thang-duoi-thoi-mourinho-5159826.html",
-      "title": "Diện mạo của Real sáu tháng dưới thời Mourinho",
-      "summary": "Jose Mourinho giúp Real Madrid cải thiện lối chơi, ổn định phòng thay đồ và phát huy năng lực của nhiều ngôi sao, nhưng vẫn gặp trở ngại lớn mang tên Barca.",
-      "link": "https://vnexpress.net/dien-mao-cua-real-sau-thang-duoi-thoi-mourinho-5159826.html",
-      "source": "VnExpress – Tin mới",
-      "publishedAt": "2026-12-26T07:40:39+00:00",
-      "category": "society",
-      "tags": [],
-      "image": "https://vcdn1-thethao.vnecdn.net/2026/12/26/ap26340554141536-1798270621-6325-1798270803.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=OXfEYc39wvSJwIrGpas1-w"
-    },
-    {
-      "id": "https://vnexpress.net/vi-sao-bong-da-bat-loi-voi-cau-thu-sinh-thang-12-5160431.html",
-      "title": "Vì sao bóng đá bất lợi với cầu thủ sinh tháng 12?",
-      "summary": "Trong năm giải VĐQG hàng đầu châu Âu, số cầu thủ sinh tháng 1 nhiều hơn 85% so với tháng 12, cho thấy nguy cơ các học viện bỏ sót tài năng.",
-      "link": "https://vnexpress.net/vi-sao-bong-da-bat-loi-voi-cau-thu-sinh-thang-12-5160431.html",
-      "source": "VnExpress – Tin mới",
-      "publishedAt": "2026-12-26T07:26:58+00:00",
-      "category": "society",
-      "tags": [],
-      "image": "https://vcdn1-thethao.vnecdn.net/2026/12/26/barca-1798252053-2595-1798253197.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=FcSMxoiozduYC0uV2hD7Kg"
-    },
-    {
-      "id": "https://vnexpress.net/san-tien-so-lon-nhat-nuoc-my-bi-hack-5160514.html",
-      "title": "Sàn tiền số lớn nhất nước Mỹ bị hack",
-      "summary": "Sàn Coinbase xác nhận hacker khai thác lỗi xử lý tiền nạp để đánh cắp tài sản của công ty, gây thiệt hại 86 triệu USD.",
-      "link": "https://vnexpress.net/san-tien-so-lon-nhat-nuoc-my-bi-hack-5160514.html",
-      "source": "VnExpress – Tin mới",
-      "publishedAt": "2026-12-26T07:25:58+00:00",
-      "category": "society",
-      "tags": [
-        "CongNghe"
-      ],
-      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/26/hggrpls5ijjrtp2sbyomoixyau-jpe-7818-6051-1798268822.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=lvRmZTQ9VD113yYWQT1ckg"
-    },
-    {
-      "id": "https://thanhnien.vn/xu-ly-2-doi-tuong-chan-duong-danh-nguoi-gay-roi-trat-tu-cong-cong-o-tphcm-185261226140937965.htm",
-      "title": "Xử lý 2 đối tượng chặn đường, đánh người gây rối trật tự công cộng ở TP.HCM",
-      "summary": "Công an phường An Nhơn phối hợp Phòng Cảnh sát hình sự Công an TP.HCM củng cố hồ sơ, xử lý 2 đối tượng có hành vi chặn đường, đánh người gây thương tích, có dấu hiệu gây rối trật tự công cộng.",
-      "link": "https://thanhnien.vn/xu-ly-2-doi-tuong-chan-duong-danh-nguoi-gay-roi-trat-tu-cong-cong-o-tphcm-185261226140937965.htm",
-      "source": "Thanh Niên – Pháp luật",
-      "publishedAt": "2026-12-26T07:23:00+00:00",
-      "category": "law",
-      "tags": [
-        "ChinhSachMoi"
-      ],
-      "image": null
-    },
-    {
-      "id": "https://vnexpress.net/yamal-pha-vo-dinh-kien-nam-tinh-trong-bong-da-5160287.html",
-      "title": "Yamal phá vỡ định kiến nam tính trong bóng đá",
-      "summary": "Từ những chiếc túi xách màu hồng đến các bộ trang phục phá cách, Lamine Yamal đang thách thức những định kiến về sự nam tính trong bóng đá.",
-      "link": "https://vnexpress.net/yamal-pha-vo-dinh-kien-nam-tinh-trong-bong-da-5160287.html",
-      "source": "VnExpress – Tin mới",
-      "publishedAt": "2026-12-26T07:21:39+00:00",
-      "category": "society",
-      "tags": [],
-      "image": "https://vcdn1-thethao.vnecdn.net/2026/12/25/yamal1-jpeg-1798194733-7957-1798194748.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=wEY-7Y2bXDOPjbIZ3go-8g"
-    },
-    {
-      "id": "https://vnexpress.net/con-gai-ong-kim-jong-un-truot-tuyet-tai-khu-nghi-duong-moi-5160493.html",
-      "title": "Con gái ông Kim Jong-un trượt tuyết tại khu nghỉ dưỡng mới",
-      "summary": "Kim Ju-ae, con gái lãnh đạo Triều Tiên Kim Jong-un, thể hiện kỹ năng trượt tuyết khi dự lễ khánh thành một khu nghỉ dưỡng mới gần Trung Quốc.",
-      "link": "https://vnexpress.net/con-gai-ong-kim-jong-un-truot-tuyet-tai-khu-nghi-duong-moi-5160493.html",
-      "source": "VnExpress – Tin mới",
-      "publishedAt": "2026-12-26T07:18:09+00:00",
-      "category": "society",
-      "tags": [],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/26/anh2-1798266107-4927-1798266328.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=FvGX1ekeHstIfUlLYQNdMQ"
-    },
-    {
-      "id": "https://vnexpress.net/phu-huynh-chay-theo-tiep-suc-runner-nhi-o-kun-marathon-5160506.html",
-      "title": "Phụ huynh chạy theo tiếp sức runner nhí ở Kun Marathon",
-      "summary": "Không chỉ runner nhí hào hứng trên đường đua, nhiều phụ huynh cũng chạy sát bên cổ vũ con chinh phục thử thách tại Kun Marathon.",
-      "link": "https://vnexpress.net/phu-huynh-chay-theo-tiep-suc-runner-nhi-o-kun-marathon-5160506.html",
-      "source": "VnExpress – Tin mới",
-      "publishedAt": "2026-12-26T07:07:17+00:00",
-      "category": "society",
-      "tags": [],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/26/e67e97c3e4df48c5ae670d80ee7b99-7667-8732-1798268837.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=XdEYQwGhEP09tuXgVG0rbg"
-    },
-    {
-      "id": "https://bnews.vn/tuyen-quang-khoi-thong-nguon-luc-tao-da-tang-truong-hai-con-so/468744.html",
-      "title": "Tuyên Quang khơi thông nguồn lực, tạo đà tăng trưởng hai con số",
-      "summary": "Trong năm 2027, tỉnh Tuyên Quang tập trung tháo gỡ những điểm nghẽn trong đầu tư, sản xuất, kinh doanh, khơi thông các nguồn lực phục vụ phát triển kinh tế.",
-      "link": "https://bnews.vn/tuyen-quang-khoi-thong-nguon-luc-tao-da-tang-truong-hai-con-so/468744.html",
-      "source": "Bnews – Kinh tế Việt Nam",
-      "publishedAt": "2026-12-26T07:01:53+00:00",
-      "category": "economy",
-      "tags": [
-        "CongNghe"
-      ],
-      "image": null
-    },
-    {
-      "id": "https://vnexpress.net/nhung-ngay-khac-nghiet-cua-bong-da-thanh-manchester-5160449.html",
-      "title": "Những ngày khắc nghiệt của bóng đá thành Manchester",
-      "summary": "Man Utd đón Giáng sinh ở đáy Ngoại hạng Anh lần đầu sau 90 năm, còn Man City đứng nhì nhưng phấp phỏng chờ kết quả kháng cáo vụ vi phạm quy định tài chính.",
-      "link": "https://vnexpress.net/nhung-ngay-khac-nghiet-cua-bong-da-thanh-manchester-5160449.html",
-      "source": "VnExpress – Tin mới",
-      "publishedAt": "2026-12-26T07:01:18+00:00",
-      "category": "society",
-      "tags": [],
-      "image": "https://vcdn1-thethao.vnecdn.net/2026/12/26/Manchester-jpeg-1798255576.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Jl5Z6HisEr_7iOllFpHXJA"
-    },
-    {
-      "id": "https://vnexpress.net/do-ban-tim-ra-dau-moi-la-ca-thac-lac-cuom-5158473.html",
-      "title": "Đố bạn tìm ra đâu mới là cá thác lác cườm?",
-      "summary": "Bốn loài cá cùng họ na ná nhau khiến nhiều người dễ nhầm lẫn. Bạn có nhận ra đâu là cá thác lác cườm chỉ trong 5 giây?",
-      "link": "https://vnexpress.net/do-ban-tim-ra-dau-moi-la-ca-thac-lac-cuom-5158473.html",
-      "source": "VnExpress – Tin mới",
-      "publishedAt": "2026-12-26T07:00:00+00:00",
-      "category": "society",
-      "tags": [],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/21/gemini-generated-image-1797836-4784-1815-1797836899.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=h1Ywmrl90_fPSlFrYNYX7w"
-    },
-    {
-      "id": "https://vnexpress.net/khi-nao-can-xet-nghiem-phan-manh-dna-tinh-trung-5160462.html",
-      "title": "Khi nào cần xét nghiệm phân mảnh DNA tinh trùng?",
-      "summary": "Vợ chồng ba năm chưa có con, đi khám tôi chưa phát hiện bất thường còn tinh dịch đồ của chồng bình thường. Chồng tôi có cần xét nghiệm phân mảnh DNA tinh trùng? (Ngọc Lan, 32 tuổi, Hà Nội)",
-      "link": "https://vnexpress.net/khi-nao-can-xet-nghiem-phan-manh-dna-tinh-trung-5160462.html",
-      "source": "VnExpress – Tin mới",
-      "publishedAt": "2026-12-26T07:00:00+00:00",
-      "category": "society",
-      "tags": [],
-      "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/26/bs-tu-van-1798257705-6329-1798257879.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=7XHmaDhPRx5SJSScykQtQQ"
-    },
-    {
-      "id": "https://vnexpress.net/the-heritage-tay-ninh-to-chuc-chuoi-su-kien-cuoi-nam-5159984.html",
-      "title": "The Heritage Tay Ninh tổ chức chuỗi sự kiện cuối năm",
-      "summary": "The Heritage Tay Ninh phối hợp với địa phương tổ chức hội chợ giới thiệu sản phẩm, chương trình pháo hoa và các hoạt động đón năm mới trong những ngày cuối tháng 12.",
-      "link": "https://vnexpress.net/the-heritage-tay-ninh-to-chuc-chuoi-su-kien-cuoi-nam-5159984.html",
-      "source": "VnExpress – Tin mới",
-      "publishedAt": "2026-12-26T07:00:00+00:00",
-      "category": "society",
-      "tags": [],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/26/25-hhn-1798263079-4026-1798263172.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=9Ci_OviNCv4G-bp9NY31Sw"
-    },
-    {
-      "id": "https://bnews.vn/chinh-sach-dac-thu-thao-go-kho-khan-ve-tam-hoan-xuat-canh-xu-ly-ma-so-thue-ton-dong/468747.html",
-      "title": "Chính sách đặc thù tháo gỡ khó khăn về tạm hoãn xuất cảnh, xử lý mã số thuế tồn đọng",
-      "summary": "Các chính sách quy định tại Nghị quyết này được áp dụng đến hết ngày 30 tháng 6 năm 2028",
-      "link": "https://bnews.vn/chinh-sach-dac-thu-thao-go-kho-khan-ve-tam-hoan-xuat-canh-xu-ly-ma-so-thue-ton-dong/468747.html",
-      "source": "Bnews – Truyền thông chính sách",
-      "publishedAt": "2026-12-26T06:58:04+00:00",
-      "category": "law",
-      "tags": [
-        "ChinhSachMoi",
-        "Thue"
-      ],
-      "image": null
-    },
-    {
-      "id": "https://bnews.vn/cao-toc-bien-hoa-vung-tau-du-kien-thong-xe-dong-bo-truoc-tet-duong-lich-2027/468749.html",
-      "title": "Cao tốc Biên Hòa - Vũng Tàu dự kiến thông xe đồng bộ trước Tết Dương lịch 2027",
-      "summary": "Hiện nhà thầu đang đẩy mạnh thi công xử lý kỹ thuật vết nứt dọc, lún lệch mặt đường bên phải tuyến và hiện tượng nước rỉ trên mái taluy phải.",
-      "link": "https://bnews.vn/cao-toc-bien-hoa-vung-tau-du-kien-thong-xe-dong-bo-truoc-tet-duong-lich-2027/468749.html",
-      "source": "Bnews – Kinh tế Việt Nam",
-      "publishedAt": "2026-12-26T06:46:15+00:00",
-      "category": "economy",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "https://vnexpress.net/ly-hon-vi-dang-sot-cao-chong-van-doi-don-com-5160433.html",
-      "title": "Ly hôn vì đang sốt cao chồng vẫn đòi dọn cơm",
-      "summary": "Nằm lả vì sốt cao nhưng vẫn bị chồng hỏi bữa tối, bà Ji-yeon quyết định kết thúc cuộc hôn nhân hàng chục năm khi con cái trưởng thành.",
-      "link": "https://vnexpress.net/ly-hon-vi-dang-sot-cao-chong-van-doi-don-com-5160433.html",
-      "source": "VnExpress – Tin mới",
-      "publishedAt": "2026-12-26T06:42:24+00:00",
-      "category": "law",
-      "tags": [
-        "ChinhSachMoi"
-      ],
-      "image": "https://vcdn1-giadinh.vnecdn.net/2026/12/26/screenshot1796739995-179825354-2704-9042-1798253729.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=kPd0O6GHeHtu4VbyjNZ0mg"
-    },
-    {
-      "id": "https://thanhnien.vn/cuc-thue-thong-tin-chi-tiet-ve-tam-ngung-ap-dung-hoan-xuat-canh-voi-kieu-bao-no-thue-185261226122435215.htm",
-      "title": "Cục Thuế thông tin chi tiết về tạm ngưng áp dụng hoãn xuất cảnh với kiều bào nợ thuế",
-      "summary": "Phó cục trưởng Cục Thuế Mai Sơn khẳng định, kiều bào có thể yên tâm về nước đón tết. Trong 180 ngày kể từ 25.12.2026, biện pháp tạm hoãn xuất cảnh do nợ thuế được tạm ngưng áp dụng với kiều bào, bất kể nợ thuế bao nhiêu.",
-      "link": "https://thanhnien.vn/cuc-thue-thong-tin-chi-tiet-ve-tam-ngung-ap-dung-hoan-xuat-canh-voi-kieu-bao-no-thue-185261226122435215.htm",
-      "source": "Thanh Niên – Thời sự",
-      "publishedAt": "2026-12-26T06:37:00+00:00",
-      "category": "society",
-      "tags": [
-        "Thue",
-        "CongNghe"
-      ],
-      "image": null
-    },
-    {
-      "id": "https://thanhnien.vn/cong-an-can-tho-xac-minh-2-nguoi-mac-trang-phuc-tu-si-di-khat-thuc-185261226121835774.htm",
-      "title": "Công an Cần Thơ xác minh 2 người mặc trang phục tu sĩ đi khất thực",
-      "summary": "Khi làm việc với Công an thành phố Cần Thơ, 2 người mặc trang phục tu sĩ đi khất thực đều không có giấy chứng nhận tu sĩ và giấy giới thiệu của Ban Trị sự cấp tỉnh nơi cư trú.",
-      "link": "https://thanhnien.vn/cong-an-can-tho-xac-minh-2-nguoi-mac-trang-phuc-tu-si-di-khat-thuc-185261226121835774.htm",
-      "source": "Thanh Niên – Thời sự",
-      "publishedAt": "2026-12-26T06:34:00+00:00",
-      "category": "society",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "https://vnexpress.net/vo-chong-dau-bep-goc-viet-chia-tay-van-mo-chung-nha-hang-5159494.html",
-      "title": "Vợ chồng đầu bếp gốc Việt chia tay vẫn mở chung nhà hàng",
-      "summary": "Chưa đầy 9 tháng sau đám cưới, nữ đầu bếp Sadie Mae Burns chia tay người chồng gốc Việt vì là người đồng tính, nhưng cả hai vẫn mở chung nhà hàng.",
-      "link": "https://vnexpress.net/vo-chong-dau-bep-goc-viet-chia-tay-van-mo-chung-nha-hang-5159494.html",
-      "source": "VnExpress – Tin mới",
-      "publishedAt": "2026-12-26T06:33:09+00:00",
-      "category": "society",
-      "tags": [
-        "CongNghe"
-      ],
-      "image": "https://vcdn1-giadinh.vnecdn.net/2026/12/23/957869966-n-1798039827-8068-1798039936.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=d16FqhhLfCsLFx4lsbWCxA"
-    },
-    {
-      "id": "https://vnexpress.net/ai-nen-kiem-tra-duong-huyet-sau-bua-an-5155504.html",
-      "title": "Ai nên kiểm tra đường huyết sau bữa ăn?",
-      "summary": "Người mắc bệnh đái tháo đường và phụ nữ bị đái tháo đường thai kỳ nên theo dõi đường huyết sau ăn để điều chỉnh chế độ ăn và thuốc theo hướng dẫn của bác sĩ.",
-      "link": "https://vnexpress.net/ai-nen-kiem-tra-duong-huyet-sau-bua-an-5155504.html",
-      "source": "VnExpress – Tin mới",
-      "publishedAt": "2026-12-26T06:20:25+00:00",
-      "category": "society",
-      "tags": [
-        "CongNghe"
-      ],
-      "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/15/do-du-o-ng-huye-t-1797319808-8639-1797319941.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=iDu2D0MKp5BWCoSkWQ7rHw"
-    },
-    {
-      "id": "https://vnexpress.net/madonna-don-giang-sinh-ben-ban-trai-kem-38-tuoi-5160434.html",
-      "title": "Madonna đón Giáng sinh bên bạn trai kém 38 tuổi",
-      "summary": "\"Nữ hoàng nhạc pop\" Madonna, 68 tuổi, tận hưởng lễ Giáng sinh bên cầu thủ Akeem Morris, và các con tại lâu đài ở Anh.",
-      "link": "https://vnexpress.net/madonna-don-giang-sinh-ben-ban-trai-kem-38-tuoi-5160434.html",
-      "source": "VnExpress – Tin mới",
-      "publishedAt": "2026-12-26T06:14:06+00:00",
-      "category": "society",
-      "tags": [
-        "CongNghe"
-      ],
-      "image": "https://vcdn1-giaitri.vnecdn.net/2026/12/26/madonnabentinhtre-1798265863-6040-1798265868.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=yALfIZiG2yvULq7GlSVN8g"
-    },
-    {
-      "id": "https://vnexpress.net/runner-chu-nha-tap-giua-troi-ret-truoc-vnexpress-marathon-hai-phong-5160454.html",
-      "title": "Runner chủ nhà tập giữa trời rét trước VnExpress Marathon Hải Phòng",
-      "summary": "Liên minh các CLB chủ nhà mở buổi chạy nhẹ 5km, dưới trời rét 12 độ C, để thích nghi thời tiết trước khi tham gia giải chạy sáng 27/12.",
-      "link": "https://vnexpress.net/runner-chu-nha-tap-giua-troi-ret-truoc-vnexpress-marathon-hai-phong-5160454.html",
-      "source": "VnExpress – Tin mới",
-      "publishedAt": "2026-12-26T06:11:00+00:00",
-      "category": "society",
-      "tags": [],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/26/HUY-2451-copy-1798257060.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=3JUXVFotxLcEMXtKF_ACOA"
-    },
-    {
-      "id": "https://vnexpress.net/vay-ao-ton-ve-goi-cam-cua-vo-messi-5160445.html",
-      "title": "Váy áo tôn vẻ gợi cảm của vợ Messi",
-      "summary": "Antonela Roccuzzo - vợ siêu sao Lionel Messi - thu hút nhờ những thiết kế xẻ ngực, tôn đường cong.",
-      "link": "https://vnexpress.net/vay-ao-ton-ve-goi-cam-cua-vo-messi-5160445.html",
-      "source": "VnExpress – Tin mới",
-      "publishedAt": "2026-12-26T06:09:26+00:00",
-      "category": "society",
-      "tags": [],
-      "image": "https://vcdn1-giaitri.vnecdn.net/2026/12/26/vo-messi-goi-cam-1798262070.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=v8Z0SAnLC_rbips-k-f2Qw"
-    },
-    {
-      "id": "https://vnexpress.net/xuan-bac-kun-marathon-ru-phu-huynh-day-som-chay-cung-con-5160357.html",
-      "title": "Xuân Bắc khuyến khích phụ huynh dậy sớm cùng con chạy bộ",
-      "summary": "NSND Xuân Bắc cho rằng việc bố mẹ dành ngày nghỉ cuối tuần, dậy sớm cùng con tham gia Kun Marathon là cách tái tạo năng lượng và gắn kết gia đình.",
-      "link": "https://vnexpress.net/xuan-bac-kun-marathon-ru-phu-huynh-day-som-chay-cung-con-5160357.html",
-      "source": "VnExpress – Tin mới",
-      "publishedAt": "2026-12-26T06:00:00+00:00",
-      "category": "society",
-      "tags": [],
-      "image": "https://vcdn1-giadinh.vnecdn.net/2026/12/26/1798244861836-g294777620081846-9603-3439-1798263020.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=3N6GqnCg9-nbChzkAL75PQ"
-    },
-    {
-      "id": "https://vnexpress.net/co-gai-bi-vo-o-ap-xe-vung-kin-5160349.html",
-      "title": "Cô gái bị vỡ ổ áp xe vùng kín",
-      "summary": "Cô gái 19 tuổi bị vỡ áp xe vùng kín, được bác sĩ dẫn lưu và làm sạch ổ nhiễm trùng.",
-      "link": "https://vnexpress.net/co-gai-bi-vo-o-ap-xe-vung-kin-5160349.html",
-      "source": "VnExpress – Tin mới",
-      "publishedAt": "2026-12-26T06:00:00+00:00",
-      "category": "society",
-      "tags": [],
-      "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/26/image001-1798254171-4245-1798254486.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=JIlgveqXB4zmQz11qqJ7qQ"
-    },
-    {
-      "id": "https://vnexpress.net/san-pham-herbalife-ho-tro-runner-truoc-vnexpress-marathon-hai-phong-5159656.html",
-      "title": "Sản phẩm Herbalife hỗ trợ runner trước VnExpress Marathon Hải Phòng",
-      "summary": "Hỗn hợp dinh dưỡng Formula 1 và sản phẩm bổ sung điện giải Herbalife 24 Hydrate là những lựa chọn cho runner trong quá trình chuẩn bị trước ngày thi đấu 27/12.",
-      "link": "https://vnexpress.net/san-pham-herbalife-ho-tro-runner-truoc-vnexpress-marathon-hai-phong-5159656.html",
-      "source": "VnExpress – Tin mới",
-      "publishedAt": "2026-12-26T06:00:00+00:00",
-      "category": "society",
-      "tags": [],
-      "image": "https://vcdn1-thethao.vnecdn.net/2026/12/26/2-1798093695-6782-1798261273.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=c0VsPp5ocDLnLc8mwSoiNw"
-    },
-    {
-      "id": "https://vnexpress.net/an-giang-co-them-hon-1-000-can-nha-o-xa-hoi-5147009.html",
-      "title": "An Giang có thêm hơn 1.000 căn nhà ở xã hội",
-      "summary": "Với quy mô 1.027 sản phẩm, dự án Diamond Home góp phần bổ sung nguồn cung nhà ở xã hội tại phường Long Xuyên, mở rộng cơ hội an cư cho người lao động.",
-      "link": "https://vnexpress.net/an-giang-co-them-hon-1-000-can-nha-o-xa-hoi-5147009.html",
-      "source": "VnExpress – Tin mới",
-      "publishedAt": "2026-12-26T06:00:00+00:00",
-      "category": "society",
-      "tags": [
-        "LaoDong",
-        "DatDai"
-      ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/25/arnh1-s-1798174586-7335-1798174769.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=P6QGgF7aR4O41hBQW0sPSg"
-    },
-    {
-      "id": "https://bnews.vn/thu-tuong-le-minh-hung-dua-ket-cau-ha-tang-tro-thanh-dong-luc-tang-truong/468746.html",
-      "title": "Thủ tướng Lê Minh Hưng: Đưa kết cấu hạ tầng trở thành động lực tăng trưởng",
-      "summary": "Thủ tướng Lê Minh Hưng dự Hội nghị tổng kết công tác năm 2026 và triển khai nhiệm vụ năm 2027 của Bộ Xây dựng.",
-      "link": "https://bnews.vn/thu-tuong-le-minh-hung-dua-ket-cau-ha-tang-tro-thanh-dong-luc-tang-truong/468746.html",
-      "source": "Bnews – Kinh tế Việt Nam",
-      "publishedAt": "2026-12-26T05:59:54+00:00",
-      "category": "economy",
-      "tags": [
-        "CongNghe"
-      ],
-      "image": null
-    },
-    {
-      "id": "https://thanhnien.vn/nhung-cong-nghe-dot-pha-cua-smartphone-trung-quoc-trong-nam-2026-1852612241714388.htm",
-      "title": "Những công nghệ đột phá của smartphone Trung Quốc trong năm 2026",
-      "summary": "Trong khi các hãng chạy đua điện thoại gập, nhà sản xuất Trung Quốc lại tạo khác biệt bằng camera robot và nhiều ý tưởng độc đáo.",
-      "link": "https://thanhnien.vn/nhung-cong-nghe-dot-pha-cua-smartphone-trung-quoc-trong-nam-2026-1852612241714388.htm",
-      "source": "Thanh Niên – Công nghệ",
-      "publishedAt": "2026-12-26T05:54:00+00:00",
-      "category": "technology",
-      "tags": [
-        "CongNghe"
-      ],
-      "image": null
-    },
-    {
-      "id": "https://vnexpress.net/hong-kong-noi-moi-goc-pho-deu-dep-nhu-mot-tam-buu-thiep-5160235.html",
-      "title": "Hong Kong - nơi mỗi góc phố đều đẹp như một tấm bưu thiếp",
-      "summary": "Cách Việt Nam 2-3 giờ bay, Hong Kong vẫn giữ xe điện hơn 120 năm, miếu cổ, làng chài nhà sàn bên cạnh những tòa nhà chọc trời.",
-      "link": "https://vnexpress.net/hong-kong-noi-moi-goc-pho-deu-dep-nhu-mot-tam-buu-thiep-5160235.html",
-      "source": "VnExpress – Tin mới",
-      "publishedAt": "2026-12-26T05:47:10+00:00",
-      "category": "society",
-      "tags": [],
-      "image": "https://vcdn1-dulich.vnecdn.net/2026/12/14/1-1797244291-8611-1797248068.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=NGKWICMrnYBild6xIYAJWA"
-    },
-    {
-      "id": "https://vnexpress.net/nuoi-duong-dua-trai-phep-o-ninh-binh-5160489.html",
-      "title": "Nuôi đuông dừa trái phép ở Ninh Bình",
-      "summary": "Một số hộ dân tại phường Tây Hoa Lư, Yên Thắng nhân nuôi đuông dừa với quy mô hàng trăm chậu nhựa, tiềm ẩn nguy cơ phát tán sinh vật gây hại cây trồng.",
-      "link": "https://vnexpress.net/nuoi-duong-dua-trai-phep-o-ninh-binh-5160489.html",
-      "source": "VnExpress – Thời sự",
-      "publishedAt": "2026-12-26T05:43:04+00:00",
-      "category": "society",
-      "tags": [],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/26/screenshotatam1797910124685317-8523-5935-1798262140.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=9zXP7zWX8g0pTVbtJCfi_w"
-    },
-    {
-      "id": "https://thanhnien.vn/tim-thay-hai-cot-liet-si-va-lo-penicillin-ghi-thong-tin-le-van-truong-o-campuchia-185261226102507592.htm",
-      "title": "Tìm thấy hài cốt liệt sĩ và lọ penicillin ghi thông tin Lê Văn Trường ở Campuchia",
-      "summary": "Trong quá trình tìm kiếm, quy tập hài cốt liệt sĩ tại Campuchia, Đội K91 phát hiện một lọ thuốc có ghi tên Lê Văn Trường cùng nhiều thông tin về người lính hy sinh năm 1985.",
-      "link": "https://thanhnien.vn/tim-thay-hai-cot-liet-si-va-lo-penicillin-ghi-thong-tin-le-van-truong-o-campuchia-185261226102507592.htm",
-      "source": "Thanh Niên – Thời sự",
-      "publishedAt": "2026-12-26T05:38:00+00:00",
-      "category": "society",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "https://vnexpress.net/tp-hcm-len-ke-hoach-tam-soat-mien-phi-5-benh-ung-thu-5160443.html",
-      "title": "TP HCM lên kế hoạch tầm soát miễn phí 5 bệnh ung thư",
-      "summary": "Lãnh đạo TP HCM lên kế hoạch tầm soát miễn phí cho người dân 5 loại ung thư phổ biến gồm cổ tử cung, vú, đại trực tràng, gan và tuyến tiền liệt.",
-      "link": "https://vnexpress.net/tp-hcm-len-ke-hoach-tam-soat-mien-phi-5-benh-ung-thu-5160443.html",
-      "source": "VnExpress – Tin mới",
-      "publishedAt": "2026-12-26T05:34:12+00:00",
-      "category": "society",
-      "tags": [],
-      "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/26/233a9504-1798254951-8567-1798255373.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=mc8rnK5l2FaKEPGvTRF2Mg"
-    },
-    {
-      "id": "https://thanhnien.vn/vo-ho-chua-nuoc-tren-nui-tan-lai-hon-1-nam-nguoi-dan-chua-duoc-ho-tro-18526122610402491.htm",
-      "title": "Vỡ hồ chứa nước trên núi Tân Lai: Hơn 1 năm người dân chưa được hỗ trợ",
-      "summary": "Hơn 1 năm sau sự cố vỡ hồ chứa nước trên núi Tân Lai (Lâm Đồng), phương án hỗ trợ hơn 4,12 tỉ đồng để người dân khôi phục sản xuất dù nhận được sự đồng thuận của đa số thành viên UBND tỉnh, tuy nhiên đến nay vẫn chưa thể triển khai.",
-      "link": "https://thanhnien.vn/vo-ho-chua-nuoc-tren-nui-tan-lai-hon-1-nam-nguoi-dan-chua-duoc-ho-tro-18526122610402491.htm",
-      "source": "Thanh Niên – Pháp luật",
-      "publishedAt": "2026-12-26T05:32:00+00:00",
-      "category": "law",
-      "tags": [
-        "CongNghe",
-        "ChinhSachMoi"
-      ],
-      "image": null
-    },
-    {
-      "id": "https://vnexpress.net/dai-hoc-quoc-gia-ha-noi-cong-bo-lich-thi-danh-gia-nang-luc-2027-5160486.html",
-      "title": "Đại học Quốc gia Hà Nội công bố lịch thi đánh giá năng lực 2027",
-      "summary": "5 đợt thi đánh giá năng lực HSA diễn ra vào tháng 3-5/2027, giảm so với năm ngoái.",
-      "link": "https://vnexpress.net/dai-hoc-quoc-gia-ha-noi-cong-bo-lich-thi-danh-gia-nang-luc-2027-5160486.html",
-      "source": "VnExpress – Tin mới",
-      "publishedAt": "2026-12-26T05:23:10+00:00",
-      "category": "society",
-      "tags": [],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/26/wm1-wm1-hn-thi-thpt-1798260356-5802-1798260875.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=atgKNiMuWyNE0tRPA3kHRg"
-    },
-    {
-      "id": "https://vnexpress.net/dan-elite-tranh-vo-dich-vnexpress-marathon-hai-phong-2026-5158897.html",
-      "title": "Dàn elite tranh vô địch VnExpress Marathon Hải Phòng 2026",
-      "summary": "Phạm Đức Thọ, Doãn Oanh và Nguyễn Thị Trà Giang nằm trong nhóm ứng viên vô địch VnExpress Marathon Hải Phòng, tranh tài cùng 15.000 VĐV sáng 27/12.",
-      "link": "https://vnexpress.net/dan-elite-tranh-vo-dich-vnexpress-marathon-hai-phong-2026-5158897.html",
-      "source": "VnExpress – Tin mới",
-      "publishedAt": "2026-12-26T05:10:00+00:00",
-      "category": "society",
-      "tags": [],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/26/ve-dich-duc-dong-1798261459.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=GEh9ffrrho8yhcjVNfkmhw"
-    },
-    {
-      "id": "https://thanhnien.vn/nguoi-dan-ong-dieu-khien-xe-may-o-tphcm-bi-can-cau-nga-de-dut-lia-chan-185261226115456928.htm",
-      "title": "Người đàn ông điều khiển xe máy ở TP.HCM bị cần cẩu ngã đè đứt lìa chân",
-      "summary": "Đang điều khiển xe máy trên đường Phước Hòa - Cái Mép (TP.HCM), người đàn ông bất ngờ bị cần cẩu từ trong cảng ngã ra đường đè trúng, khiến một chân đứt lìa, chân còn lại bị gãy.",
-      "link": "https://thanhnien.vn/nguoi-dan-ong-dieu-khien-xe-may-o-tphcm-bi-can-cau-nga-de-dut-lia-chan-185261226115456928.htm",
-      "source": "Thanh Niên – Thời sự",
-      "publishedAt": "2026-12-26T05:08:00+00:00",
-      "category": "society",
-      "tags": [],
-      "image": null
-    },
-    {
-      "id": "https://thanhnien.vn/thue-tu-dong-huy-gan-200000-lenh-tam-hoan-xuat-canh-18526122610463467.htm",
-      "title": "Thuế tự động hủy gần 200.000 lệnh tạm hoãn xuất cảnh",
-      "summary": "Cơ quan thuế vừa tự động hủy gần 200.000 thông báo tạm hoãn xuất cảnh do nợ thuế theo các chính sách đặc thù, sẽ tiếp tục vận hành hệ thống để gỡ thêm khoảng gần 100.000 trường hợp.",
-      "link": "https://thanhnien.vn/thue-tu-dong-huy-gan-200000-lenh-tam-hoan-xuat-canh-18526122610463467.htm",
-      "source": "Thanh Niên – Thời sự",
-      "publishedAt": "2026-12-26T05:08:00+00:00",
-      "category": "law",
-      "tags": [
-        "ChinhSachMoi",
-        "Thue"
-      ],
-      "image": null
-    },
-    {
-      "id": "https://vnexpress.net/chong-noi-cuoi-toi-vi-khong-the-tan-duoc-ai-khac-5160463.html",
-      "title": "Chồng nói cưới tôi vì không thể tán được ai khác",
-      "summary": "Nghĩ đến việc người mình hết lòng yêu thương lại lấy mình vì không có lựa chọn nào tốt hơn, tôi thấy tủi thân vô cùng.",
-      "link": "https://vnexpress.net/chong-noi-cuoi-toi-vi-khong-the-tan-duoc-ai-khac-5160463.html",
-      "source": "VnExpress – Tin mới",
-      "publishedAt": "2026-12-26T05:00:00+00:00",
-      "category": "society",
-      "tags": [
-        "CongNghe"
-      ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/26/GeminiGeneratedImagec0f8479bac-7779-7678-1798257064.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=ZCBtveRaUBI0SD7rja72Vw"
-    },
-    {
-      "id": "https://vnexpress.net/nha-mang-viet-trien-khai-5g-sa-cho-phep-doi-ten-mang-5160453.html",
-      "title": "Nhà mạng Việt triển khai 5G SA cho phép đổi tên mạng",
-      "summary": "Viettel phối hợp Ericsson đưa công nghệ 5G SA vào sự kiện âm nhạc, cho phép người dùng chọn tên mạng di động hiển thị trên điện thoại theo nghệ sĩ yêu thích.",
-      "link": "https://vnexpress.net/nha-mang-viet-trien-khai-5g-sa-cho-phep-doi-ten-mang-5160453.html",
-      "source": "VnExpress – Tin mới",
-      "publishedAt": "2026-12-26T05:00:00+00:00",
-      "category": "society",
-      "tags": [
-        "CongNghe"
-      ],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/26/viettelappb81103-e23abfdcb516d-2728-3673-1798256899.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Ex_osETf0zZ84tr9TgR7TQ"
-    },
-    {
-      "id": "https://vnexpress.net/nguyen-hoang-khoi-nghiep-o-dang-trong-tai-vung-dat-nao-5158427.html",
-      "title": "Nguyễn Hoàng khởi nghiệp ở Đàng Trong tại vùng đất nào?",
-      "summary": "Năm 1558, một vị tướng họ Nguyễn được cử vào trấn thủ vùng đất phía Nam, mở đầu hành trình xây dựng cơ nghiệp kéo dài nhiều thế hệ.",
-      "link": "https://vnexpress.net/nguyen-hoang-khoi-nghiep-o-dang-trong-tai-vung-dat-nao-5158427.html",
-      "source": "VnExpress – Tin mới",
-      "publishedAt": "2026-12-26T05:00:00+00:00",
-      "category": "society",
-      "tags": [],
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/22/Document-1797907471-5178-1797907780.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=wv_D5u6FpPSGmFSAztIj0w"
-    },
-    {
-      "id": "https://vnexpress.net/hilton-saigon-ra-mat-bo-qua-tet-mang-thong-diep-khoi-dau-thinh-vuong-5160474.html",
-      "title": "Hilton Saigon ra mắt bộ quà Tết mang thông điệp khởi đầu thịnh vượng",
-      "summary": "Bộ sưu tập quà Tết 2027 của Hilton Saigon mang tên Khởi Phúc, gồm ba phiên bản, kết hợp quà ẩm thực và lời chúc năm mới thịnh vượng.",
-      "link": "https://vnexpress.net/hilton-saigon-ra-mat-bo-qua-tet-mang-thong-diep-khoi-dau-thinh-vuong-5160474.html",
-      "source": "VnExpress – Tin mới",
-      "publishedAt": "2026-12-26T05:00:00+00:00",
-      "category": "society",
-      "tags": [
-        "CongNghe"
-      ],
-      "image": "https://vcdn1-dulich.vnecdn.net/2026/12/26/1d-1798259241-6313-1798259259.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=PFhnlEgTL2Vi7gNOtIDA3g"
-    },
-    {
-      "id": "https://vnexpress.net/vi-khuan-hp-co-tai-nhiem-sau-dieu-tri-5160455.html",
-      "title": "Vi khuẩn HP có tái nhiễm sau điều trị?",
-      "summary": "Tôi từng điều trị khỏi HP nhưng gần đây thường xuyên đầy bụng, khó tiêu, có phải do tái nhiễm không, phòng ngừa thế nào? (Hiền, TP HCM)",
-      "link": "https://vnexpress.net/vi-khuan-hp-co-tai-nhiem-sau-dieu-tri-5160455.html",
-      "source": "VnExpress – Tin mới",
-      "publishedAt": "2026-12-26T05:00:00+00:00",
-      "category": "society",
-      "tags": [],
-      "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/26/tu-va-n-y-khoa-ta-i-pho-ng-kha-1551-8330-1798256050.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=1DfAuNjZdz2ozErbwE2u9Q"
-    },
-    {
-      "id": "https://vnexpress.net/giai-chay-tre-em-hai-phong-2500-em-nho-dua-giua-12-do-c-5160418.html",
-      "title": "2.500 trẻ em chạy bộ mùa đông tại Kun Marathon Hải Phòng",
-      "summary": "Các em nhỏ 6-10 tuổi chạy 1km quanh hồ An Biên, vượt nhà phao, hàng rào và dốc leo núi trong cái lạnh 12 độ C, sáng 26/12.",
-      "link": "https://vnexpress.net/giai-chay-tre-em-hai-phong-2500-em-nho-dua-giua-12-do-c-5160418.html",
-      "source": "VnExpress – Tin mới",
-      "publishedAt": "2026-12-26T05:00:00+00:00",
-      "category": "society",
-      "tags": [],
-      "image": "https://vcdn1-giadinh.vnecdn.net/2026/12/26/2aoborm8ldcv0fvkj2bpfqeroeawoz-4929-9969-1798255205.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=snEGfR7pJqGpEleN3yI7mw"
-    },
-    {
-      "id": "https://vnexpress.net/5-thuc-pham-tuong-lanh-manh-nhung-de-gay-tang-can-5160402.html",
-      "title": "5 thực phẩm tưởng lành mạnh nhưng dễ gây tăng cân",
-      "summary": "Sữa yến mạch và ngũ cốc trái cây giàu chất xơ nhưng lại có hàm lượng đường khá cao, có thể chứa lượng calo ẩn gây tăng cân.",
-      "link": "https://vnexpress.net/5-thuc-pham-tuong-lanh-manh-nhung-de-gay-tang-can-5160402.html",
-      "source": "VnExpress – Tin mới",
-      "publishedAt": "2026-12-26T05:00:00+00:00",
-      "category": "society",
-      "tags": [],
-      "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/26/910572429-1798249749-1746-1798249790.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=rkF_sjkOdTtkzSWCihRj2A"
-    },
-    {
-      "id": "https://bnews.vn/chu-tich-quoc-hoi-tran-thanh-man-tap-doan-kinh-te-tu-nhan-can-phat-huy-vai-tro-tien-phong-thuc-day-doanh-nghiep-viet-phat-trien/468739.html",
-      "title": "Chủ tịch Quốc hội Trần Thanh Mẫn: Tập đoàn kinh tế tư nhân cần phát huy vai trò tiên phong, thúc đẩy doanh nghiệp Việt phát triển",
-      "summary": "Hành trình 30 năm hình thành và phát triển của Công ty Cổ phần Tập đoàn Masan gắn liền với những bước phát triển quan trọng của nền kinh tế Việt Nam.",
-      "link": "https://bnews.vn/chu-tich-quoc-hoi-tran-thanh-man-tap-doan-kinh-te-tu-nhan-can-phat-huy-vai-tro-tien-phong-thuc-day-doanh-nghiep-viet-phat-trien/468739.html",
-      "source": "Bnews – Kinh tế Việt Nam",
-      "publishedAt": "2026-12-26T04:52:51+00:00",
-      "category": "law",
-      "tags": [
-        "CongNghe",
-        "ChinhSachMoi"
-      ],
-      "image": null
-    },
-    {
-      "id": "https://thanhnien.vn/cong-khai-loat-vi-pham-tai-khu-du-lich-va-giai-tri-song-lo-khanh-hoa-185261226094826332.htm",
-      "title": "Công khai loạt vi phạm tại Khu du lịch và giải trí Sông Lô Khánh Hòa",
-      "summary": "Thanh tra Chính phủ ban hành thông báo kết luận thanh tra, công khai nhiều vi phạm tại Khu du lịch và giải trí Sông Lô (Khánh Hòa) do Công ty cổ phần Hoàn Cầu Nha Trang làm chủ đầu tư.",
-      "link": "https://thanhnien.vn/cong-khai-loat-vi-pham-tai-khu-du-lich-va-giai-tri-song-lo-khanh-hoa-185261226094826332.htm",
-      "source": "Thanh Niên – Thời sự",
-      "publishedAt": "2026-12-26T04:50:00+00:00",
-      "category": "law",
-      "tags": [
-        "CongNghe",
-        "ChinhSachMoi"
-      ],
-      "image": null
     }
   ],
   "sourcesChecked": 11,
@@ -12195,10 +12197,6 @@
     {
       "source": "Công báo Chính phủ – Số công báo mới",
       "error": "not well-formed (invalid token): line 108, column 92"
-    },
-    {
-      "source": "VnExpress – Pháp luật",
-      "error": "The read operation timed out"
     }
   ],
   "archiveDays": null
